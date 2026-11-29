@@ -1,203 +1,86 @@
 proxies:
-  - name: "🏁RELAY-141.101.115.136-0060"
-    type: vmess
-    server: 141.101.115.136
+  - name: "🇩🇪 德国 | DEU #17"
+    type: vless
+    server: harbor.gerqix.online
     port: 443
-    uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn1.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg1.cfcdn1.xyz
-  - name: "🏁RELAY-198.41.203.5-0059"
-    type: vmess
-    server: 198.41.203.5
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇺🇸US-92.38.145.145-0058"
-    type: vmess
-    server: cl-gl2d3b3310.gcdn.co
-    port: 80
-    uuid: 938415bb-7df2-14dc-992d-8904a5bb6df2
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: tls.weoworks.ml\r\ntls.weoworks.ml
-    ws-opts:
-      path: /
-      headers:
-        Host: tls.weoworks.ml\r\ntls.weoworks.ml
-  - name: "🇨🇳CN-106.75.218.112-0057"
-    type: vmess
-    server: 106.75.218.112
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇲🇴MO-45.64.22.55-0056"
-    type: vmess
-    server: 45.64.22.55
-    port: 443
-    uuid: d217db0c-0faa-4270-ea38-e6093d9774e3
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: h2.800876.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: h2.800876.xyz
-  - name: "🇺🇸US-66.212.20.3-0054"
-    type: vmess
-    server: 66.212.20.3
-    port: 443
-    uuid: 0479eb9d-999d-4bff-ae3f-4f7cc440ce46
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: v2ray2.ssr-free2.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: v2ray2.ssr-free2.xyz
-  - name: "🏁RELAY-172.64.154.222-0053"
-    type: vmess
-    server: 172.64.154.222
-    port: 443
-    uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn1.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg1.cfcdn1.xyz
-  - name: "🇺🇸US-128.14.140.254-0052"
-    type: vmess
-    server: 128.14.140.254
-    port: 443
-    uuid: 0479eb9d-999d-4bff-ae3f-4f7cc440ce46
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: v2ray2.ssr-free2.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: v2ray2.ssr-free2.xyz
-  - name: "🇬🇧GB-51.75.160.126-0049"
-    type: vmess
-    server: 51.75.160.126
-    port: 80
-    uuid: b739a204-ea0d-428b-bbf5-a632ec05edcf
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 51.75.160.126
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 51.75.160.126
-  - name: "🇩🇪DE-5.249.160.226-0047"
-    type: vmess
-    server: 5.249.160.226
-    port: 80
-    uuid: c721b258-e101-41e1-9574-ad171e502ab8
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 5.249.160.226
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 5.249.160.226
-  - name: "🇱🇺LU-107.189.31.41-0044"
-    type: vmess
-    server: 107.189.31.41
-    port: 12378
-    uuid: 9e312ef5-6d40-4fcb-ceb3-4c7a69bbe0b3
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 107.189.31.41
-    ws-opts:
-      path: /@Backdor_Filter
-      headers:
-        Host: 107.189.31.41
-  - name: "🇸🇬SG-138.2.70.213-0043"
-    type: vmess
-    server: tgunivstar-138-2-70-213.sslip.io
-    port: 80
-    uuid: d7f2b592-2e56-4a12-8f24-20f55b422ef2
-    alterId: 64
-    cipher: auto
-    network: ws
-    servername: vn3.thanhhaivpn.name.vn
-    ws-opts:
-      path: /
-      headers:
-        Host: vn3.thanhhaivpn.name.vn
-  - name: "🇩🇪DE-193.142.147.191-0041"
-    type: trojan
-    server: 193.142.147.191
-    port: 443
-    password: 8078dd51-d4d9-4024-89df-50e358a00a54
+    uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
     udp: true
-    sni: glc.windowsupdate1.com
-  - name: "🏁RELAY-141.101.114.25-0039"
-    type: vmess
-    server: 141.101.114.25
+    tls: true
+    servername: moorhen.gerqix.online
+  - name: "🇩🇪 德国 | DEU #18"
+    type: vless
+    server: enter.toyotacamry2026.ir
+    port: 42130
+    uuid: 2729e79d-1638-403d-b55c-83c2182a7ea0
+    udp: true
+    tls: true
+    servername: login.zanjanphone.ir
+  - name: "🇪🇪 爱沙尼亚 | EST #2"
+    type: vless
+    server: 82.202.182.12
+    port: 5269
+    uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+    udp: true
+    tls: true
+    servername: max.ru
+  - name: "🇪🇸 西班牙 | ESP"
+    type: vless
+    server: 194.58.60.228
     port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+    uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+    udp: true
+    tls: true
+    servername: node43.lmdscdn.ru
+  - name: "🇪🇸 西班牙 | ESP #2"
+    type: vless
+    server: api.ferrin.uk
+    port: 443
+    uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
+    udp: true
+    tls: true
+    servername: 7d1a74fd.ferrin.uk
+  - name: "🇬🇧 英国 | GBR #1"
+    type: vless
+    server: 136.148.83.71
+    port: 443
+    uuid: 00000000-0000-0001-0000-000000000000
+    udp: true
+    tls: true
+    servername: wccfu-ru-79dc.my-fade.cloud
+  - name: "🇬🇧 英国 | GBR #2"
+    type: vless
+    server: 136.148.83.70
+    port: 443
+    uuid: 00000000-0000-0001-0000-000000000000
+    udp: true
+    tls: true
+    servername: aszbk-ru-78dc.my-fade.cloud
+  - name: "🇭🇰_香港_|_HKG_#1"
+    type: vmess
+    server: 47.244.120.197
+    port: 36703
+    uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
     alterId: 0
     cipher: auto
     network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
     ws-opts:
-      path: /ray
+      path: /arki
       headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🏁RELAY-198.41.203.2-0038"
+        Host: 
+  - name: "🇭🇰_香港_|_HKG_#2"
     type: vmess
-    server: 198.41.203.2
-    port: 443
-    uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
+    server: 47.244.120.197
+    port: 23026
+    uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
     alterId: 0
     cipher: auto
     network: ws
-    tls: true
-    servername: clash1.trump2023.net
+    servername: 47.244.120.197
     ws-opts:
-      path: /dongtaiwang.com
+      path: /arki
       headers:
-        Host: clash1.trump2023.net
-  - name: "🇭🇰HK-47.86.90.31-0275"
+        Host: 47.244.120.197
+  - name: "🇭🇰_香港_|_HKG_#3"
     type: vmess
     server: 47.86.90.31
     port: 443
@@ -208,757 +91,581 @@ proxies:
     tls: true
     servername: bywxdhirqkjj8xaz.v.3dns.vip
     ws-opts:
-      path: /
+      path: /ws-vmess
       headers:
         Host: bywxdhirqkjj8xaz.v.3dns.vip
-  - name: "🇬🇧GB-51.89.22.228-0276"
-    type: trojan
-    server: 51.89.22.228
+  - name: "🇮🇱 以色列 | ISR #1"
+    type: vless
+    server: 13.141.36.63
     port: 443
-    password: 67e200f1-4ff5-42ca-8425-3f16f7986c29
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
     udp: true
-    sni: t1.samsung.bforward2.uk
-  - name: "🇰🇿KZ-195.245.221.246-0277"
-    type: vmess
-    server: 195.245.221.246
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
     tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇩🇪DE-213.202.208.199-0279"
-    type: ss
-    server: 213.202.208.199
-    port: 7001
-    cipher: aes-256-gcm
-    password: RexnBgU7EV5ADxG
-  - name: "🇪🇸ES-5.188.181.201-0280"
-    type: ss
-    server: 5.188.181.201
-    port: 9037
-    cipher: aes-256-cfb
-    password: TN2YqghxeFDKZfLU
-  - name: "🇩🇪DE-94.130.237.57-0281"
-    type: vmess
-    server: 94.130.237.57
-    port: 27154
-    uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 94.130.237.57
-    ws-opts:
-      path: /
-      headers:
-        Host: 94.130.237.57
-  - name: "🏁RELAY-141.101.115.121-0037"
-    type: vmess
-    server: 141.101.115.121
+    servername: 4935e4t.de25.h1clayd.click
+  - name: "🇰🇷 韩国 | KOR #1"
+    type: hysteria2
+    server: 3.38.117.53
     port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇦🇺AU-103.224.212.211-0036"
-    type: vmess
-    server: 14.72img.xyz
-    port: 443
-    uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 14.72img.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: 14.72img.xyz
-  - name: "🏁RELAY-198.41.212.122-0035"
-    type: vmess
-    server: 198.41.212.122
-    port: 443
-    uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn1.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg1.cfcdn1.xyz
-  - name: "🇺🇸US-23.11.32.159-0034"
-    type: vmess
-    server: cacerts.digicert.com
-    port: 443
-    uuid: 33aa57df-1c93-4318-9fce-e850437ee781
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn3.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: lg1.cfcdn3.xyz
-  - name: "🇦🇺AU-139.99.135.182-0033"
-    type: vmess
-    server: 139.99.135.182
-    port: 80
-    uuid: e7df0582-d168-43af-bfff-90c25af7d085
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 139.99.135.182
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 139.99.135.182
-  - name: "🇺🇸US-186.241.106.5-0289"
-    type: trojan
-    server: 186.241.106.5
-    port: 443
-    password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
     udp: true
-    sni: 186.241.106.5
-  - name: "🇯🇵JP-40.115.213.4-0032"
-    type: trojan
-    server: 40.115.213.4
-    port: 443
-    password: 8078dd51-d4d9-4024-89df-50e358a00a54
-    udp: true
-    sni: glc.windowsupdate1.com
-  - name: "🇯🇵JP-150.230.97.186-0029"
-    type: trojan
-    server: 150.230.97.186
-    port: 33378
-    password: Ff3MZ1I0wc
-    udp: true
-    sni: cxj.fengcj.xyz
-  - name: "🇯🇵JP-158.101.149.56-0028"
-    type: trojan
-    server: 158.101.149.56
-    port: 31106
-    password: 5Yt33J27JP
-    udp: true
-    sni: 11jin.fengcj.xyz
-  - name: "🇩🇪DE-64.190.63.222-0027"
-    type: vmess
-    server: gg1.tanglu.xyz
-    port: 8080
-    uuid: a4d1d3dd-5097-4dd5-93fa-9b412233174f
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: ssrsub.v02.asuka.buzz
-    ws-opts:
-      path: /api/v3/download.getFile
-      headers:
-        Host: ssrsub.v02.asuka.buzz
-  - name: "🇹🇼TW-104.29.64.24-0024"
-    type: vmess
-    server: 104.29.64.24
-    port: 80
-    uuid: 4e21574f-1796-4f0a-86c0-4430fe99d3a1
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: fr1.cachexy.ga
-    ws-opts:
-      path: /p9Dq67Nx/
-      headers:
-        Host: fr1.cachexy.ga
-  - name: "🇭🇰HK-207.46.147.148-0020"
-    type: vmess
-    server: fullaccesstohongkongnet.azurewebsites.net
-    port: 443
-    uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: fullaccesstohongkongnet.azurewebsites.net
-    ws-opts:
-      path: /ws
-      headers:
-        Host: fullaccesstohongkongnet.azurewebsites.net
-  - name: "🇭🇰HK-47.244.120.197-0296"
-    type: vmess
-    server: 47.244.120.197
-    port: 44867
-    uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇮🇳IN-129.227.201.234-0297"
-    type: vmess
-    server: 129.227.201.234
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: aicoo6du.com
-    ws-opts:
-      path: /
-      headers:
-        Host: aicoo6du.com
-  - name: "🏁RELAY-172.67.116.151-0298"
-    type: vmess
-    server: 172.67.116.151
-    port: 2095
-    uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇵🇱PL-217.30.10.70-0299"
+  - name: "🇰🇷 韩国 | KOR #2"
     type: ss
-    server: 217.30.10.70
-    port: 9040
-    cipher: aes-256-cfb
-    password: p9z5BVADH2YFs3MN
-  - name: "🇵🇱PL-217.30.10.70-0300"
-    type: ss
-    server: 217.30.10.70
-    port: 9018
-    cipher: aes-256-cfb
-    password: fG2artUmHfNT2cX7
-  - name: "🇵🇱PL-217.30.10.70-0301"
-    type: ss
-    server: 217.30.10.70
-    port: 9059
-    cipher: aes-256-cfb
-    password: 9XwYyZsK8SNzQDtY
-  - name: "🇵🇱PL-217.30.10.70-0303"
-    type: ss
-    server: 217.30.10.70
-    port: 9098
-    cipher: aes-256-cfb
-    password: aLpQtfEZe445QyHk
-  - name: "🇵🇱PL-217.30.10.70-0304"
-    type: ss
-    server: 217.30.10.70
-    port: 9044
-    cipher: aes-256-cfb
-    password: KBGjZYcy4SyRShmA
-  - name: "🇺🇸US-38.11.69.48-0305"
-    type: vmess
-    server: 38.11.69.48
-    port: 30004
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.83761815.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: www.83761815.xyz
-  - name: "🇺🇸US-38.114.114.67-0306"
-    type: ss
-    server: 38.114.114.67
-    port: 6697
-    cipher: aes-256-gcm
-    password: TEzjfAYq2IjtuoS
-  - name: "🇺🇸US-38.75.136.21-0307"
-    type: ss
-    server: 38.75.136.21
-    port: 8080
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇦🇺AU-185.167.116.253-0308"
-    type: ss
-    server: 185.167.116.253
-    port: 9014
-    cipher: aes-256-cfb
-    password: KnJGad3FqTvjqbaX
-  - name: "🇺🇸US-38.114.114.19-0309"
-    type: ss
-    server: 38.114.114.19
-    port: 5601
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇺🇸US-38.75.136.21-0310"
-    type: ss
-    server: 38.75.136.21
-    port: 5001
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇦🇺AU-185.167.116.253-0311"
-    type: ss
-    server: 185.167.116.253
-    port: 9050
-    cipher: aes-256-cfb
-    password: FG5ddLsMPbV5CutE
-  - name: "🇺🇸US-38.114.114.19-0312"
-    type: ss
-    server: 38.114.114.19
-    port: 443
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
-  - name: "🇺🇸US-38.75.136.21-0313"
-    type: ss
-    server: 38.75.136.21
-    port: 5003
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🇺🇸US-38.143.66.99-0314"
-    type: ss
-    server: 38.143.66.99
-    port: 8118
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-  - name: "🇺🇸US-38.143.66.99-0315"
-    type: ss
-    server: 38.143.66.99
-    port: 5001
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇬🇧GB-78.129.253.9-0317"
-    type: ss
-    server: 78.129.253.9
-    port: 809
+    server: 3.38.117.53
+    port: 8443
     cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇦🇺AU-185.167.116.24-0318"
-    type: ss
-    server: 185.167.116.24
-    port: 9097
-    cipher: aes-256-cfb
-    password: Sn5B7jTqr76aCJT8
-  - name: "🇺🇸US-38.68.134.85-0319"
-    type: ss
-    server: 38.68.134.85
-    port: 5600
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇨🇦CA-134.195.196.149-0320"
-    type: ss
-    server: 134.195.196.149
-    port: 7307
-    cipher: aes-256-gcm
-    password: FoOiGlkAA9yPEGP
-  - name: "🇺🇸US-38.64.138.145-0321"
-    type: ss
-    server: 38.64.138.145
-    port: 8080
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-38.68.134.85-0322"
-    type: ss
-    server: 38.68.134.85
-    port: 6679
-    cipher: aes-256-gcm
-    password: TEzjfAYq2IjtuoS
-  - name: "🇺🇸US-167.88.63.79-0323"
-    type: ss
-    server: 167.88.63.79
-    port: 3306
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇫🇷FR-195.154.200.150-0324"
-    type: ss
-    server: 195.154.200.150
-    port: 2376
-    cipher: aes-256-gcm
-    password: faBAoD54k87UJG7
-  - name: "🇩🇪DE-145.239.1.100-0325"
-    type: ss
-    server: 145.239.1.100
-    port: 8080
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-38.121.43.71-0326"
-    type: ss
-    server: 38.121.43.71
-    port: 8119
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-  - name: "🇩🇪DE-145.239.1.100-0327"
-    type: ss
-    server: 145.239.1.100
-    port: 8888
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇫🇷FR-149.202.82.172-0328"
-    type: ss
-    server: 149.202.82.172
-    port: 6697
-    cipher: aes-256-gcm
-    password: TEzjfAYq2IjtuoS
-  - name: "🇷🇺RU-213.183.53.222-0329"
-    type: ss
-    server: 213.183.53.222
-    port: 9014
-    cipher: aes-256-cfb
-    password: KnJGad3FqTvjqbaX
-  - name: "🇩🇪DE-145.239.1.100-0330"
-    type: ss
-    server: 145.239.1.100
-    port: 8882
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-  - name: "🏁RELAY-172.67.197.47-0332"
-    type: trojan
-    server: supersouth.xn--mesv7f5toqlp.club
-    port: 12004
-    password: dd04c158-1bac-47cd-99c1-5c4f64796dd5
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  - name: "🇰🇷 韩国 | KOR #3"
+    type: vless
+    server: 3.38.117.53
+    port: 443
+    uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
     udp: true
-  - name: "🇫🇷FR-149.202.82.172-0333"
+    tls: true
+    servername: heimlab.kr
+  - name: "🇳🇱 荷兰 | NLD #1"
+    type: vless
+    server: 160.5.217.204
+    port: 80
+    uuid: ecf6424f-b280-46c9-8522-08c814b3fb69
+    udp: true
+  - name: "🇳🇱 荷兰 | NLD #2"
+    type: vless
+    server: 201.34.142.108
+    port: 443
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    udp: true
+    tls: true
+  - name: "🇵🇱 波兰 | POL"
+    type: vless
+    server: 85.208.86.68
+    port: 443
+    uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+    udp: true
+    tls: true
+    servername: river-3-317.rtbcdn.ru
+  - name: "🇷🇺 俄罗斯 | RUS"
+    type: vless
+    server: 201.51.12.98
+    port: 443
+    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    udp: true
+    tls: true
+    servername: vps3.nemnogogo.com
+  - name: "🇷🇺 俄罗斯 | RUS #2"
+    type: vless
+    server: 185.189.195.19
+    port: 443
+    uuid: 00000000-0000-0001-0000-000000000000
+    udp: true
+    tls: true
+    servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  - name: "🇷🇺 俄罗斯 | RUS 3"
+    type: vless
+    server: leviko-ru0640.shopingggg.ir
+    port: 443
+    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    udp: true
+    tls: true
+    servername: vps3.nemnogogo.com
+  - name: "🇸🇬 新加坡 | SGP #1"
+    type: vless
+    server: 54.179.237.144
+    port: 443
+    uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    udp: true
+    tls: true
+    servername: edgee.io
+  - name: "🇸🇬 新加坡 | SGP #2"
+    type: hysteria2
+    server: 54.179.237.144
+    port: 443
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    udp: true
+  - name: "🇸🇬 新加坡 | SGP #3"
     type: ss
-    server: 149.202.82.172
-    port: 8080
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇩🇪DE-52.58.249.78-0334"
-    type: ss
-    server: 52.58.249.78
-    port: 57824
+    server: 54.179.237.144
+    port: 8443
     cipher: chacha20-ietf-poly1305
-    password: pryhyxya
-  - name: "🇺🇸US-167.88.61.175-0335"
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  - name: "🇺🇸 美国 | USA"
+    type: vless
+    server: 162.35.101.177
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 0592efg.us8.h1clayd.click
+  - name: "🇺🇸 美国 | USA #2"
+    type: vless
+    server: 141.193.213.20
+    port: 8443
+    uuid: 131e581e-42c2-474d-a22f-91d19f5b4652
+    udp: true
+    tls: true
+    servername: sg16.gigaray.store
+  - name: "🇺🇸 美国 | USA #3"
+    type: vless
+    server: 177.1.187.227
+    port: 8443
+    uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+    udp: true
+    tls: true
+    servername: ofd.ru
+  - name: "🇩🇪 德国 | DEU #2"
+    type: vless
+    server: pebble.gerqix.online
+    port: 443
+    uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+    udp: true
+    tls: true
+    servername: windlass.gerqix.online
+  - name: "🇩🇪 德国 | DEU #4"
+    type: vless
+    server: sandstone.gerqix.online
+    port: 443
+    uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+    udp: true
+    tls: true
+    servername: sandstone.gerqix.online
+  - name: "🇩🇪_德国_|_DEU_#9"
+    type: vmess
+    server: 109.94.164.74
+    port: 2080
+    uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+    alterId: 0
+    cipher: auto
+    network: tcp
+  - name: "🇩🇪 德国 | DEU #11"
+    type: vless
+    server: cobblestone.merlano.monster
+    port: 443
+    uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+    udp: true
+    tls: true
+    servername: cobblestone.merlano.monster
+  - name: "🇪🇸 西班牙 | ESP #1"
+    type: vless
+    server: 194.58.60.228
+    port: 443
+    uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+    udp: true
+    tls: true
+    servername: node43.lmdscdn.ru
+  - name: "🇵🇱 波兰 | POL #1"
+    type: vless
+    server: 85.208.86.68
+    port: 443
+    uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+    udp: true
+    tls: true
+    servername: river-3-317.rtbcdn.ru
+  - name: "🇷🇺 俄罗斯 | RUS #1"
+    type: vless
+    server: 201.51.12.98
+    port: 443
+    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    udp: true
+    tls: true
+    servername: vps3.nemnogogo.com
+  - name: "🇷🇺 俄罗斯 | RUS #3"
+    type: vless
+    server: leviko-ru0640.shopingggg.ir
+    port: 443
+    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    udp: true
+    tls: true
+    servername: vps3.nemnogogo.com
+  - name: "🇺🇸 美国 | USA #1"
+    type: vless
+    server: 162.35.101.177
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 0592efg.us8.h1clayd.click
+  - name: "TW_speednode_0026"
+    type: vless
+    server: free.fugui.lol
+    port: 47396
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+  - name: "🇩🇪 机场推荐:dafei.de 德国 20"
+    type: vless
+    server: alsu.deev-guard.ir
+    port: 1289
+    uuid: d1ec39e3-ad7b-4b65-9f65-813696f9a04e
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 21"
+    type: hysteria2
+    server: 135.126.21.107
+    port: 443
+    password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 22"
+    type: hysteria2
+    server: 135.126.21.106
+    port: 443
+    password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 23"
     type: ss
-    server: 167.88.61.175
-    port: 8080
+    server: 18.193.102.118
+    port: 443
     cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-38.121.43.71-0336"
+    password: 2022-blake3-chacha20-poly1305
+  - name: "🇩🇪 机场推荐:dafei.de 德国 24"
+    type: vless
+    server: free.fugui.lol
+    port: 19482
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 26"
     type: ss
-    server: 38.121.43.71
-    port: 8882
+    server: 47.254.170.95
+    port: 443
     cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-  - name: "🇨🇦CA-196.247.59.154-0337"
+    password: 2022-blake3-chacha20-poly1305
+  - name: "🇩🇪 机场推荐:dafei.de 德国 27"
+    type: vless
+    server: armi.pesfifa.monster
+    port: 16791
+    uuid: b0fd4738-a4af-4c6e-b891-1b367824a7e4
+    udp: true
+    tls: true
+    servername: armi.pesfifa.monster
+  - name: "🇩🇪 机场推荐:dafei.de 德国 29"
     type: ss
-    server: 196.247.59.154
-    port: 800
+    server: 47.254.171.1
+    port: 443
+    cipher: aes-256-gcm
+    password: 2022-blake3-chacha20-poly1305
+  - name: "🇺🇸_机场推荐:dafei.de_美国_03"
+    type: vmess
+    server: 172.67.190.164
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: guanwang.awsno.com
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "🇺🇸_机场推荐:dafei.de_美国_22"
+    type: vmess
+    server: www.shopify.com
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: guanwang.awsno.com
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "🇺🇸_机场推荐:dafei.de_美国_25"
+    type: vmess
+    server: www.shopify.com
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: guanwang.awsno.com
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "🇺🇸_机场推荐:dafei.de_美国_28"
+    type: vmess
+    server: 188.114.99.137
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: guanwang.awsno.com
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "🇺🇸 机场推荐:dafei.de 美国 72"
+    type: vless
+    server: 162.35.101.177
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 73"
+    type: vless
+    server: 153.56.230.6
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 80"
+    type: vless
+    server: 196.196.149.34
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 89"
+    type: vless
+    server: s.260920-3.kdns.fr
+    port: 443
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    udp: true
+    tls: true
+    servername: s.260920-3.kdns.fr
+  - name: "🇺🇸 机场推荐:dafei.de 美国 90"
+    type: vless
+    server: bbbbb.1111-08.ccwu.cc
+    port: 443
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    udp: true
+    tls: true
+    servername: bbbbb.1111-08.ccwu.cc
+  - name: "🇺🇸 机场推荐:dafei.de 美国 91"
+    type: vless
+    server: dd.260920-1.kdns.fr
+    port: 443
+    uuid: da988d4c-540f-4719-896e-a878812bad69
+    udp: true
+    tls: true
+    servername: dd.260920-1.kdns.fr
+  - name: "🇺🇸 机场推荐:dafei.de 美国 92"
+    type: vless
+    server: qqq.99944444.xyz
+    port: 443
+    uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+    udp: true
+    tls: true
+    servername: qqq.99944444.xyz
+  - name: "🇺🇸 机场推荐:dafei.de 美国 94"
+    type: vless
+    server: 109.172.87.68
+    port: 443
+    uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+    udp: true
+    tls: true
+    servername: rusamicro67.richhoodfoc.com
+  - name: "🇺🇸 机场推荐:dafei.de 美国 105"
+    type: vless
+    server: 188.114.98.0
+    port: 443
+    uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
+    udp: true
+    tls: true
+    servername: fortuna.masynbazar.ru
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 23"
+    type: vless
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 24"
+    type: vless
+    server: 196.245.52.183
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 25"
+    type: vless
+    server: 13.141.36.10
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 26"
+    type: vless
+    server: 196.245.52.178
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 27"
+    type: vless
+    server: 185.16.110.62
+    port: 2052
+    uuid: 85432578-96fd-4613-a255-e235a81cc94b
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 28"
+    type: vless
+    server: 196.196.148.76
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 29"
+    type: vless
+    server: 196.240.125.12
+    port: 8443
+    uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+    udp: true
+    tls: true
+    servername: api-v2-6b09ce88.vmagnum.win
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 30"
+    type: vless
+    server: 79.182.39.135
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 31"
+    type: vless
+    server: 31.77.9.90
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    udp: true
+  - name: "🇯🇵 机场推荐:dafei.de 日本 07"
+    type: hysteria2
+    server: 43.130.234.128
+    port: 8443
+    password: Yuike2026cat
+    udp: true
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 03"
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 04"
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 05"
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 06"
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 08"
+    type: ss
+    server: 202.50.253.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 09"
+    type: ss
+    server: 202.50.253.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 10"
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 11"
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 12"
+    type: ss
+    server: 202.50.253.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 13"
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇫🇷 机场推荐:dafei.de 法国 18"
+    type: vless
+    server: 108.158.198.2
+    port: 443
+    uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+    udp: true
+    tls: true
+    servername: dkfsoyk9ju2as.cloudfront.net
+  - name: "🇫🇷 机场推荐:dafei.de 法国 20"
+    type: vless
+    server: 167.82.64.7
+    port: 443
+    uuid: XpnTeam-6
+    udp: true
+    tls: true
+    servername: cdn.akamai.steamstatic.com
+  - name: "🇨🇿 机场推荐:dafei.de 捷克 04"
+    type: vless
+    server: 103.200.28.8
+    port: 25812
+    uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+    udp: true
+  - name: "🇭🇰 机场推荐:dafei.de 香港 03"
+    type: ss
+    server: 143.20.71.68
+    port: 28014
     cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇬🇧GB-172.99.190.39-0338"
-    type: ss
-    server: 172.99.190.39
-    port: 5500
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-38.68.135.18-0339"
-    type: ss
-    server: 38.68.135.18
-    port: 5500
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇬🇧GB-172.99.190.39-0340"
-    type: ss
-    server: 172.99.190.39
-    port: 5003
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🇧🇬BG-213.183.63.221-0342"
-    type: ss
-    server: 213.183.63.221
-    port: 9001
-    cipher: aes-256-cfb
-    password: UkXRsXvR6buDMG2Y
-  - name: "🏁RELAY-185.162.228.229-0343"
-    type: vmess
-    server: 185.162.228.229
+    password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  - name: "🇭🇰 机场推荐:dafei.de 香港 04"
+    type: vless
+    server: free.fugui.lol
+    port: 47396
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    udp: true
+  - name: "🇵🇱 机场推荐:dafei.de 波兰 05"
+    type: vless
+    server: 81.163.22.114
     port: 443
-    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: 00000000-0000-0001-0000-000000000000
+    udp: true
     tls: true
-    ws-opts:
-      path: /5QNROSRV
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.30.190.191-0347"
-    type: vmess
-    server: 203.30.190.191
+    servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  - name: "🇪🇸 机场推荐:dafei.de 西班牙 04"
+    type: vless
+    server: 196.196.149.81
     port: 443
-    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    udp: true
+  - name: "🇪🇸 机场推荐:dafei.de 西班牙 05"
+    type: vless
+    server: 196.196.148.90
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    udp: true
+  - name: "🇪🇸 机场推荐:dafei.de 西班牙 06"
+    type: vless
+    server: api.ferrin.uk
+    port: 443
+    uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
+    udp: true
     tls: true
-    ws-opts:
-      path: /5QNROSRV
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.30.189.191-0348"
-    type: vmess
-    server: 203.30.189.191
+    servername: 7d1a74fd.ferrin.uk
+  - name: "🇪🇪 机场推荐:dafei.de 爱沙尼亚 04"
+    type: vless
+    server: 82.202.182.32
+    port: 5269
+    uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+    udp: true
+  - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
+    type: vless
+    server: 136.148.83.70
     port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: 00000000-0000-0001-0000-000000000000
+    udp: true
     tls: true
-    ws-opts:
-      path: /A2DJOPFT
-      headers:
-        Host: 
-  - name: "🇸🇬SG-139.99.61.53-0350"
-    type: vmess
-    server: 139.99.61.53
-    port: 80
-    uuid: 60f30e26-0af7-4b64-ba94-71450ed77e23
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.24.108.9-0364"
-    type: vmess
-    server: 203.24.108.9
+    servername: aszbk-ru-78dc.my-fade.cloud
+  - name: "🇫🇮 机场推荐:dafei.de 芬兰 02"
+    type: vless
+    server: 136.148.83.71
     port: 443
-    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: 00000000-0000-0001-0000-000000000000
+    udp: true
     tls: true
-    ws-opts:
-      path: /5QNROSRV
-      headers:
-        Host: 
-  - name: "🇨🇿CZ-46.8.9.220-0366"
-    type: vmess
-    server: lu1.gogogoo.cyou
-    port: 443
-    uuid: db5d1aa3-908b-44d1-be0a-4e6a8d4e4cda
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lu1.gogogoo.cyou
-    ws-opts:
-      path: /go
-      headers:
-        Host: lu1.gogogoo.cyou
-  - name: "🇩🇪DE-5.75.154.136-0367"
-    type: vmess
-    server: 5.75.154.136
-    port: 63456
-    uuid: dab6ce8a-8059-4357-9083-c5283e1908b2
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-190.93.245.4-0368"
-    type: vmess
-    server: 190.93.245.4
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /A2DJOPFT
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.212.123-0369"
-    type: vmess
-    server: 198.41.212.123
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /IYKLD53M
-      headers:
-        Host: 
-  - name: "🏁RELAY-190.93.246.4-0373"
-    type: vmess
-    server: 190.93.246.4
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /A2DJOPFT
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.203.5-0374"
-    type: vmess
-    server: 198.41.203.5
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /IYKLD53M
-      headers:
-        Host: 
-  - name: "🇻🇳VN-103.166.183.226-0375"
-    type: vmess
-    server: 103.166.183.226
-    port: 80
-    uuid: ef919c67-6638-4416-91af-9a13ffe5b9ca
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /tandung288.click
-      headers:
-        Host: 
-  - name: "🏁RELAY-141.101.114.134-0379"
-    type: vmess
-    server: 141.101.114.134
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /IYKLD53M
-      headers:
-        Host: 
-  - name: "🏁RELAY-141.101.114.31-0380"
-    type: vmess
-    server: 141.101.114.31
-    port: 443
-    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /5QNROSRV
-      headers:
-        Host: 
-  - name: "🇬🇧GB-51.89.138.147-0387"
-    type: vmess
-    server: 51.89.138.147
-    port: 80
-    uuid: 0f95cb36-4f7d-45be-b44d-d7a4f221ad49
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 
-  - name: "🇵🇱PL-51.68.139.22-0388"
-    type: vmess
-    server: 51.68.139.22
-    port: 80
-    uuid: c6744c44-4eb7-48d5-a879-a10474e2ba34
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 
-  - name: "🇫🇷FR-51.77.212.145-0389"
-    type: vmess
-    server: 51.77.212.145
-    port: 80
-    uuid: 5f6e42bb-2fd1-478b-8f0f-e52b2d6f7652
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 
-  - name: "🏁RELAY-104.21.91.112-0392"
-    type: vmess
-    server: hk80.sanfen001.pics
-    port: 80
-    uuid: 506d93ec-ffdb-41cd-bbc3-367039c4b18f
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: hk80.sanfen001.pics
-    ws-opts:
-      path: /zh-cn/
-      headers:
-        Host: hk80.sanfen001.pics
-  - name: "🇮🇷IR-37.32.23.122-0393"
-    type: vmess
-    server: 37.32.23.122
-    port: 443
-    uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /websocket/
-      headers:
-        Host: 
-  - name: "🇯🇵JP-172.104.123.158-0394"
-    type: ss
-    server: 172.104.123.158
-    port: 8097
-    cipher: aes-256-cfb
-    password: eIW0Dnk69454e6nSwuspv9DmS201tQ0D
-  - name: "🇯🇵JP-40.74.100.129-0395"
-    type: vmess
-    server: fullaccesstojapannetsubnode1.azurewebsites.net
-    port: 443
-    uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: fullaccesstojapannetsubnode1.azurewebsites.net
-    ws-opts:
-      path: /ws
-      headers:
-        Host: fullaccesstojapannetsubnode1.azurewebsites.net
-  - name: "🇲🇴MO-45.64.22.22-0398"
-    type: vmess
-    server: 45.64.22.22
-    port: 443
-    uuid: e55ed7b2-ed4f-480c-8b99-08482da1e4c7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /OB7jTM5cTTrL
-      headers:
-        Host: 
-  - name: "🇳🇱NL-51.15.119.36-0400"
-    type: vmess
-    server: 51.15.119.36
-    port: 443
-    uuid: 05b6b25b-bb5d-4dcd-9710-31e374ffa584
-    alterId: 64
-    cipher: auto
-    network: h2
-    tls: true
+    servername: wccfu-ru-79dc.my-fade.cloud

@@ -1,960 +1,696 @@
 proxies:
-  - name: "🇬🇧GB-141.98.101.182-0271"
-    type: ss
-    server: 141.98.101.182
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🇯🇵JP-168.138.205.100-0253"
-    type: ss
-    server: jpa.123069.xyz
-    port: 53758
-    cipher: aes-128-gcm
-    password: Bwlqh7GcFB
-  - name: "🇬🇧GB-141.98.101.179-0272"
-    type: ss
-    server: 141.98.101.179
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🇫🇷FR-162.19.192.89-0263"
-    type: vmess
-    server: 162.19.192.89
-    port: 16622
-    uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-    ws-opts:
-      path: /
-      headers:
-        Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  - name: "🇷🇺RU-130.49.189.158-0261"
-    type: ss
-    server: 130.49.189.158
-    port: 43558
-    cipher: chacha20-ietf-poly1305
-    password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  - name: "🇮🇳IN-152.67.8.205-0245"
-    type: vmess
-    server: 152.67.8.205
-    port: 80
-    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇰🇷KR-211.233.33.228-0265"
-    type: ss
-    server: 211.233.33.228
-    port: 8388
-    cipher: aes-256-gcm
-    password: qpowi_vip_tunnel_2026_secure
-  - name: "🇭🇰HK-156.245.232.239-5745"
-    type: vmess
-    server: 156.245.232.239
-    port: 35043
-    uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇰🇷KR-43.203.223.135-0575"
-    type: ss
-    server: 43.203.223.135
-    port: 8443
-    cipher: chacha20-ietf-poly1305
-    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  - name: "🇭🇰HK-47.244.120.197-0571"
-    type: vmess
-    server: 47.244.120.197
-    port: 44867
-    uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 47.244.120.197
-    ws-opts:
-      path: /arki
-      headers:
-        Host: 47.244.120.197
-  - name: "🇭🇰HK-47.86.90.31-0541"
-    type: vmess
-    server: 47.86.90.31
-    port: 443
-    uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: bywxdhirqkjj8xaz.v.3dns.vip
-    ws-opts:
-      path: /ws-vmess
-      headers:
-        Host: bywxdhirqkjj8xaz.v.3dns.vip
-  - name: "🇭🇰HK-47.244.120.197-0573"
-    type: vmess
-    server: 47.244.120.197
-    port: 23026
-    uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 47.244.120.197
-    ws-opts:
-      path: /arki
-      headers:
-        Host: 47.244.120.197
-  - name: "🇭🇰HK-47.244.120.197-0574"
-    type: vmess
-    server: 47.244.120.197
-    port: 36703
-    uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /arki
-      headers:
-        Host: 
-  - name: "🇩🇪DE-156.67.120.205-0273"
-    type: ss
-    server: 156.67.120.205
-    port: 51628
-    cipher: chacha20-ietf-poly1305
-    password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  - name: "🇬🇧GB-51.75.160.126-4924"
-    type: vmess
-    server: 51.75.160.126
-    port: 80
-    uuid: b739a204-ea0d-428b-bbf5-a632ec05edcf
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: 
-  - name: "🇸🇬SG-165.245.144.113-0993"
+  - name: "🏁RELAY-162.159.15.39-0872"
     type: trojan
-    server: 165.245.144.113
+    server: 162.159.15.39
+    port: 8443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-96.126.96.82-0873"
+    type: trojan
+    server: 96.126.96.82
     port: 443
     password: eeb6823c-b926-4ea2-866a-5542edd26e59
     udp: true
     sni: tjsp.hhxaf.cc.cd
-  - name: "🇬🇧GB-146.70.61.37-0168"
-    type: ss
-    server: 146.70.61.37
-    port: 8080
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-  - name: "🇲🇴MO-45.64.22.41-0106"
+  - name: "🏁RELAY-172.64.148.248-0874"
     type: trojan
-    server: 45.64.22.41
-    port: 443
-    password: f2117e99-9b6e-47fd-b0a9-634a0b15b998
+    server: 172.64.148.248
+    port: 8443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
     udp: true
-    sni: jgw2.gaox.ml
-  - name: "🇨🇳CN-120.240.236.28-0103"
-    type: ss
-    server: 120.240.236.28
-    port: 53822
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇨🇳CN-120.240.236.28-0102"
-    type: ss
-    server: 120.240.236.28
-    port: 43058
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇨🇳CN-120.240.236.28-0101"
-    type: ss
-    server: 120.240.236.28
-    port: 25368
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇺🇸US-38.121.43.204-0100"
-    type: ss
-    server: 38.121.43.204
-    port: 8119
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-  - name: "🏁RELAY-172.64.155.30-0099"
-    type: vmess
-    server: 172.64.155.30
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-38.244.25.17-0875"
+    type: trojan
+    server: 38.244.25.17
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🏁RELAY-104.18.39.91-0876"
+    type: trojan
+    server: 104.18.39.91
+    port: 8443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-149.248.7.25-0877"
+    type: trojan
+    server: 149.248.7.25
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-45.32.66.221-0878"
+    type: trojan
+    server: 45.32.66.221
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇺🇸US-69.63.212.210-0879"
+    type: trojan
+    server: 69.63.212.210
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-157.254.18.193-0880"
+    type: trojan
+    server: 157.254.18.193
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-144.202.83.188-0881"
+    type: trojan
+    server: 144.202.83.188
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇺🇸US-72.249.205.119-0882"
+    type: trojan
+    server: 72.249.205.119
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇺🇸US-142.171.114.133-0883"
+    type: trojan
+    server: 142.171.114.133
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇺🇸US-64.186.240.152-0884"
+    type: trojan
+    server: 64.186.240.152
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-154.17.228.36-0885"
+    type: trojan
+    server: 154.17.228.36
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-69.63.212.192-0886"
+    type: trojan
+    server: 69.63.212.192
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇺🇸US-72.249.205.12-0887"
+    type: trojan
+    server: 72.249.205.12
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-172.65.239.66-0888"
+    type: trojan
+    server: cmcc.cloudflare.seeck.cn
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-198.52.244.10-0889"
+    type: trojan
+    server: 198.52.244.10
+    port: 443
+    password: GTCCjtvCtuy03-aV1mwF0OkG2q6yL+Fc5K
+    udp: true
+    sni: 198.52.244.10
+  - name: "🇺🇸US-207.126.167.241-0890"
+    type: trojan
+    server: 207.126.167.241
+    port: 443
+    password: GTCCjtvCtuy03-aV1mwF0OkG2q6yL+Fc5K
+    udp: true
+    sni: 207.126.167.241
+  - name: "🇺🇸US-154.17.6.184-0891"
+    type: trojan
+    server: 154.17.6.184
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇺🇸US-207.126.167.162-0892"
+    type: trojan
+    server: 207.126.167.162
+    port: 443
+    password: GTCCjtvCtuy03-aV1mwF0OkG2q6yL+Fc5K
+    udp: true
+    sni: 207.126.167.162
+  - name: "🇯🇵JP-172.104.81.253-0893"
+    type: trojan
+    server: 172.104.81.253
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇯🇵JP-45.192.242.10-0894"
+    type: trojan
+    server: 45.192.242.10
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇸🇬SG-43.170.8.95-0895"
+    type: trojan
+    server: 43.170.8.95
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-153.121.76.150-0896"
+    type: trojan
+    server: 153.121.76.150
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-160.16.59.9-0897"
+    type: trojan
+    server: 160.16.59.9
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-172.104.80.248-0898"
+    type: trojan
+    server: 172.104.80.248
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-108.160.132.178-0899"
+    type: trojan
+    server: 108.160.132.178
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-150.230.212.247-0900"
+    type: trojan
+    server: 150.230.212.247
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-124.156.208.160-0901"
+    type: trojan
+    server: 124.156.208.160
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-172.237.13.221-0902"
+    type: trojan
+    server: 172.237.13.221
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🏁RELAY-104.16.174.6-0903"
+    type: trojan
+    server: 104.16.174.6
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇩🇪DE-185.137.157.154-0904"
+    type: trojan
+    server: 185.137.157.154
+    port: 443
+    password: n-S5Kuz58YgwljisuLEJltip2OWf1ourWz
+    udp: true
+    sni: fra154.clientfirewall.click
+  - name: "🇯🇵JP-133.18.140.38-0905"
+    type: trojan
+    server: 133.18.140.38
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇯🇵JP-45.77.129.86-0906"
+    type: trojan
+    server: 45.77.129.86
     port: 2053
-    uuid: 8afc6cdf-4f0a-4725-a44c-5dacdc2b2784
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: haxeu2.zikkcc.ga
-    ws-opts:
-      path: /
-      headers:
-        Host: haxeu2.zikkcc.ga
-  - name: "🏁RELAY-172.64.154.102-0098"
-    type: vmess
-    server: 172.64.154.102
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash6.ssr-free.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🏁RELAY-172.64.153.150-0097"
-    type: vmess
-    server: 172.64.153.150
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash6.ssr-free.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🇺🇸US-47.88.52.220-0096"
-    type: vmess
-    server: 47.88.52.220
-    port: 80
-    uuid: c9fe8359-5878-4413-c80e-3ffeabc47b02
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: w.800876.xyz
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: w.800876.xyz
-  - name: "🇺🇸US-54.90.85.126-0092"
-    type: vmess
-    server: 54.90.85.126
-    port: 25253
-    uuid: 10c0bf3e-9d0d-4a32-9e32-151aa8e46330
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 54.90.85.126
-    ws-opts:
-      path: /cctv13/hd.m3u8
-      headers:
-        Host: 54.90.85.126
-  - name: "🏁RELAY-104.26.9.76-0090"
-    type: vmess
-    server: powerservice.com
-    port: 443
-    uuid: 0764a598-82c4-4b41-ba10-551a625beed5
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: uk2.v2rayserv.com
-    ws-opts:
-      path: /
-      headers:
-        Host: uk2.v2rayserv.com
-  - name: "🇺🇸US-167.88.61.14-0088"
-    type: ss
-    server: 167.88.61.14
-    port: 8882
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-  - name: "🇺🇸US-167.88.61.14-0087"
-    type: ss
-    server: 167.88.61.14
-    port: 8008
-    cipher: aes-256-gcm
-    password: XKFKl2rULjIp74
-  - name: "🏁RELAY-104.21.59.18-0221"
-    type: vmess
-    server: sg-vm.5577472.xyz
-    port: 443
-    uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: sg-vm.5577472.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: sg-vm.5577472.xyz
-  - name: "🇺🇸US-167.88.61.14-0086"
-    type: ss
-    server: 167.88.61.14
-    port: 8888
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇺🇸US-38.114.114.19-0085"
-    type: ss
-    server: 38.114.114.19
-    port: 6697
-    cipher: aes-256-gcm
-    password: TEzjfAYq2IjtuoS
-  - name: "🇺🇸US-38.114.114.19-0084"
-    type: ss
-    server: 38.114.114.19
-    port: 8009
-    cipher: aes-256-gcm
-    password: XKFKl2rULjIp74
-  - name: "🇺🇸US-167.88.61.14-0083"
-    type: ss
-    server: 167.88.61.14
-    port: 5003
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🇺🇸US-38.121.43.71-0082"
-    type: ss
-    server: 38.121.43.71
-    port: 8888
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇺🇸US-38.114.114.19-0081"
-    type: ss
-    server: 38.114.114.19
-    port: 8000
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇸🇬SG-15.235.147.186-0080"
-    type: vmess
-    server: 15.235.147.186
-    port: 80
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 15.235.147.186
-    ws-opts:
-      path: /sshkit/Ertusg86/635014638c264/
-      headers:
-        Host: 15.235.147.186
-  - name: "🇨🇿CZ-46.8.8.220-0079"
-    type: vmess
-    server: lu1.gogogoo.cyou
-    port: 443
-    uuid: db5d1aa3-908b-44d1-be0a-4e6a8d4e4cda
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lu1.gogogoo.cyou
-    ws-opts:
-      path: /go
-      headers:
-        Host: lu1.gogogoo.cyou
-  - name: "🇸🇬SG-15.235.147.186-0078"
-    type: vmess
-    server: 15.235.147.186
-    port: 80
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /sshkit/Ertusg86/635014638c264/
-      headers:
-        Host: 
-  - name: "🇨🇳CN-120.240.236.28-0077"
-    type: ss
-    server: 120.240.236.28
-    port: 35053
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇨🇳CN-120.240.236.28-0075"
-    type: ss
-    server: 120.240.236.28
-    port: 45402
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇪🇸ES-5.188.181.201-0233"
-    type: ss
-    server: 5.188.181.201
-    port: 9054
-    cipher: aes-256-cfb
-    password: VcFuyXvND2yQWSFY
-  - name: "🇨🇳CN-120.240.236.28-0073"
-    type: ss
-    server: 120.240.236.28
-    port: 49086
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇨🇳CN-120.240.236.28-0072"
-    type: ss
-    server: 120.240.236.28
-    port: 32251
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇪🇸ES-5.188.181.201-0236"
-    type: ss
-    server: 5.188.181.201
-    port: 9030
-    cipher: aes-256-cfb
-    password: GeregetR8cvQHzYr
-  - name: "🇨🇳CN-120.240.236.28-0070"
-    type: ss
-    server: 120.240.236.28
-    port: 48114
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇪🇸ES-5.188.181.201-0238"
-    type: ss
-    server: 5.188.181.201
-    port: 9029
-    cipher: aes-256-cfb
-    password: dU3DSNS8wYPXzEKw
-  - name: "🏁RELAY-141.101.114.102-0068"
-    type: vmess
-    server: 141.101.114.102
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash6.ssr-free.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🇪🇸ES-5.188.181.201-0240"
-    type: ss
-    server: 5.188.181.201
-    port: 9037
-    cipher: aes-256-cfb
-    password: TN2YqghxeFDKZfLU
-  - name: "🏁RELAY-198.41.203.4-0067"
-    type: vmess
-    server: 198.41.203.4
-    port: 443
-    uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn1.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg1.cfcdn1.xyz
-  - name: "🇪🇸ES-5.188.181.201-0242"
-    type: ss
-    server: 5.188.181.201
-    port: 9001
-    cipher: aes-256-cfb
-    password: UkXRsXvR6buDMG2Y
-  - name: "🏁RELAY-198.41.203.1-0066"
-    type: vmess
-    server: 198.41.203.1
-    port: 443
-    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn2.xyz
-    ws-opts:
-      path: /VHONOFZ3
-      headers:
-        Host: lg1.cfcdn2.xyz
-  - name: "🏁RELAY-141.101.114.150-0065"
-    type: vmess
-    server: 141.101.114.150
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash6.ssr-free.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🏁RELAY-141.101.115.121-0064"
-    type: vmess
-    server: 141.101.115.121
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🏁RELAY-198.41.200.200-0063"
-    type: vmess
-    server: 198.41.200.200
-    port: 443
-    uuid: beea3e84-d0ca-4a2e-acd3-d175ee431ec5
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: guil.tk
-    ws-opts:
-      path: /dwujvws
-      headers:
-        Host: guil.tk
-  - name: "🇪🇸ES-5.188.181.201-0247"
-    type: ss
-    server: 5.188.181.201
-    port: 9011
-    cipher: aes-256-cfb
-    password: M3t2ZEQcMGRWBjRa
-  - name: "🇪🇸ES-5.188.181.201-0248"
-    type: ss
-    server: 5.188.181.201
-    port: 9027
-    cipher: aes-256-cfb
-    password: EXN3S3eQpjE7EJu8
-  - name: "🏁RELAY-141.101.114.100-0062"
-    type: vmess
-    server: 141.101.114.100
-    port: 443
-    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn2.xyz
-    ws-opts:
-      path: /VHONOFZ3
-      headers:
-        Host: lg1.cfcdn2.xyz
-  - name: "🇪🇸ES-5.188.181.201-0250"
-    type: ss
-    server: 5.188.181.201
-    port: 9042
-    cipher: aes-256-cfb
-    password: S7KwUu7yBy58S3Ga
-  - name: "🇪🇸ES-5.188.181.201-0251"
-    type: ss
-    server: 5.188.181.201
-    port: 9040
-    cipher: aes-256-cfb
-    password: p9z5BVADH2YFs3MN
-  - name: "🇰🇷KR-218.237.185.234-0252"
-    type: ss
-    server: p141.panda001.net
-    port: 4652
-    cipher: aes-256-cfb
-    password: qwerREWQ@@
-  - name: "🏁RELAY-141.101.114.20-0061"
-    type: vmess
-    server: 141.101.114.20
-    port: 443
-    uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash1.trump2023.net
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash1.trump2023.net
-  - name: "🏁RELAY-141.101.115.136-0060"
-    type: vmess
-    server: 141.101.115.136
-    port: 443
-    uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn1.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg1.cfcdn1.xyz
-  - name: "🏁RELAY-198.41.212.155-0059"
-    type: vmess
-    server: 198.41.212.155
-    port: 443
-    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn2.xyz
-    ws-opts:
-      path: /VHONOFZ3
-      headers:
-        Host: lg1.cfcdn2.xyz
-  - name: "🇮🇷IR-37.32.31.96-0056"
-    type: ss
-    server: samanehha.co
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: jinajina123
-  - name: "🇦🇪AE-185.215.235.21-0054"
-    type: vmess
-    server: 185.215.235.21
-    port: 80
-    uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: koochehpas.com
-    ws-opts:
-      path: /graphql
-      headers:
-        Host: koochehpas.com
-  - name: "🇨🇦CA-134.195.196.231-0053"
-    type: ss
-    server: 134.195.196.231
-    port: 9102
-    cipher: aes-256-gcm
-    password: e4FCWrgpkji3QY
-  - name: "🇨🇦CA-51.79.49.116-0260"
-    type: ss
-    server: 51.79.49.116
-    port: 8882
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-  - name: "🇨🇦CA-134.195.196.231-0052"
-    type: ss
-    server: 134.195.196.231
-    port: 2376
-    cipher: aes-256-gcm
-    password: faBAoD54k87UJG7
-  - name: "🇳🇴NO-185.213.23.63-0262"
-    type: ss
-    server: 185.213.23.63
-    port: 990
-    cipher: chacha20-ietf-poly1305
-    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  - name: "🇨🇦CA-134.195.198.95-0051"
-    type: ss
-    server: 134.195.198.95
-    port: 5004
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🏁RELAY-198.41.212.150-0049"
-    type: vmess
-    server: 198.41.212.150
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash6.ssr-free.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🏁RELAY-141.101.114.120-0048"
-    type: vmess
-    server: 141.101.114.120
-    port: 443
-    uuid: 33aa57df-1c93-4318-9fce-e850437ee781
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn3.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: lg1.cfcdn3.xyz
-  - name: "🇺🇸US-23.230.52.119-0266"
-    type: ss
-    server: 23.230.52.119
-    port: 42878
-    cipher: chacha20-ietf-poly1305
-    password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  - name: "🇱🇹LT-85.208.108.60-0046"
-    type: ss
-    server: 85.208.108.60
-    port: 5001
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇱🇹LT-85.208.108.94-0045"
-    type: ss
-    server: 85.208.108.94
-    port: 9101
-    cipher: aes-256-gcm
-    password: e4FCWrgpkji3QY
-  - name: "🇺🇸US-38.114.114.19-0043"
-    type: ss
-    server: 38.114.114.19
-    port: 5601
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇭🇰HK-47.86.90.31-0270"
-    type: vmess
-    server: 47.86.90.31
-    port: 443
-    uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: bywxdhirqkjj8xaz.v.3dns.vip
-    ws-opts:
-      path: /
-      headers:
-        Host: bywxdhirqkjj8xaz.v.3dns.vip
-  - name: "🏁RELAY-172.64.154.222-0042"
-    type: vmess
-    server: 172.64.154.222
-    port: 443
-    uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn1.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg1.cfcdn1.xyz
-  - name: "🇲🇴MO-45.64.22.55-0041"
-    type: vmess
-    server: 45.64.22.55
-    port: 443
-    uuid: d217db0c-0faa-4270-ea38-e6093d9774e3
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: h2.800876.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: h2.800876.xyz
-  - name: "🇨🇳CN-106.75.218.112-0040"
-    type: vmess
-    server: 106.75.218.112
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇬🇧GB-78.129.253.9-0274"
-    type: ss
-    server: 78.129.253.9
-    port: 810
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🏁RELAY-104.27.0.1-0276"
-    type: vmess
-    server: 104.27.0.1
-    port: 443
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: vmess.lbw666.dpdns.org
-    ws-opts:
-      path: /
-      headers:
-        Host: vmess.lbw666.dpdns.org
-  - name: "🇨🇳CN-120.240.236.28-0037"
-    type: ss
-    server: 120.240.236.28
-    port: 51945
-    cipher: chacha20-ietf-poly1305
-    password: 0d1c10c3-3e60-44fc-a942-8604e7af5bc7
-  - name: "🇯🇵JP-18.183.218.89-0035"
-    type: vmess
-    server: 18.183.218.89
-    port: 35412
-    uuid: 10c0bf3e-9d0d-4a32-9e32-151aa8e46330
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 18.183.218.89
-    ws-opts:
-      path: /cctv13/hd.m3u8
-      headers:
-        Host: 18.183.218.89
-  - name: "🇸🇬SG-15.235.147.186-0280"
-    type: vmess
-    server: 15.235.147.186
-    port: 80
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 15.235.147.186
-    ws-opts:
-      path: /
-      headers:
-        Host: 15.235.147.186
-  - name: "🇰🇷KR-193.122.121.218-0281"
-    type: vmess
-    server: 193.122.121.218
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇰🇷KR-193.122.113.203-0282"
-    type: vmess
-    server: 193.122.113.203
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇯🇵JP-54.248.175.71-0033"
-    type: vmess
-    server: 54.248.175.71
-    port: 44455
-    uuid: 10c0bf3e-9d0d-4a32-9e32-151aa8e46330
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 54.248.175.71
-    ws-opts:
-      path: /cctv13/hd.m3u8
-      headers:
-        Host: 54.248.175.71
-  - name: "🇰🇷KR-193.122.118.125-0284"
-    type: vmess
-    server: 193.122.118.125
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇰🇷KR-193.122.115.51-0285"
-    type: vmess
-    server: 193.122.115.51
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇰🇷KR-193.122.97.23-0286"
-    type: vmess
-    server: 193.122.97.23
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇰🇷KR-152.69.230.170-0287"
-    type: vmess
-    server: 152.69.230.170
-    port: 80
-    uuid: 6aa24ded-5f15-48c7-8cba-3e2a159d6b77
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇰🇷KR-193.122.119.53-0288"
-    type: vmess
-    server: 193.122.119.53
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇰🇷KR-193.122.119.249-0289"
-    type: vmess
-    server: 193.122.119.249
-    port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇰🇷KR-121.78.213.3-0290"
-    type: trojan
-    server: 121.78.213.3
-    port: 443
-    password: ZRYSly2IRuFlgpZCaep3Ey3DDXqTDczO04aeC8F36OjaYSCABnA573wN8xxK9S
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
     udp: true
-    sni: httah.freetrade.link
-  - name: "🇰🇷KR-193.122.111.23-0291"
-    type: vmess
-    server: 193.122.111.23
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-45.130.125.75-0907"
+    type: trojan
+    server: 45.130.125.75
     port: 443
-    uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.jimengsro.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: www.jimengsro.cf
-  - name: "🇺🇸US-167.88.61.50-0292"
-    type: ss
-    server: 167.88.61.50
-    port: 8008
-    cipher: aes-256-gcm
-    password: XKFKl2rULjIp74
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.16.174.12-0908"
+    type: trojan
+    server: 104.16.174.12
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.17.121.43-0909"
+    type: trojan
+    server: 104.17.121.43
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.18.9.83-0910"
+    type: trojan
+    server: 104.18.9.83
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🇬🇧GB-45.77.227.183-0911"
+    type: trojan
+    server: 45.77.227.183
+    port: 443
+    password: kflYwtj8VD7Pd4V9ixedIxEDsac4QQXvbP
+    udp: true
+  - name: "🏁RELAY-104.18.152.244-0912"
+    type: trojan
+    server: 104.18.152.244
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.18.152.159-0913"
+    type: trojan
+    server: 104.18.152.159
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-162.159.91.211-0914"
+    type: trojan
+    server: 162.159.91.211
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.18.152.77-0915"
+    type: trojan
+    server: 104.18.152.77
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.18.8.83-0916"
+    type: trojan
+    server: 104.18.8.83
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🇯🇵JP-82.40.42.119-0917"
+    type: trojan
+    server: 82.40.42.119
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-172.67.74.2-0918"
+    type: trojan
+    server: 172.67.74.2
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.16.71.213-0919"
+    type: trojan
+    server: 104.16.71.213
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🇯🇵JP-152.70.105.42-0920"
+    type: trojan
+    server: 152.70.105.42
+    port: 8443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-162.159.253.41-0921"
+    type: trojan
+    server: 162.159.253.41
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.19.64.105-0922"
+    type: trojan
+    server: 104.19.64.105
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.18.152.161-0923"
+    type: trojan
+    server: 104.18.152.161
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.18.152.133-0924"
+    type: trojan
+    server: 104.18.152.133
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.26.14.137-0925"
+    type: trojan
+    server: www.speedtest.org
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.16.174.37-0926"
+    type: trojan
+    server: 104.16.174.37
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.18.152.155-0927"
+    type: trojan
+    server: 104.18.152.155
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-185.18.250.245-0928"
+    type: trojan
+    server: 185.18.250.245
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🇯🇵JP-198.13.60.163-0929"
+    type: trojan
+    server: 198.13.60.163
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-104.18.152.219-0930"
+    type: trojan
+    server: 104.18.152.219
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.18.152.210-0931"
+    type: trojan
+    server: 104.18.152.210
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.17.177.143-0932"
+    type: trojan
+    server: 104.17.177.143
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇦🇱AL-78.159.131.12-0933"
+    type: trojan
+    server: 78.159.131.12
+    port: 28259
+    password: MeaDiUmPlkWbZJ2BON8tz
+    udp: true
+    sni: 🔒
+  - name: "🏁RELAY-104.17.121.71-0934"
+    type: trojan
+    server: 104.17.121.71
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.18.152.149-0935"
+    type: trojan
+    server: 104.18.152.149
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-104.16.174.124-0936"
+    type: trojan
+    server: 104.16.174.124
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇦🇪AE-92.119.35.120-0937"
+    type: trojan
+    server: 92.119.35.120
+    port: 443
+    password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
+    udp: true
+  - name: "🇯🇵JP-158.51.110.12-0938"
+    type: trojan
+    server: 158.51.110.12
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🏁RELAY-104.16.174.46-0939"
+    type: trojan
+    server: 104.16.174.46
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇺🇸US-198.62.62.23-0940"
+    type: trojan
+    server: 198.62.62.23
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🏁RELAY-104.26.14.137-0941"
+    type: trojan
+    server: 104.26.14.137
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇯🇵JP-149.28.21.106-0942"
+    type: trojan
+    server: 149.28.21.106
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-104.18.8.83-0943"
+    type: trojan
+    server: www.calmlunch.com
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmlunch.com
+  - name: "🇯🇵JP-153.121.32.71-0944"
+    type: trojan
+    server: 153.121.32.71
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-91.193.58.147-0945"
+    type: trojan
+    server: 91.193.58.147
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.multiplydose.com
+  - name: "🇦🇪AE-92.119.35.130-0946"
+    type: trojan
+    server: 92.119.35.130
+    port: 443
+    password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
+    udp: true
+  - name: "🏁RELAY-104.18.152.144-0947"
+    type: trojan
+    server: 104.18.152.144
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-91.193.58.77-0948"
+    type: trojan
+    server: 91.193.58.77
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmloud.com
+  - name: "🇦🇪AE-92.119.35.127-0949"
+    type: trojan
+    server: 92.119.35.127
+    port: 443
+    password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
+    udp: true
+  - name: "🏁RELAY-104.16.174.101-0950"
+    type: trojan
+    server: 104.16.174.101
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇩🇪DE-94.103.173.70-0951"
+    type: trojan
+    server: de-1.hysteria.ltd
+    port: 9443
+    password: LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu
+    udp: true
+    sni: de-1.hysteria.ltd
+  - name: "🇩🇪DE-185.137.157.59-0952"
+    type: trojan
+    server: 185.137.157.59
+    port: 443
+    password: fFj7MAGy1VlAWmB_gMBG_27oPYTSHvV6MX
+    udp: true
+    sni: www.lateralio.click
+  - name: "🇩🇪DE-185.137.157.250-0953"
+    type: trojan
+    server: 185.137.157.250
+    port: 443
+    password: n-S5Kuz58YgwljisuLEJltip2OWf1ourWz
+    udp: true
+    sni: fra250.clientfirewall.click
+  - name: "🏁RELAY-104.18.152.225-0954"
+    type: trojan
+    server: 104.18.152.225
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🏁RELAY-45.130.125.32-0955"
+    type: trojan
+    server: 45.130.125.32
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmloud.com
+  - name: "🇯🇵JP-209.33.173.167-0956"
+    type: trojan
+    server: 209.33.173.167
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇯🇵JP-151.241.129.141-0957"
+    type: trojan
+    server: 151.241.129.141
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-162.159.153.4-0958"
+    type: trojan
+    server: 162.159.153.4
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmloud.com
+  - name: "🇰🇷KR-158.247.211.170-0959"
+    type: trojan
+    server: 158.247.211.170
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇦🇪AE-92.119.35.125-0960"
+    type: trojan
+    server: 92.119.35.125
+    port: 443
+    password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
+    udp: true
+  - name: "🇰🇷KR-141.164.51.88-0961"
+    type: trojan
+    server: 141.164.51.88
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇰🇷KR-161.118.158.9-0962"
+    type: trojan
+    server: 161.118.158.9
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇰🇷KR-118.218.10.159-0963"
+    type: trojan
+    server: 118.218.10.159
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🏁RELAY-89.116.46.68-0964"
+    type: trojan
+    server: 89.116.46.68
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.calmloud.com
+  - name: "🇯🇵JP-96.126.130.217-0965"
+    type: trojan
+    server: 96.126.130.217
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇰🇷KR-193.123.233.175-0966"
+    type: trojan
+    server: 193.123.233.175
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🇰🇷KR-193.123.232.91-0967"
+    type: trojan
+    server: 193.123.232.91
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🏁RELAY-104.16.174.36-0968"
+    type: trojan
+    server: 104.16.174.36
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com
+  - name: "🇰🇷KR-152.70.254.197-0969"
+    type: trojan
+    server: 152.70.254.197
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: tjsp.hhxaf.cc.cd
+  - name: "🇰🇷KR-3.35.238.2-0970"
+    type: trojan
+    server: 3.35.238.2
+    port: 443
+    password: eeb6823c-b926-4ea2-866a-5542edd26e59
+    udp: true
+    sni: hhcm.hhxaf.cc.cd
+  - name: "🏁RELAY-104.16.174.148-0971"
+    type: trojan
+    server: 104.16.174.148
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.ignitelimit.com

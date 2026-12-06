@@ -1,41 +1,175 @@
 proxies:
-  - name: "🇹🇼TW-60.249.3.227-3490"
+  - name: "🇯🇵JP-49.212.221.47-3079"
+    type: trojan
+    server: 49.212.221.47
+    port: 2053
+    password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+    udp: true
+  - name: "🏁RELAY-23.227.38.38-3081"
+    type: vmess
+    server: 23.227.38.38
+    port: 443
+    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /ECTCJ0DF
+      headers:
+        Host: 
+  - name: "🇪🇪EE-138.124.183.216-3082"
+    type: trojan
+    server: 138.124.183.216
+    port: 443
+    password: xxoo
+    udp: true
+  - name: "🇯🇵JP-155.248.172.87-3084"
+    type: trojan
+    server: 155.248.172.87
+    port: 28443
+    password: 750a29bf-0a40-437f-b120-38de74ae7eaf
+    udp: true
+  - name: "🇰🇷KR-138.2.113.84-3088"
+    type: trojan
+    server: 138.2.113.84
+    port: 443
+    password: b291d129-ee55-4801-a9b8-b5316e5c37b7
+    udp: true
+  - name: "🇰🇷KR-138.2.115.240-3090"
+    type: trojan
+    server: 138.2.115.240
+    port: 443
+    password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
+    udp: true
+  - name: "🇫🇷FR-141.94.76.177-3091"
+    type: trojan
+    server: 141.94.76.177
+    port: 443
+    password: 6e3b4240-38f9-4321-9b3c-bc669a34b848
+    udp: true
+  - name: "🇫🇷FR-51.159.2.152-3092"
+    type: vmess
+    server: 51.159.2.152
+    port: 80
+    uuid: 43587dc1-34f1-4254-ab90-56507e72d7a8
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇭🇰HK-148.66.56.99-3094"
+    type: ss
+    server: 148.66.56.99
+    port: 805
+    cipher: chacha20-ietf-poly1305
+    password: G!yBwPWH3Vao
+  - name: "🏁RELAY-198.41.208.172-3096"
+    type: vmess
+    server: 198.41.208.172
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: 
+  - name: "🇯🇵JP-153.127.215.49-3097"
+    type: trojan
+    server: trs16.bolab.net
+    port: 22
+    password: 40c89b10235c40321e7a3cef82b53a03
+    udp: true
+  - name: "🇸🇬SG-3.0.148.195-3099"
+    type: ss
+    server: 3.0.148.195
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇹🇼TW-211.72.35.158-3100"
+    type: trojan
+    server: 211.72.35.158
+    port: 3389
+    password: 7b06d22a8a7c764f
+    udp: true
+  - name: "🇺🇸US-129.146.255.158-3101"
+    type: trojan
+    server: 129.146.255.158
+    port: 443
+    password: f39bd244-f5fe-415c-8b98-a1e5250bf178
+    udp: true
+  - name: "🇬🇧GB-172.99.190.39-3104"
+    type: ss
+    server: 172.99.190.39
+    port: 8091
+    cipher: aes-256-gcm
+    password: PCnnH6SQSnfoS27
+  - name: "🇦🇪AE-109.169.72.249-3108"
+    type: ss
+    server: 109.169.72.249
+    port: 806
+    cipher: chacha20-ietf-poly1305
+    password: G!yBwPWH3Vao
+  - name: "🇯🇵JP-153.127.203.108-3115"
+    type: trojan
+    server: trs17.bolab.net
+    port: 22
+    password: 40c89b10235c40321e7a3cef82b53a03
+    udp: true
+  - name: "🇯🇵JP-168.138.43.89-3117"
+    type: trojan
+    server: 168.138.43.89
+    port: 443
+    password: d06a3f01-1ff0-4792-9b8e-a5a604bc74a2
+    udp: true
+  - name: "🇰🇷KR-43.201.59.8-3120"
+    type: ss
+    server: 43.201.59.8
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇹🇼TW-60.249.3.227-3123"
     type: trojan
     server: 60.249.3.227
     port: 3389
     password: 7ac49a893e0bd10c
     udp: true
-  - name: "🇬🇧GB-172.99.190.39-3494"
+  - name: "🇬🇧GB-172.99.190.39-3127"
     type: ss
     server: 172.99.190.39
     port: 2376
     cipher: aes-256-gcm
     password: faBAoD54k87UJG7
-  - name: "🇫🇷FR-146.19.230.241-3495"
+  - name: "🇫🇷FR-146.19.230.241-3128"
     type: trojan
     server: 146.19.230.241
     port: 443
     password: xxoo
     udp: true
-  - name: "🇷🇺RU-194.156.99.39-3497"
+  - name: "🇷🇺RU-194.156.99.39-3130"
     type: trojan
     server: 194.156.99.39
     port: 443
     password: xxoo
     udp: true
-  - name: "🇯🇵JP-43.206.219.140-3499"
+  - name: "🇯🇵JP-43.206.219.140-3132"
     type: ss
     server: 43.206.219.140
     port: 443
     cipher: aes-256-cfb
     password: amazonskr05
-  - name: "🇦🇺AU-168.138.8.86-3500"
+  - name: "🇦🇺AU-168.138.8.86-3133"
     type: trojan
     server: mel12.yukiss.eu.org
     port: 18818
     password: 8a03bc28-2a33-42c4-be59-30464dbb9954
     udp: true
-  - name: "🏁RELAY-141.193.213.20-3503"
+  - name: "🏁RELAY-141.193.213.20-3136"
     type: vmess
     server: 141.193.213.20
     port: 443
@@ -48,37 +182,37 @@ proxies:
       path: /IYKLD53M
       headers:
         Host: 
-  - name: "🇦🇺AU-152.67.98.30-3506"
+  - name: "🇦🇺AU-152.67.98.30-3139"
     type: trojan
     server: 152.67.98.30
     port: 443
     password: e8c1ab3c-89b3-4933-92df-682e6dce7819
     udp: true
-  - name: "🇹🇼TW-60.249.3.231-3510"
+  - name: "🇹🇼TW-60.249.3.231-3143"
     type: trojan
     server: 60.249.3.231
     port: 3389
     password: 0cc6b4268dea0ba8
     udp: true
-  - name: "🇹🇼TW-60.250.80.31-3513"
+  - name: "🇹🇼TW-220.128.135.193-3146"
     type: trojan
     server: official.taipeicitygovernment.kiev.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇺🇸US-169.197.142.48-3519"
+  - name: "🇺🇸US-169.197.142.48-3152"
     type: ss
     server: 169.197.142.48
     port: 8008
     cipher: aes-256-gcm
     password: XKFKl2rULjIp74
-  - name: "🇱🇹LT-85.208.108.20-3526"
+  - name: "🇱🇹LT-85.208.108.20-3159"
     type: ss
     server: 85.208.108.20
     port: 6379
     cipher: aes-256-gcm
     password: zDNVedRFPQexG9v
-  - name: "🇦🇺AU-51.161.130.141-3531"
+  - name: "🇦🇺AU-51.161.130.141-3164"
     type: vmess
     server: 51.161.130.141
     port: 80
@@ -90,19 +224,19 @@ proxies:
       path: /JAGOANSSH/
       headers:
         Host: 
-  - name: "🇪🇪EE-138.124.183.226-3538"
+  - name: "🇪🇪EE-138.124.183.226-3171"
     type: trojan
     server: 138.124.183.226
     port: 443
     password: xxoo
     udp: true
-  - name: "🇬🇧GB-172.99.190.39-3539"
+  - name: "🇬🇧GB-172.99.190.39-3172"
     type: ss
     server: 172.99.190.39
     port: 8090
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
-  - name: "🇸🇬SG-202.79.171.157-3540"
+  - name: "🇸🇬SG-202.79.171.157-3173"
     type: vmess
     server: 202.79.171.157
     port: 443
@@ -115,7 +249,7 @@ proxies:
       path: /path/243535322906
       headers:
         Host: 
-  - name: "🇫🇷FR-51.159.2.152-3542"
+  - name: "🇫🇷FR-51.159.2.152-3175"
     type: vmess
     server: 51.159.2.152
     port: 8880
@@ -127,25 +261,25 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇭🇰HK-148.66.56.99-3545"
+  - name: "🇭🇰HK-148.66.56.99-3178"
     type: ss
     server: 148.66.56.99
     port: 801
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇺🇸US-45.63.60.28-3549"
+  - name: "🇺🇸US-45.63.60.28-3182"
     type: trojan
     server: los2.playstone.info
     port: 23443
     password: Gl123qwe
     udp: true
-  - name: "🇨🇿CZ-92.118.149.85-3551"
+  - name: "🇨🇿CZ-92.118.149.85-3184"
     type: trojan
     server: 92.118.149.85
     port: 443
     password: 3gLlCYBipVwr6Y5F
     udp: true
-  - name: "🇩🇪DE-94.130.184.57-3554"
+  - name: "🇩🇪DE-94.130.184.57-3187"
     type: vmess
     server: 94.130.184.57
     port: 80
@@ -157,7 +291,7 @@ proxies:
       path: /graphql
       headers:
         Host: 
-  - name: "🇫🇮FI-65.109.161.166-3557"
+  - name: "🇫🇮FI-65.109.161.166-3190"
     type: vmess
     server: 65.109.161.166
     port: 80
@@ -169,49 +303,49 @@ proxies:
       path: /graphql
       headers:
         Host: 
-  - name: "🇹🇼TW-220.128.128.151-3558"
+  - name: "🇹🇼TW-220.128.128.151-3191"
     type: trojan
     server: official.taipeicitygovernment.if.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇭🇰HK-148.66.56.99-3565"
+  - name: "🇭🇰HK-148.66.56.99-3198"
     type: ss
     server: 148.66.56.99
     port: 810
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇯🇵JP-152.175.38.179-3566"
+  - name: "🇯🇵JP-152.175.38.179-3199"
     type: trojan
     server: official.tokyometropolis.kherson.ua
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇩🇪DE-89.163.220.99-3571"
+  - name: "🇩🇪DE-89.163.220.99-3204"
     type: trojan
     server: 89.163.220.99
     port: 28443
     password: 750a29bf-0a40-437f-b120-38de74ae7eaf
     udp: true
-  - name: "🇯🇵JP-133.167.100.203-3572"
+  - name: "🇯🇵JP-133.167.100.203-3205"
     type: trojan
     server: 133.167.100.203
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇯🇵JP-152.175.36.18-3575"
+  - name: "🇯🇵JP-152.175.36.18-3208"
     type: trojan
     server: official.tokyometropolis.kharkov.ua
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇬🇧GB-172.99.190.7-3576"
+  - name: "🇬🇧GB-172.99.190.7-3209"
     type: ss
     server: 172.99.190.7
     port: 2376
     cipher: aes-256-gcm
     password: faBAoD54k87UJG7
-  - name: "🇺🇸US-161.129.34.102-3578"
+  - name: "🇺🇸US-161.129.34.102-3211"
     type: vmess
     server: 161.129.34.102
     port: 443
@@ -224,62 +358,76 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇹🇼TW-220.128.128.151-3580"
+  - name: "🇹🇼TW-220.128.128.151-3213"
     type: trojan
     server: official.taipeicitygovernment.org.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇳🇱NL-172.99.188.99-3581"
+  - name: "🇳🇱NL-172.99.188.99-3214"
     type: ss
     server: 172.99.188.99
     port: 2375
     cipher: aes-256-gcm
     password: faBAoD54k87UJG7
-  - name: "🇬🇧GB-172.99.190.7-3583"
+  - name: "🇬🇧GB-172.99.190.7-3216"
     type: ss
     server: 172.99.190.7
     port: 8090
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
-  - name: "🇱🇹LT-85.208.108.18-3584"
+  - name: "🇱🇹LT-85.208.108.18-3217"
     type: ss
     server: 85.208.108.18
     port: 5001
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
-  - name: "🇺🇸US-162.251.61.47-3585"
+  - name: "🇺🇸US-162.251.61.47-3218"
     type: ss
     server: 162.251.61.47
     port: 805
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇩🇪DE-181.214.99.54-3586"
+  - name: "🇩🇪DE-181.214.99.54-3219"
     type: trojan
     server: 181.214.99.54
     port: 2035
     password: q9870219
     udp: true
     sni: ht.lljllj.buzz
-  - name: "🇹🇼TW-60.249.3.230-3592"
+  - name: "🏁RELAY-172.67.201.142-3223"
+    type: vmess
+    server: cf-us01-90.clashzone.xyz
+    port: 8443
+    uuid: 430b6895-2e0f-4716-9410-e1339d0f9af6
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: cf-us01-90.clashzone.xyz
+    ws-opts:
+      path: /v2us01
+      headers:
+        Host: cf-us01-90.clashzone.xyz
+  - name: "🇹🇼TW-60.249.3.230-3225"
     type: trojan
     server: 60.249.3.230
     port: 3389
     password: 182228812d1e0f23
     udp: true
-  - name: "🇭🇰HK-148.66.56.99-3594"
+  - name: "🇭🇰HK-148.66.56.99-3227"
     type: ss
     server: 148.66.56.99
     port: 803
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-149.56.141.11-3597"
+  - name: "🇨🇦CA-149.56.141.11-3230"
     type: trojan
     server: 149.56.141.11
     port: 443
     password: 8b6daf15-8342-482d-b894-1239fd98ce7f
     udp: true
-  - name: "🏁RELAY-104.17.103.249-3601"
+  - name: "🏁RELAY-104.17.103.249-3234"
     type: vmess
     server: 104.17.103.249
     port: 2086
@@ -291,20 +439,20 @@ proxies:
       path: /aries
       headers:
         Host: 
-  - name: "🇹🇼TW-211.72.35.154-3606"
+  - name: "🇹🇼TW-211.72.35.154-3239"
     type: trojan
     server: 211.72.35.154
     port: 3389
     password: 7b06d22a8a7c764f
     udp: true
-  - name: "🇭🇰HK-45.11.104.94-3607"
+  - name: "🇭🇰HK-45.11.104.94-3240"
     type: trojan
     server: 45.11.104.94
     port: 3389
     password: d4e41ff772c7fd45
     udp: true
     sni: sbank.ir
-  - name: "🇸🇪SE-13.50.153.230-3609"
+  - name: "🇸🇪SE-13.50.153.230-3242"
     type: vmess
     server: 13.50.153.230
     port: 25289
@@ -316,19 +464,19 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇸🇬SG-54.254.199.122-3610"
+  - name: "🇸🇬SG-54.254.199.122-3243"
     type: ss
     server: 54.254.199.122
     port: 443
     cipher: aes-256-cfb
     password: amazonskr05
-  - name: "🇯🇵JP-160.16.145.107-3612"
+  - name: "🇯🇵JP-160.16.145.107-3245"
     type: trojan
     server: 160.16.145.107
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇫🇷FR-146.59.92.219-3615"
+  - name: "🇫🇷FR-146.59.92.219-3248"
     type: vmess
     server: 146.59.92.219
     port: 2096
@@ -340,25 +488,25 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇬🇧GB-172.99.190.39-3616"
+  - name: "🇬🇧GB-172.99.190.39-3249"
     type: ss
     server: 172.99.190.39
     port: 7306
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
-  - name: "🇹🇼TW-60.249.3.226-3618"
+  - name: "🇹🇼TW-60.249.3.226-3251"
     type: trojan
     server: 60.249.3.226
     port: 3389
     password: 7ac49a893e0bd10c
     udp: true
-  - name: "🇹🇼TW-60.249.3.228-3623"
+  - name: "🇹🇼TW-60.249.3.228-3256"
     type: trojan
     server: 60.249.3.228
     port: 3389
     password: 7ac49a893e0bd10c
     udp: true
-  - name: "🇹🇷TR-185.242.161.206-3624"
+  - name: "🇹🇷TR-185.242.161.206-3257"
     type: vmess
     server: 185.242.161.206
     port: 25212
@@ -370,13 +518,13 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇬🇧GB-172.99.190.39-3626"
+  - name: "🇬🇧GB-172.99.190.39-3259"
     type: ss
     server: 172.99.190.39
     port: 8080
     cipher: aes-256-gcm
     password: KixLvKzwjekG00rm
-  - name: "🇮🇷IR-185.24.255.24-3631"
+  - name: "🇮🇷IR-185.24.255.24-3264"
     type: vmess
     server: 185.24.255.24
     port: 80
@@ -388,43 +536,43 @@ proxies:
       path: /ws
       headers:
         Host: 
-  - name: "🇰🇷KR-119.193.22.132-3633"
+  - name: "🇰🇷KR-119.193.22.132-3266"
     type: trojan
     server: official.seoulcityhall.com.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇹🇼TW-60.250.80.130-3636"
+  - name: "🇹🇼TW-220.128.135.193-3269"
     type: trojan
     server: official.taipeicitygovernment.kyiv.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇯🇵JP-150.230.217.213-3637"
+  - name: "🇯🇵JP-150.230.217.213-3270"
     type: trojan
     server: 150.230.217.213
     port: 443
     password: c09eb137-bf68-4658-84e0-102d94b74168
     udp: true
-  - name: "🇹🇼TW-60.250.80.130-3638"
+  - name: "🇹🇼TW-60.250.152.229-3271"
     type: trojan
     server: official.taipeicitygovernment.dp.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇬🇧GB-132.145.51.172-3640"
+  - name: "🇬🇧GB-132.145.51.172-3273"
     type: trojan
     server: 132.145.51.172
     port: 443
     password: 02e653c9-7c93-46a9-999d-11834bd0c577
     udp: true
-  - name: "🇯🇵JP-152.175.38.171-3642"
+  - name: "🇯🇵JP-152.175.38.171-3275"
     type: trojan
     server: official.tokyometropolis.ivano-frankivsk.ua
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇺🇸US-51.81.220.195-3648"
+  - name: "🇺🇸US-51.81.220.195-3281"
     type: vmess
     server: 51.81.220.195
     port: 80
@@ -436,25 +584,25 @@ proxies:
       path: /sshkit/Uvuwbwb/6373b77a048a6/
       headers:
         Host: 
-  - name: "🇹🇼TW-60.249.3.229-3649"
+  - name: "🇹🇼TW-60.249.3.229-3282"
     type: trojan
     server: 60.249.3.229
     port: 3389
     password: 182228812d1e0f23
     udp: true
-  - name: "🇺🇸US-212.90.123.130-3650"
+  - name: "🇺🇸US-212.90.123.130-3283"
     type: trojan
     server: 212.90.123.130
     port: 28443
     password: 750a29bf-0a40-437f-b120-38de74ae7eaf
     udp: true
-  - name: "🇯🇵JP-185.160.26.91-3661"
+  - name: "🇯🇵JP-185.160.26.91-3294"
     type: ss
     server: 185.160.26.91
     port: 1664
     cipher: chacha20-ietf-poly1305
     password: Xs9ORT4j65b8HreZrg0p
-  - name: "🇭🇰HK-185.14.47.240-3667"
+  - name: "🇭🇰HK-185.14.47.240-3300"
     type: vmess
     server: 185.14.47.240
     port: 2086
@@ -466,7 +614,7 @@ proxies:
       path: /aries
       headers:
         Host: 
-  - name: "🇩🇪DE-162.55.174.135-3672"
+  - name: "🇩🇪DE-162.55.174.135-3305"
     type: vmess
     server: 162.55.174.135
     port: 80
@@ -478,37 +626,37 @@ proxies:
       path: /graphql
       headers:
         Host: 
-  - name: "🇰🇷KR-144.24.72.126-3673"
+  - name: "🇰🇷KR-144.24.72.126-3306"
     type: trojan
     server: 144.24.72.126
     port: 443
     password: 7118b5f4-0ea4-4c11-be7f-11471cb91e4a
     udp: true
-  - name: "🇩🇪DE-188.40.251.19-3676"
+  - name: "🇩🇪DE-188.40.251.19-3309"
     type: trojan
     server: 188.40.251.19
     port: 443
     password: origin
     udp: true
-  - name: "🇹🇼TW-60.250.152.229-3682"
+  - name: "🇹🇼TW-60.250.152.229-3315"
     type: trojan
     server: official.taipeicitygovernment.ivano-frankivsk.ua
     port: 8443
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇹🇼TW-211.72.35.153-3685"
+  - name: "🇹🇼TW-211.72.35.153-3318"
     type: trojan
     server: 211.72.35.153
     port: 3389
     password: 7b06d22a8a7c764f
     udp: true
-  - name: "🇻🇳VN-103.173.255.234-3686"
+  - name: "🇻🇳VN-103.173.255.234-3319"
     type: trojan
     server: 103.173.255.234
     port: 443
     password: 5623be5f-c9da-4511-81a9-b4b39b16edae
     udp: true
-  - name: "🇭🇰HK-188.116.22.171-3687"
+  - name: "🇭🇰HK-188.116.22.171-3320"
     type: vmess
     server: 188.116.22.171
     port: 443
@@ -521,19 +669,19 @@ proxies:
       path: /vmess
       headers:
         Host: 
-  - name: "🇯🇵JP-152.175.38.29-3688"
+  - name: "🇯🇵JP-152.175.38.29-3321"
     type: trojan
     server: official.tokyometropolis.kyiv.ua
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
     udp: true
-  - name: "🇰🇷KR-43.201.47.102-3692"
+  - name: "🇰🇷KR-43.201.47.102-3325"
     type: ss
     server: 43.201.47.102
     port: 443
     cipher: aes-256-cfb
     password: amazonskr05
-  - name: "🇺🇸US-51.81.220.195-3694"
+  - name: "🇺🇸US-51.81.220.195-3327"
     type: vmess
     server: 51.81.220.195
     port: 80
@@ -545,31 +693,31 @@ proxies:
       path: /sshkit/Variu88/634dab7abadf1/
       headers:
         Host: 
-  - name: "🇭🇰HK-148.66.56.99-3695"
+  - name: "🇭🇰HK-148.66.56.99-3328"
     type: ss
     server: 148.66.56.99
     port: 812
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇭🇰HK-148.66.56.99-3696"
+  - name: "🇭🇰HK-148.66.56.99-3329"
     type: ss
     server: 148.66.56.99
     port: 811
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇹🇼TW-211.72.35.156-3699"
+  - name: "🇹🇼TW-211.72.35.156-3332"
     type: trojan
     server: 211.72.35.156
     port: 3389
     password: 7b06d22a8a7c764f
     udp: true
-  - name: "🇦🇺AU-162.4.84.255-3704"
+  - name: "🇦🇺AU-162.4.84.255-3337"
     type: trojan
     server: lqoo.xyz
     port: 60006
     password: QkxJPTkWg3
     udp: true
-  - name: "🇺🇸US-154.17.22.56-3710"
+  - name: "🇺🇸US-154.17.22.56-3343"
     type: vmess
     server: 154.17.22.56
     port: 8083
@@ -581,188 +729,16 @@ proxies:
       path: /game
       headers:
         Host: 
-  - name: "🇵🇱PL-51.83.186.142-3711"
+  - name: "🇵🇱PL-51.83.186.142-3344"
     type: trojan
     server: 51.83.186.142
     port: 443
     password: 555034c8-6420-45d0-893c-905c02342150
     udp: true
     sni: pl1.trojanvh.xyz
-  - name: "🇯🇵JP-152.175.36.33-3715"
+  - name: "🇯🇵JP-152.175.36.33-3348"
     type: trojan
     server: official.tokyometropolis.chernigov.ua
     port: 2053
     password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-    udp: true
-  - name: "🇱🇹LT-85.208.108.59-3723"
-    type: ss
-    server: 85.208.108.59
-    port: 8009
-    cipher: aes-256-gcm
-    password: XKFKl2rULjIp74
-  - name: "🇩🇪DE-94.130.184.57-3730"
-    type: vmess
-    server: 94.130.184.57
-    port: 80
-    uuid: c5e523e7-da73-40af-a4a9-c638720c30e1
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /graphql
-      headers:
-        Host: 
-  - name: "🏁RELAY-172.67.199.34-3734"
-    type: vmess
-    server: 172.67.199.34
-    port: 2053
-    uuid: 8947fbe5-c1c7-4716-8564-2092ce776f92
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /DQsafRJn/
-      headers:
-        Host: 
-  - name: "🇫🇷FR-195.154.77.190-3737"
-    type: vmess
-    server: 195.154.77.190
-    port: 2082
-    uuid: 36fa45db-2d4a-4295-a1fe-223836989878
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /pineapple
-      headers:
-        Host: 
-  - name: "🇯🇵JP-138.2.49.230-3740"
-    type: vmess
-    server: 138.2.49.230
-    port: 10021
-    uuid: a12e496e-f89a-434a-8011-108846f0e412
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-104.21.52.168-3744"
-    type: trojan
-    server: uk01.clashzone.xyz
-    port: 54122
-    password: 430b6895-2e0f-4716-9410-e1339d0f9af6
-    udp: true
-    sni: filimo.com
-  - name: "🇬🇧GB-172.99.190.7-3746"
-    type: ss
-    server: 172.99.190.7
-    port: 7307
-    cipher: aes-256-gcm
-    password: FoOiGlkAA9yPEGP
-  - name: "🇷🇺RU-91.193.181.192-3750"
-    type: vmess
-    server: 91.193.181.192
-    port: 8090
-    uuid: 08bc30e1-be39-4eb4-e887-e6579be15a45
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇹🇼TW-211.72.35.152-3757"
-    type: trojan
-    server: 211.72.35.152
-    port: 3389
-    password: b09d2aaa443af97a
-    udp: true
-  - name: "🇭🇰HK-210.0.158.220-3759"
-    type: trojan
-    server: 210.0.158.220
-    port: 28443
-    password: 750a29bf-0a40-437f-b120-38de74ae7eaf
-    udp: true
-  - name: "🇰🇷KR-119.193.22.132-3762"
-    type: trojan
-    server: official.seoulcityhall.com.ua
-    port: 2053
-    password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-    udp: true
-  - name: "🇦🇪AE-109.169.72.249-3766"
-    type: ss
-    server: 109.169.72.249
-    port: 810
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇯🇵JP-150.230.96.103-3768"
-    type: trojan
-    server: 150.230.96.103
-    port: 443
-    password: da777aae-defb-41d0-a183-2c27da2b4677
-    udp: true
-  - name: "🇺🇸US-104.224.176.186-3769"
-    type: trojan
-    server: us.playstone.info
-    port: 23443
-    password: Gl123qwe
-    udp: true
-  - name: "🏁RELAY-141.193.213.10-3771"
-    type: vmess
-    server: 141.193.213.10
-    port: 443
-    uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /share
-      headers:
-        Host: 
-  - name: "🇩🇪DE-162.55.62.193-3790"
-    type: vmess
-    server: 162.55.62.193
-    port: 80
-    uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /telegram-id-@privatevpns
-      headers:
-        Host: 
-  - name: "🇻🇳VN-103.173.255.21-3792"
-    type: trojan
-    server: 103.173.255.21
-    port: 443
-    password: 5623be5f-c9da-4511-81a9-b4b39b16edae
-    udp: true
-    sni: sbank.ir
-  - name: "🇹🇼TW-220.128.128.151-3794"
-    type: trojan
-    server: official.taipeicitygovernment.biz.ua
-    port: 8443
-    password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-    udp: true
-  - name: "🇩🇪DE-5.75.173.189-3810"
-    type: vmess
-    server: 5.75.173.189
-    port: 80
-    uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /telegram-id-@privatevpns
-      headers:
-        Host: 
-  - name: "🇯🇵JP-153.125.148.41-3813"
-    type: trojan
-    server: trs12.bolab.net
-    port: 22
-    password: 40c89b10235c40321e7a3cef82b53a03
     udp: true

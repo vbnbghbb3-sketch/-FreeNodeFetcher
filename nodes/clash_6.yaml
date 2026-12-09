@@ -1,20 +1,49 @@
 proxies:
-  - name: "🏁RELAY-172.66.154.167-0075"
+  - name: "🏁RELAY-203.30.188.189-0068"
     type: vmess
-    server: racknerd.com
-    port: 2086
-    uuid: e3cfb09c-deb9-4a83-d5e3-1c96ea2d93b1
+    server: 203.30.188.189
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
     cipher: auto
     network: ws
-    servername: azstu.cloudflare.quest
+    tls: true
+    servername: oplg1.zhujicn2.com
     ws-opts:
-      path: /aries
+      path: /5QNROSRV
       headers:
-        Host: azstu.cloudflare.quest
-  - name: "🏁RELAY-66.235.200.22-0073"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-203.24.108.9-0067"
     type: vmess
-    server: 66.235.200.22
+    server: 203.24.108.9
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /5QNROSRV
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-66.235.200.21-0066"
+    type: vmess
+    server: 66.235.200.21
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /5QNROSRV
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-141.101.114.32-0065"
+    type: vmess
+    server: 141.101.114.32
     port: 443
     uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
@@ -26,49 +55,7 @@ proxies:
       path: /A2DJOPFT
       headers:
         Host: lg10.cfcdn1.xyz
-  - name: "🇺🇸US-204.12.225.226-0222"
-    type: vmess
-    server: 204.12.225.226
-    port: 443
-    uuid: ee716238-0808-4db5-a6be-145dab475114
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: avgobeat.org
-    ws-opts:
-      path: /
-      headers:
-        Host: avgobeat.org
-  - name: "🏁RELAY-203.30.191.193-0072"
-    type: vmess
-    server: 203.30.191.193
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg10.cfcdn1.xyz
-    ws-opts:
-      path: /A2DJOPFT
-      headers:
-        Host: lg10.cfcdn1.xyz
-  - name: "🏁RELAY-190.93.245.4-0071"
-    type: vmess
-    server: 190.93.245.4
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg10.cfcdn1.xyz
-    ws-opts:
-      path: /A2DJOPFT
-      headers:
-        Host: lg10.cfcdn1.xyz
-  - name: "🏁RELAY-141.101.115.32-0070"
+  - name: "🏁RELAY-141.101.115.32-0064"
     type: vmess
     server: 141.101.115.32
     port: 443
@@ -82,234 +69,203 @@ proxies:
       path: /A2DJOPFT
       headers:
         Host: lg10.cfcdn1.xyz
-  - name: "🇺🇸US-204.28.128.85-0226"
+  - name: "🏁RELAY-190.93.244.4-0063"
     type: vmess
-    server: 204.28.128.85
+    server: 190.93.244.4
     port: 443
-    uuid: ee716238-0808-4db5-a6be-145dab475114
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: avgobeat.org
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /A2DJOPFT
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-190.93.246.4-0062"
+    type: vmess
+    server: 190.93.246.4
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /A2DJOPFT
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-190.93.245.4-0061"
+    type: vmess
+    server: 190.93.245.4
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /A2DJOPFT
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-141.193.213.21-0228"
+    type: vmess
+    server: 141.193.213.21
+    port: 8443
+    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: matrix.phonicsindia.mobi
     ws-opts:
       path: /
       headers:
-        Host: avgobeat.org
-  - name: "🇨🇦CA-158.51.123.34-0227"
+        Host: matrix.phonicsindia.mobi
+  - name: "🏁RELAY-203.30.191.193-0060"
     type: vmess
-    server: avgobeat.org
+    server: 203.30.191.193
     port: 443
-    uuid: ee716238-0808-4db5-a6be-145dab475114
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: avgobeat.org
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /
+      path: /A2DJOPFT
       headers:
-        Host: avgobeat.org
-  - name: "🇪🇸ES-5.188.181.201-0228"
-    type: ss
-    server: 5.188.181.201
-    port: 9040
-    cipher: aes-256-cfb
-    password: p9z5BVADH2YFs3MN
-  - name: "🏁RELAY-23.227.38.39-0069"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-188.114.99.11-0059"
     type: vmess
-    server: 23.227.38.39
+    server: 188.114.99.11
     port: 443
-    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: oplg1.zhujicn2.com
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /5QNROSRV
+      path: /A2DJOPFT
       headers:
-        Host: oplg1.zhujicn2.com
-  - name: "🏁RELAY-185.162.228.228-0068"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-23.227.38.40-0058"
     type: vmess
-    server: 185.162.228.228
+    server: 23.227.38.40
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-203.24.108.8-0067"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.30.190.192-0057"
     type: vmess
-    server: 203.24.108.8
+    server: 203.30.190.192
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-203.30.188.188-0066"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.30.189.191-0056"
     type: vmess
-    server: 203.30.188.188
+    server: 203.30.189.191
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-203.30.190.190-0065"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.30.188.190-0055"
     type: vmess
-    server: 203.30.190.190
+    server: 203.30.188.190
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-23.227.38.38-0064"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.24.108.10-0054"
     type: vmess
-    server: 23.227.38.38
+    server: 203.24.108.10
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-190.93.246.2-0063"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-66.235.200.22-0053"
     type: vmess
-    server: 190.93.246.2
+    server: 66.235.200.22
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🇩🇪DE-172.104.240.130-0237"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-185.162.228.230-0052"
     type: vmess
-    server: vlesse.fsonwon.tech
-    port: 8080
-    uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: vlesse.fsonwon.tech
-    ws-opts:
-      path: /
-      headers:
-        Host: vlesse.fsonwon.tech
-  - name: "🏁RELAY-190.93.245.2-0062"
-    type: vmess
-    server: 190.93.245.2
+    server: 185.162.228.230
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-141.101.114.30-0061"
+        Host: lg10.cfcdn1.xyz
+  - name: "🇦🇺AU-162.4.84.241-0051"
     type: vmess
-    server: 141.101.114.30
+    server: cf-lt.sharecentre.online
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: hk.sharecentre.online
     ws-opts:
-      path: /ECTCJ0DF
+      path: /shirker
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-141.101.115.30-0060"
-    type: vmess
-    server: 141.101.115.30
-    port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.trump2023.us
-    ws-opts:
-      path: /ECTCJ0DF
-      headers:
-        Host: lg1.trump2023.us
-  - name: "🇩🇪DE-172.104.240.130-0241"
-    type: vmess
-    server: vlesse.fsonwon.tech
-    port: 443
-    uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: vlesse.fsonwon.tech
-    ws-opts:
-      path: /
-      headers:
-        Host: vlesse.fsonwon.tech
-  - name: "🇸🇬SG-18.143.123.35-0059"
-    type: vmess
-    server: 18.143.123.35
-    port: 80
-    uuid: 68df4838-46d0-4b5b-c3f0-a40ec7063245
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.212.150-0058"
-    type: vmess
-    server: 198.41.212.150
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash6.ssr-free.xyz
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🇺🇸US-192.9.250.241-0244"
+        Host: hk.sharecentre.online
+  - name: "🇺🇸US-192.9.250.241-0239"
     type: vmess
     server: 192.9.250.241
     port: 443
@@ -323,142 +279,41 @@ proxies:
       path: /
       headers:
         Host: avgobeat.org
-  - name: "🏁RELAY-172.64.80.1-0245"
-    type: vmess
-    server: 172.64.80.1
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: v2ray1.dozapp.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: v2ray1.dozapp.xyz
-  - name: "🏁RELAY-104.17.191.85-0056"
-    type: vmess
-    server: 104.17.191.85
-    port: 2095
-    uuid: e3dba91f-b31c-473a-8f17-92e1dedda38f
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: dknbyn3lw16n5elj.gongyiyun.cf
-    ws-opts:
-      path: /
-      headers:
-        Host: dknbyn3lw16n5elj.gongyiyun.cf
-  - name: "🏁RELAY-172.64.155.209-0247"
-    type: vmess
-    server: chatgpt.com
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: v2ray1.dozapp.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: v2ray1.dozapp.xyz
-  - name: "🏁RELAY-104.16.0.1-0248"
-    type: vmess
-    server: 104.16.0.1
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: v2ray1.dozapp.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: v2ray1.dozapp.xyz
-  - name: "🇬🇧GB-141.98.101.182-0249"
+  - name: "🇺🇸US-38.114.114.49-0050"
     type: ss
-    server: 141.98.101.182
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🇬🇧GB-141.98.101.179-0250"
-    type: ss
-    server: 141.98.101.179
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🇬🇧GB-141.98.101.181-0251"
-    type: ss
-    server: 141.98.101.181
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🇬🇧GB-141.98.101.178-0252"
-    type: ss
-    server: 141.98.101.178
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🏁RELAY-104.18.62.179-0055"
-    type: vmess
-    server: 104.18.62.179
-    port: 443
-    uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: v2.chigua.tk
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: v2.chigua.tk
-  - name: "🇺🇸US-38.75.136.21-0054"
-    type: ss
-    server: 38.75.136.21
-    port: 6679
-    cipher: aes-256-gcm
-    password: TEzjfAYq2IjtuoS
-  - name: "🇺🇸US-167.88.61.14-0053"
-    type: ss
-    server: 167.88.61.14
-    port: 8090
-    cipher: aes-256-gcm
-    password: PCnnH6SQSnfoS27
-  - name: "🇺🇸US-167.88.61.14-0052"
-    type: ss
-    server: 167.88.61.14
-    port: 8080
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-5.161.114.91-0257"
-    type: vmess
-    server: 5.161.114.91
-    port: 26613
-    uuid: 2c10a354-ca2d-4db3-d8f6-6f89f5117c9f
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇺🇸US-198.147.22.87-0258"
-    type: ss
-    server: 198.147.22.87
-    port: 33998
-    cipher: aes-256-gcm
-    password: NHwQTPLCfaTMSqTnU3mjcSxe
-  - name: "🇺🇸US-38.143.66.64-0051"
-    type: ss
-    server: 38.143.66.64
-    port: 5601
+    server: 38.114.114.49
+    port: 3389
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
-  - name: "🏁RELAY-141.193.213.21-0050"
+  - name: "🇺🇸US-169.197.143.223-0241"
+    type: vmess
+    server: avgobeat.org
+    port: 443
+    uuid: ee716238-0808-4db5-a6be-145dab475114
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: avgobeat.org
+    ws-opts:
+      path: /
+      headers:
+        Host: avgobeat.org
+  - name: "🇺🇸US-204.28.128.85-0242"
+    type: vmess
+    server: 204.28.128.85
+    port: 443
+    uuid: ee716238-0808-4db5-a6be-145dab475114
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: avgobeat.org
+    ws-opts:
+      path: /
+      headers:
+        Host: avgobeat.org
+  - name: "🏁RELAY-141.193.213.20-0048"
     type: vmess
     server: news.microsoft.com
     port: 443
@@ -472,67 +327,11 @@ proxies:
       path: /share
       headers:
         Host: us.awsbest.com
-  - name: "🇸🇨SC-154.94.224.6-0049"
+  - name: "🇯🇵JP-168.110.63.247-0244"
     type: vmess
-    server: stock.hostmonit.com
-    port: 443
-    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: sg-ovh.sharecentre.online
-    ws-opts:
-      path: /shirker
-      headers:
-        Host: sg-ovh.sharecentre.online
-  - name: "🏁RELAY-141.101.114.20-0048"
-    type: vmess
-    server: 141.101.114.20
-    port: 443
-    uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: clash1.trump2023.net
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: clash1.trump2023.net
-  - name: "🇲🇴MO-45.64.22.55-0263"
-    type: vmess
-    server: 45.64.22.55
-    port: 443
-    uuid: c13be7b9-bb72-4424-bb2f-00c468f4f282
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: w.800876.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: w.800876.xyz
-  - name: "🇨🇳CN-113.31.124.147-0264"
-    type: vmess
-    server: 113.31.124.147
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇸🇬SG-15.235.147.186-0266"
-    type: vmess
-    server: 15.235.147.186
-    port: 80
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
+    server: 168.110.63.247
+    port: 8081
+    uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
     alterId: 0
     cipher: auto
     network: ws
@@ -540,40 +339,33 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇩🇪DE-64.190.63.222-0267"
+  - name: "🏁RELAY-104.21.91.112-0046"
     type: vmess
-    server: gg1.tanglu.xyz
+    server: hk80.sanfen001.pics
     port: 80
-    uuid: a4d1d3dd-5097-4dd5-93fa-9b412233174f
+    uuid: e30fa02c-d604-4191-9b81-c550b32f82bc
     alterId: 0
     cipher: auto
     network: ws
-    servername: ssrsub.v02.asuka.buzz
+    servername: hk80.sanfen001.pics
     ws-opts:
-      path: /
+      path: /zh-cn/download
       headers:
-        Host: ssrsub.v02.asuka.buzz
-  - name: "🇲🇴MO-45.64.22.55-0268"
-    type: trojan
-    server: 45.64.22.55
-    port: 443
-    password: Ty33ylFA4u6A5e0NE3wRFp3DIa8lZOzC87CeKnxYgpSOSa2ZaXBjDDSY9qCcxR
-    udp: true
-    sni: flowery.meijireform.com
-  - name: "🇩🇪DE-5.75.225.35-0269"
+        Host: hk80.sanfen001.pics
+  - name: "🇻🇳VN-103.167.196.52-0045"
     type: vmess
-    server: 5.75.225.35
+    server: 103.167.196.52
     port: 80
-    uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
+    uuid: 56716a96-a265-448c-8969-03e626889580
     alterId: 0
     cipher: auto
     network: ws
-    servername: 5.75.225.35
+    servername: 103.167.196.52
     ws-opts:
       path: /
       headers:
-        Host: 5.75.225.35
-  - name: "🏁RELAY-104.19.30.243-0047"
+        Host: 103.167.196.52
+  - name: "🏁RELAY-104.19.30.243-0043"
     type: vmess
     server: 104.19.30.243
     port: 2095
@@ -586,230 +378,145 @@ proxies:
       path: /
       headers:
         Host: dknbyn3lw16n5elj.gongyiyun.cf
-  - name: "🇺🇸US-38.11.7.80-0271"
+  - name: "🏁RELAY-162.159.160.148-0041"
     type: vmess
-    server: vjp1.0bad.com
-    port: 443
-    uuid: 927094d3-d678-4763-8591-e240d0bcae87
+    server: 162.159.160.148
+    port: 8080
+    uuid: e3dba91f-b31c-473a-8f17-92e1dedda38f
     alterId: 0
     cipher: auto
     network: ws
-    tls: true
-    servername: vjp1.0bad.com
+    servername: uk.jiedian01.cf
     ws-opts:
       path: /
       headers:
-        Host: vjp1.0bad.com
-  - name: "🇩🇪DE-5.75.225.35-0272"
+        Host: uk.jiedian01.cf
+  - name: "🇸🇬SG-15.235.147.186-0040"
     type: vmess
-    server: 5.75.225.35
+    server: 15.235.147.186
     port: 80
-    uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
+    uuid: 6fea1649-425b-4092-bf53-29792152c925
     alterId: 0
     cipher: auto
     network: ws
+    servername: 15.235.147.186
     ws-opts:
-      path: /
+      path: /sshkit/Ertusg86/635014638c264/
       headers:
-        Host: 
-  - name: "🏁RELAY-198.41.203.1-0273"
+        Host: 15.235.147.186
+  - name: "🏁RELAY-172.67.172.155-0250"
     type: vmess
-    server: 198.41.203.1
+    server: cf.090227.xyz
     port: 443
-    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.cfcdn2.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: lg1.cfcdn2.xyz
-  - name: "🇲🇴MO-45.64.22.22-0274"
-    type: vmess
-    server: 45.64.22.22
-    port: 443
-    uuid: 4bd74c27-d23a-4083-be2a-5c2c139dadb4
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: g.pgypgykmoljklj.xyz
+    servername: vmess.lbw666.dpdns.org
     ws-opts:
       path: /
       headers:
-        Host: g.pgypgykmoljklj.xyz
-  - name: "🇺🇸US-38.121.43.71-0275"
-    type: ss
-    server: 38.121.43.71
-    port: 8888
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇺🇸US-38.114.114.19-0276"
-    type: ss
-    server: 38.114.114.19
-    port: 5003
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🏁RELAY-198.41.212.150-0277"
-    type: vmess
-    server: 198.41.212.150
+        Host: vmess.lbw666.dpdns.org
+  - name: "🇲🇴MO-45.64.22.41-0039"
+    type: trojan
+    server: 45.64.22.41
     port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    password: f2117e99-9b6e-47fd-b0a9-634a0b15b998
+    udp: true
+    sni: jgw2.gaox.ml
+  - name: "🏁RELAY-141.193.213.20-0252"
+    type: vmess
+    server: 141.193.213.20
+    port: 8443
+    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: clash6.ssr-free.xyz
+    servername: matrix.phonicsindia.mobi
     ws-opts:
       path: /
       headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🇨🇦CA-134.195.196.231-0278"
-    type: ss
-    server: 134.195.196.231
-    port: 7001
-    cipher: aes-256-gcm
-    password: RexnBgU7EV5ADxG
-  - name: "🇩🇪DE-213.202.233.24-0279"
+        Host: matrix.phonicsindia.mobi
+  - name: "🇲🇴MO-45.64.22.55-0038"
     type: vmess
-    server: 213.202.233.24
+    server: 45.64.22.55
     port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
+    uuid: d217db0c-0faa-4270-ea38-e6093d9774e3
+    alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: www.76555781.xyz
+    servername: h2.800876.xyz
     ws-opts:
       path: /
       headers:
-        Host: www.76555781.xyz
-  - name: "🇩🇪DE-8.209.80.231-0280"
+        Host: h2.800876.xyz
+  - name: "🇮🇷IR-94.101.181.171-0037"
     type: vmess
-    server: 8.209.80.231
+    server: 94.101.181.171
     port: 80
-    uuid: 0f1f1cca-56dc-4feb-8b4b-50ab074f4467
+    uuid: 0d49958b-5d9a-4755-9353-f3c4567195f7
     alterId: 0
     cipher: auto
     network: ws
-    servername: w1.800876.xyz
+    servername: 94.101.181.171
     ws-opts:
-      path: /
+      path: /ray
       headers:
-        Host: w1.800876.xyz
-  - name: "🇩🇪DE-5.75.255.196-0281"
+        Host: 94.101.181.171
+  - name: "🇪🇸ES-5.188.181.201-0255"
+    type: ss
+    server: 5.188.181.201
+    port: 9011
+    cipher: aes-256-cfb
+    password: M3t2ZEQcMGRWBjRa
+  - name: "🇪🇸ES-5.188.181.201-0256"
+    type: ss
+    server: 5.188.181.201
+    port: 9001
+    cipher: aes-256-cfb
+    password: UkXRsXvR6buDMG2Y
+  - name: "🇪🇸ES-5.188.181.201-0257"
+    type: ss
+    server: 5.188.181.201
+    port: 9054
+    cipher: aes-256-cfb
+    password: VcFuyXvND2yQWSFY
+  - name: "🇪🇸ES-5.188.181.201-0258"
+    type: ss
+    server: 5.188.181.201
+    port: 9031
+    cipher: aes-256-cfb
+    password: BwcAUZk8hUFAkDGN
+  - name: "🏁RELAY-103.21.244.160-0035"
     type: vmess
-    server: 5.75.255.196
-    port: 80
-    uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
+    server: 103.21.244.160
+    port: 2086
+    uuid: e3cfb09c-deb9-4a83-d5e3-1c96ea2d93b1
     alterId: 0
     cipher: auto
     network: ws
+    servername: azstu.cloudflare.quest
     ws-opts:
-      path: /
+      path: /aries
       headers:
-        Host: 
-  - name: "🏁RELAY-198.41.212.123-0282"
+        Host: azstu.cloudflare.quest
+  - name: "🏁RELAY-104.20.36.161-0033"
     type: vmess
-    server: 198.41.212.123
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    server: racknerd.com
+    port: 2086
+    uuid: e3cfb09c-deb9-4a83-d5e3-1c96ea2d93b1
     alterId: 0
     cipher: auto
     network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
+    servername: azstu.cloudflare.quest
     ws-opts:
-      path: /
+      path: /aries
       headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-190.93.244.200-0283"
-    type: vmess
-    server: 190.93.244.200
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-190.93.245.170-0284"
-    type: vmess
-    server: 190.93.245.170
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-190.93.246.195-0285"
-    type: vmess
-    server: 190.93.246.195
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-198.41.203.5-0286"
-    type: vmess
-    server: 198.41.203.5
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-141.101.115.134-0287"
-    type: vmess
-    server: 141.101.115.134
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-141.101.114.134-0288"
-    type: vmess
-    server: 141.101.114.134
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: opfr1.v2rayfree1.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: opfr1.v2rayfree1.xyz
-  - name: "🏁RELAY-203.30.188.120-0289"
+        Host: azstu.cloudflare.quest
+  - name: "🏁RELAY-203.30.188.120-0032"
     type: vmess
     server: 203.30.188.120
     port: 443
@@ -820,79 +527,401 @@ proxies:
     tls: true
     servername: opfr1.v2rayfree1.xyz
     ws-opts:
-      path: /
+      path: /IYKLD53M
       headers:
         Host: opfr1.v2rayfree1.xyz
-  - name: "🇺🇸US-5.161.123.231-0290"
+  - name: "🇪🇸ES-5.188.181.201-0262"
+    type: ss
+    server: 5.188.181.201
+    port: 9014
+    cipher: aes-256-cfb
+    password: KnJGad3FqTvjqbaX
+  - name: "🏁RELAY-141.101.114.134-0031"
     type: vmess
-    server: 5.161.123.231
-    port: 8081
-    uuid: 0a4da98b-7d4a-4c35-ce23-b6dc6d9bdb64
+    server: 141.101.114.134
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
     alterId: 0
     cipher: auto
     network: ws
-    servername: 5.161.123.231
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🏁RELAY-141.101.115.134-0030"
+    type: vmess
+    server: 141.101.115.134
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🏁RELAY-198.41.203.5-0029"
+    type: vmess
+    server: 198.41.203.5
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🏁RELAY-190.93.246.195-0028"
+    type: vmess
+    server: 190.93.246.195
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🏁RELAY-190.93.245.170-0027"
+    type: vmess
+    server: 190.93.245.170
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🏁RELAY-190.93.244.200-0026"
+    type: vmess
+    server: 190.93.244.200
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🇩🇪DE-213.202.208.199-0269"
+    type: ss
+    server: 213.202.208.199
+    port: 7001
+    cipher: aes-256-gcm
+    password: RexnBgU7EV5ADxG
+  - name: "🇬🇧GB-82.38.31.178-0270"
+    type: ss
+    server: 82.38.31.178
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🏁RELAY-198.41.212.123-0025"
+    type: vmess
+    server: 198.41.212.123
+    port: 443
+    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opfr1.v2rayfree1.xyz
+    ws-opts:
+      path: /IYKLD53M
+      headers:
+        Host: opfr1.v2rayfree1.xyz
+  - name: "🇩🇪DE-47.91.78.144-0024"
+    type: vmess
+    server: 47.91.78.144
+    port: 80
+    uuid: 0f1f1cca-56dc-4feb-8b4b-50ab074f4467
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: w1.800876.xyz
+    ws-opts:
+      path: /?ed=2048
+      headers:
+        Host: w1.800876.xyz
+  - name: "🏁RELAY-172.64.155.209-0273"
+    type: vmess
+    server: 172.64.155.209
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: v2ray1.dozapp.xyz
     ws-opts:
       path: /
       headers:
-        Host: 5.161.123.231
-  - name: "🇮🇷IR-94.101.181.171-0291"
+        Host: v2ray1.dozapp.xyz
+  - name: "🏁RELAY-172.64.155.209-0274"
     type: vmess
-    server: 94.101.181.171
-    port: 80
-    uuid: 0d49958b-5d9a-4755-9353-f3c4567195f7
+    server: chatgpt.com
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
     alterId: 0
     cipher: auto
     network: ws
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: v2ray1.dozapp.xyz
+  - name: "🇮🇷IR-37.152.187.109-0023"
+    type: vmess
+    server: 37.152.187.109
+    port: 80
+    uuid: 86336e12-ac06-4604-8389-461485a845ae
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: 37.152.187.109
+    ws-opts:
+      path: /ray
+      headers:
+        Host: 37.152.187.109
+  - name: "🏁RELAY-172.64.80.1-0276"
+    type: vmess
+    server: 172.64.80.1
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: v2ray1.dozapp.xyz
+  - name: "🇬🇧GB-57.129.132.223-0277"
+    type: vmess
+    server: 57.129.132.223
+    port: 80
+    uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: google.com
+    ws-opts:
+      path: /
+      headers:
+        Host: google.com
+  - name: "🏁RELAY-172.67.161.144-0278"
+    type: vmess
+    server: 172.67.161.144
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: v2ray1.dozapp.xyz
+  - name: "🏁RELAY-104.16.0.1-0279"
+    type: vmess
+    server: 104.16.0.1
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: v2ray1.dozapp.xyz
+  - name: "🏁RELAY-141.101.114.100-0022"
+    type: vmess
+    server: 141.101.114.100
+    port: 443
+    uuid: 4679f00e-90ce-430d-9714-6a19367ba112
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: v2ray1.zhujicn2.org
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: v2ray1.zhujicn2.org
+  - name: "🏁RELAY-198.41.203.6-0021"
+    type: vmess
+    server: 198.41.203.6
+    port: 443
+    uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fr1.trump2023.org
+    ws-opts:
+      path: /9JZFDTKE
+      headers:
+        Host: fr1.trump2023.org
+  - name: "🏁RELAY-198.41.203.1-0020"
+    type: vmess
+    server: 198.41.203.1
+    port: 443
+    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg1.cfcdn2.xyz
+    ws-opts:
+      path: /VHONOFZ3
+      headers:
+        Host: lg1.cfcdn2.xyz
+  - name: "🏁RELAY-198.41.212.150-0019"
+    type: vmess
+    server: 198.41.212.150
+    port: 443
+    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: clash6.ssr-free.xyz
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: clash6.ssr-free.xyz
+  - name: "🏁RELAY-198.41.212.155-0018"
+    type: vmess
+    server: 198.41.212.155
+    port: 443
+    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg1.cfcdn2.xyz
+    ws-opts:
+      path: /VHONOFZ3
+      headers:
+        Host: lg1.cfcdn2.xyz
+  - name: "🇭🇰HK-47.86.90.31-0285"
+    type: vmess
+    server: 47.86.90.31
+    port: 443
+    uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: bywxdhirqkjj8xaz.v.3dns.vip
+    ws-opts:
+      path: /
+      headers:
+        Host: bywxdhirqkjj8xaz.v.3dns.vip
+  - name: "🏁RELAY-162.159.128.7-0286"
+    type: vmess
+    server: 162.159.128.7
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
     ws-opts:
       path: /
       headers:
         Host: 
-  - name: "🏁RELAY-203.24.108.8-0292"
+  - name: "🏁RELAY-203.24.108.10-0287"
     type: vmess
-    server: 203.24.108.8
+    server: 203.24.108.10
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
       path: /
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-203.30.190.190-0293"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-104.21.91.112-0288"
     type: vmess
-    server: 203.30.190.190
+    server: kr1.sanfen001.pics
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 4456b502-fe61-4be7-a969-aa37d924dbd2
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: kr1.sanfen001.pics
     ws-opts:
       path: /
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-23.227.38.38-0294"
+        Host: kr1.sanfen001.pics
+  - name: "🇰🇷KR-52.79.182.230-0289"
     type: vmess
-    server: 23.227.38.38
-    port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    server: 52.79.182.230
+    port: 42517
+    uuid: b5b5209f-bcbd-4bac-b044-0d179698c62d
     alterId: 0
     cipher: auto
     network: ws
-    tls: true
-    servername: lg1.trump2023.us
+    servername: 52.79.182.230
     ws-opts:
       path: /
       headers:
-        Host: lg1.trump2023.us
-  - name: "🏁RELAY-185.162.228.229-0295"
+        Host: 52.79.182.230
+  - name: "🏁RELAY-104.19.174.68-0291"
     type: vmess
-    server: 185.162.228.229
+    server: www.digitalocean.com
+    port: 80
+    uuid: a4d1d3dd-5097-4dd5-93fa-9b412233174f
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ssrsub.v01.asuka.buzz
+    ws-opts:
+      path: /
+      headers:
+        Host: ssrsub.v01.asuka.buzz
+  - name: "🇩🇪DE-64.190.63.222-0292"
+    type: vmess
+    server: gg1.tanglu.xyz
+    port: 80
+    uuid: a4d1d3dd-5097-4dd5-93fa-9b412233174f
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ssrsub.v01.asuka.buzz
+    ws-opts:
+      path: /
+      headers:
+        Host: ssrsub.v01.asuka.buzz
+  - name: "🏁RELAY-190.93.244.3-0293"
+    type: vmess
+    server: 190.93.244.3
     port: 443
     uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
@@ -904,9 +933,23 @@ proxies:
       path: /
       headers:
         Host: oplg1.zhujicn2.com
-  - name: "🏁RELAY-203.30.188.188-0297"
+  - name: "🏁RELAY-66.235.200.21-0294"
     type: vmess
-    server: 203.30.188.188
+    server: 66.235.200.21
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-190.93.244.2-0295"
+    type: vmess
+    server: 190.93.244.2
     port: 443
     uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
     alterId: 0
@@ -918,9 +961,93 @@ proxies:
       path: /
       headers:
         Host: lg1.trump2023.us
-  - name: "🇨🇳CN-106.75.218.112-0298"
+  - name: "🏁RELAY-203.24.108.9-0296"
     type: vmess
-    server: 106.75.218.112
+    server: 203.24.108.9
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-141.101.114.31-0297"
+    type: vmess
+    server: 141.101.114.31
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-203.30.190.192-0298"
+    type: vmess
+    server: 203.30.190.192
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-190.93.246.3-0299"
+    type: vmess
+    server: 190.93.246.3
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-23.227.38.40-0300"
+    type: vmess
+    server: 23.227.38.40
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.30.189.191-0301"
+    type: vmess
+    server: 203.30.189.191
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-198.41.203.5-0302"
+    type: vmess
+    server: 198.41.203.5
     port: 443
     uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
     alterId: 0
@@ -932,149 +1059,77 @@ proxies:
       path: /
       headers:
         Host: lg30.cfcdn3.xyz
-  - name: "🏁RELAY-141.101.114.120-0299"
+  - name: "🏁RELAY-203.30.191.192-0303"
     type: vmess
-    server: 141.101.114.120
+    server: 203.30.191.192
     port: 443
-    uuid: 33aa57df-1c93-4318-9fce-e850437ee781
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.cfcdn3.xyz
+    servername: oplg1.zhujicn2.com
     ws-opts:
       path: /
       headers:
-        Host: lg1.cfcdn3.xyz
-  - name: "🇫🇷FR-164.132.68.14-0300"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-188.114.99.10-0304"
     type: vmess
-    server: 164.132.68.14
+    server: 188.114.99.10
     port: 443
-    uuid: 1f4322e1-0e7e-4af2-cc09-84666ac15616
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: w1.800876.xyz
+    servername: oplg1.zhujicn2.com
     ws-opts:
       path: /
       headers:
-        Host: w1.800876.xyz
-  - name: "🇦🇪AE-185.215.235.21-0301"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-203.30.188.190-0305"
     type: vmess
-    server: 185.215.235.21
-    port: 80
-    uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: koochehpas.com
-    ws-opts:
-      path: /
-      headers:
-        Host: koochehpas.com
-  - name: "🇸🇬SG-15.235.147.186-0303"
-    type: vmess
-    server: 15.235.147.186
-    port: 80
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 15.235.147.186
-    ws-opts:
-      path: /
-      headers:
-        Host: 15.235.147.186
-  - name: "🏁RELAY-141.193.213.20-0304"
-    type: vmess
-    server: news.microsoft.com
+    server: 203.30.188.190
     port: 443
-    uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: us.awsbest.com
+    servername: lg10.cfcdn1.xyz
     ws-opts:
       path: /
       headers:
-        Host: us.awsbest.com
-  - name: "🏁RELAY-141.101.114.102-0305"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-190.93.244.4-0306"
     type: vmess
-    server: 141.101.114.102
+    server: 190.93.244.4
     port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: clash6.ssr-free.xyz
+    servername: lg10.cfcdn1.xyz
     ws-opts:
       path: /
       headers:
-        Host: clash6.ssr-free.xyz
-  - name: "🏁RELAY-104.22.25.131-0046"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-190.93.245.3-0307"
     type: vmess
-    server: 104.22.25.131
-    port: 80
-    uuid: 781be00e-1e09-4e27-a464-e14197418c8f
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: id5.v2rayserv.com
-    ws-opts:
-      path: /
-      headers:
-        Host: id5.v2rayserv.com
-  - name: "🏁RELAY-198.41.203.2-0307"
-    type: vmess
-    server: 198.41.203.2
+    server: 190.93.245.3
     port: 443
-    uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: clash1.trump2023.net
+    servername: oplg1.zhujicn2.com
     ws-opts:
       path: /
       headers:
-        Host: clash1.trump2023.net
-  - name: "🇺🇸US-47.88.52.220-0308"
-    type: vmess
-    server: 47.88.52.220
-    port: 80
-    uuid: c9fe8359-5878-4413-c80e-3ffeabc47b02
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: w.800876.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: w.800876.xyz
-  - name: "🇺🇸US-38.114.114.49-0309"
-    type: ss
-    server: 38.114.114.49
-    port: 3306
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🏁RELAY-172.67.170.169-0310"
-    type: vmess
-    server: buyvm.imkcp.eu.org
-    port: 443
-    uuid: 6fb9a750-55b8-4e6e-857b-242b795399dc
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: buyvm.imkcp.eu.org
-    ws-opts:
-      path: /
-      headers:
-        Host: buyvm.imkcp.eu.org
-  - name: "🏁RELAY-185.162.228.230-0311"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-185.162.228.230-0308"
     type: vmess
     server: 185.162.228.230
     port: 443
@@ -1088,75 +1143,140 @@ proxies:
       path: /
       headers:
         Host: lg10.cfcdn1.xyz
-  - name: "🇯🇵JP-168.110.63.247-0312"
+  - name: "🏁RELAY-188.114.99.9-0309"
     type: vmess
-    server: 168.110.63.247
-    port: 8081
-    uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+    server: 188.114.99.9
+    port: 443
+    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
     alterId: 0
     cipher: auto
     network: ws
+    tls: true
+    servername: lg1.trump2023.us
     ws-opts:
       path: /
       headers:
-        Host: 
-  - name: "🇺🇸US-38.114.114.67-0313"
+        Host: lg1.trump2023.us
+  - name: "🏁RELAY-203.30.189.189-0310"
+    type: vmess
+    server: 203.30.189.189
+    port: 443
+    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg1.trump2023.us
+    ws-opts:
+      path: /
+      headers:
+        Host: lg1.trump2023.us
+  - name: "🏁RELAY-141.101.114.32-0311"
+    type: vmess
+    server: 141.101.114.32
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.30.188.189-0312"
+    type: vmess
+    server: 203.30.188.189
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🇺🇸US-23.11.33.159-0017"
+    type: vmess
+    server: cacerts.digicert.com
+    port: 443
+    uuid: c6747da4-fb2e-4a2a-bdb7-8614bdd6b0b3
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: sg1-v2ray.sshkit.org
+    ws-opts:
+      path: /sshkit/1736960111/63859b5b38f53/
+      headers:
+        Host: sg1-v2ray.sshkit.org
+  - name: "🏁RELAY-141.101.114.102-0314"
+    type: vmess
+    server: 141.101.114.102
+    port: 443
+    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: clash6.ssr-free.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: clash6.ssr-free.xyz
+  - name: "🏁RELAY-198.41.203.2-0315"
+    type: vmess
+    server: 198.41.203.2
+    port: 443
+    uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: clash1.trump2023.net
+    ws-opts:
+      path: /
+      headers:
+        Host: clash1.trump2023.net
+  - name: "🇭🇰HK-20.187.85.198-0316"
+    type: trojan
+    server: 20.187.85.198
+    port: 443
+    password: b26e31e5-eac1-45b0-9069-83830bd69521
+    udp: true
+    sni: hkt.iamnotagoodman.com
+  - name: "🏁RELAY-203.30.190.191-0317"
+    type: vmess
+    server: 203.30.190.191
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🇺🇸US-38.114.114.67-0318"
     type: ss
     server: 38.114.114.67
     port: 6697
     cipher: aes-256-gcm
     password: TEzjfAYq2IjtuoS
-  - name: "🇺🇸US-38.75.136.21-0314"
+  - name: "🇺🇸US-38.75.136.21-0319"
     type: ss
     server: 38.75.136.21
     port: 8080
     cipher: aes-256-gcm
     password: KixLvKzwjekG00rm
-  - name: "🇦🇺AU-185.167.116.253-0315"
+  - name: "🇦🇺AU-185.167.116.253-0320"
     type: ss
     server: 185.167.116.253
     port: 9014
     cipher: aes-256-cfb
     password: KnJGad3FqTvjqbaX
-  - name: "🇺🇸US-38.114.114.19-0316"
-    type: ss
-    server: 38.114.114.19
-    port: 5601
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇺🇸US-38.75.136.21-0317"
-    type: ss
-    server: 38.75.136.21
-    port: 5001
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇦🇺AU-185.167.116.253-0318"
-    type: ss
-    server: 185.167.116.253
-    port: 9050
-    cipher: aes-256-cfb
-    password: FG5ddLsMPbV5CutE
-  - name: "🇺🇸US-38.114.114.19-0319"
-    type: ss
-    server: 38.114.114.19
-    port: 443
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
-  - name: "🇺🇸US-38.75.136.21-0320"
-    type: ss
-    server: 38.75.136.21
-    port: 5003
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🇺🇸US-38.143.66.99-0321"
-    type: ss
-    server: 38.143.66.99
-    port: 8118
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-  - name: "🇺🇸US-38.143.66.99-0322"
-    type: ss
-    server: 38.143.66.99
-    port: 5001
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC

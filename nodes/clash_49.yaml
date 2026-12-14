@@ -1,80 +1,85 @@
 proxies:
-  - name: "🇬🇧 机场推荐:dafei.de 英国 15"
-    type: vless
-    server: 194.147.173.117
-    port: 443
-    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-    udp: true
-    tls: true
-    servername: uk1.connectsuite.org
-  - name: "🇬🇧 机场推荐:dafei.de 英国 16"
-    type: vless
-    server: holand.nexavps.ir
-    port: 443
-    uuid: d4101f46-df60-4bcf-9e19-112639033fca
-    udp: true
-    tls: true
-    servername: holand.nexavps.ir.
-  - name: "🇬🇧_机场推荐:dafei.de_英国_17"
+  - name: "🏁RELAY-104.16.180.79-8674"
     type: vmess
-    server: uk01a.anyco.vip
+    server: 104.16.180.79
     port: 443
-    uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+    uuid: 43AE625A-F929-4B61-97AD-7CA94C1BCAC0
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: www.bing.com
     ws-opts:
-      path: /ccLS/fsldse_192.m3u8
+      path: /speedtest
       headers:
-        Host: www.bing.com
-  - name: "🇬🇧 机场推荐:dafei.de 英国 18"
-    type: vless
-    server: lond-1.turbo-tunnel.com
+        Host: 
+  - name: "🏁RELAY-104.16.176.44-8675"
+    type: vmess
+    server: 104.16.176.44
     port: 443
-    uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
-    udp: true
+    uuid: 2cd39102-0799-4c61-abb6-2e7a258f0397
+    alterId: 0
+    cipher: auto
+    network: ws
     tls: true
-    servername: lond-1.turbo-tunnel.com
-  - name: "🇸🇪 机场推荐:dafei.de 瑞典 05"
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    udp: true
-  - name: "🇲🇾 机场推荐:dafei.de 马来 02"
+    ws-opts:
+      path: /vmess
+      headers:
+        Host: 
+  - name: "🏁RELAY-104.16.108.100-8676"
+    type: vmess
+    server: 104.16.108.100
+    port: 8880
+    uuid: 4b5e4565-322f-4223-a891-78a84f189726
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /RpT6kZjkw45EenmTcDYWs
+      headers:
+        Host: 
+  - name: "🇻🇳VN-103.82.25.106-8677"
+    type: vmess
+    server: 103.82.25.106
+    port: 80
+    uuid: ec7c94b5-6ca6-4289-b44b-c6583f2c5f6c
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /fuzzyng?ed=2048
+      headers:
+        Host: 
+  - name: "🇯🇵JP-103.75.118.27-8678"
     type: ss
-    server: 47.250.88.209
-    port: 443
+    server: 103.75.118.27
+    port: 989
     cipher: aes-256-cfb
-    password: amazonskr05
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
-    type: vless
-    server: 5.222.59.141
-    port: 443
-    uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇭🇰HK-103.234.53.23-8679"
+    type: trojan
+    server: 103.234.53.23
+    port: 50014
+    password: 73658d71-be45-4495-bc3e-e69d36ce73b5
     udp: true
-    tls: true
-    servername: forall.proasist.cl
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 02"
+    sni: telewebion.com
+  - name: "🇸🇬SG-103.172.116.79-8707"
     type: ss
-    server: 157.180.117.29
-    port: 51011
+    server: 103.172.116.79
+    port: 9044
+    cipher: aes-256-cfb
+    password: KBGjZYcy4SyRShmA
+  - name: "🇻🇳VN-103.163.218.2-8708"
+    type: ss
+    server: 103.163.218.2
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇵🇰PK-103.125.147.48-8709"
+    type: ss
+    server: 103.125.147.48
+    port: 51348
     cipher: chacha20-ietf-poly1305
-    password: 2c0OXgot8N3Xx6EzhScuw1XKsKT7dSjr
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 03"
-    type: vless
-    server: storage-finland.peregrine-sub.net
-    port: 25353
-    uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-    udp: true
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 04"
-    type: vless
-    server: 45.14.201.96
-    port: 443
-    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-    udp: true
+    password: qe6peFG54F9n4u3x3
   - name: "未知 SS-01 | free-nodes"
     type: ss
     server: 202.50.253.81

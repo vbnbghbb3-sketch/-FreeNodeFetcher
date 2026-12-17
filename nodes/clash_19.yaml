@@ -1,189 +1,699 @@
 proxies:
-  - name: "🇲🇩MD-185.242.86.156-2127"
-    type: ss
-    server: 185.242.86.156
-    port: 54170
-    cipher: chacha20-ietf-poly1305
-    password: 36ZCHeabUSfKjfQEvJ4HDV
-  - name: "🇱🇺LU-202.78.162.5-2129"
+  - name: "🇧🇬BG-95.164.37.67-1833"
     type: vmess
-    server: 202.78.162.5
+    server: 95.164.37.67
     port: 443
-    uuid: 118287d2-e968-42e1-80d0-12fa2f5d38d6
+    uuid: 81594e2a-a2a1-4190-9a62-dc389f829807
+    alterId: 0
+    cipher: auto
+    network: grpc
+    tls: true
+  - name: "🏁RELAY-23.227.60.184-1834"
+    type: vmess
+    server: 23.227.60.184
+    port: 2096
+    uuid: 73376c70-3108-11ee-9710-1239d0255272
+    alterId: 0
+    cipher: auto
+    network: grpc
+    tls: true
+  - name: "🇫🇷FR-146.70.158.111-1835"
+    type: vmess
+    server: 146.70.158.111
+    port: 443
+    uuid: 11ae0edd-2f63-4495-8683-037abbda9986
+    alterId: 0
+    cipher: auto
+    network: grpc
+    tls: true
+  - name: "🏁RELAY-104.31.16.3-1836"
+    type: vmess
+    server: 104.31.16.3
+    port: 2087
+    uuid: 98bd45bd-ad4a-4480-87b2-84f81c09aaa8
+    alterId: 0
+    cipher: auto
+    network: grpc
+    tls: true
+  - name: "🏁RELAY-162.159.142.9-1837"
+    type: vmess
+    server: cacerts.digicert.com
+    port: 443
+    uuid: c6747da4-fb2e-4a2a-bdb7-8614bdd6b0b3
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: sahand.serveminecraft.net
+    servername: sg1-v2ray.sshkit.org
+    ws-opts:
+      path: /sshkit/1736960111/63859b5b38f53/
+      headers:
+        Host: sg1-v2ray.sshkit.org
+  - name: "🇨🇳CN-36.27.223.98-1838"
+    type: vmess
+    server: r.s.n.k.k.y.y.3.b.hk10-vm5.entry.v51124-1.qpon
+    port: 13483
+    uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+    alterId: 1
+    cipher: auto
+    network: ws
+    servername: speedtest-bgp-01-10.entry-0.chinasnow.net
     ws-opts:
       path: /
       headers:
-        Host: sahand.serveminecraft.net
-  - name: "🇫🇷FR-193.243.147.128-2131"
-    type: ss
-    server: 193.243.147.128
-    port: 40368
-    cipher: aes-256-gcm
-    password: 7BcLdsO1WweoGD0X
-  - name: "🇱🇺LU-202.78.162.5-2136"
+        Host: speedtest-bgp-01-10.entry-0.chinasnow.net
+  - name: "🇯🇵JP-47.74.21.73-1839"
     type: vmess
-    server: 202.78.162.5
+    server: 47.74.21.73
     port: 443
-    uuid: 716eded6-2201-4dbd-9d63-1638c9e8e677
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: pendar.onthewifi.com
+    servername: jp.sharecentre.online
     ws-opts:
-      path: /
+      path: /shirker
       headers:
-        Host: pendar.onthewifi.com
-  - name: "🇺🇸US-96.43.91.60-2143"
+        Host: jp.sharecentre.online
+  - name: "🇬🇧GB-185.160.24.45-1840"
     type: vmess
-    server: 96.43.91.60
-    port: 443
-    uuid: 3bfb43e2-7dfe-4757-86ee-1ce9fb9fd13a
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 96.43.91.60
-    ws-opts:
-      path: /path/310910211916
-      headers:
-        Host: 96.43.91.60
-  - name: "🏁RELAY-104.19.45.117-2151"
-    type: vmess
-    server: 104.19.45.117
-    port: 443
-    uuid: 3b5e258e-8c5e-45d3-b7d2-02c8f5fc0bb2
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.19.45.117
-    ws-opts:
-      path: /
-      headers:
-        Host: 104.19.45.117
-  - name: "🇸🇬SG-139.99.61.53-2152"
-    type: vmess
-    server: 139.99.61.53
+    server: 185.160.24.45
     port: 80
-    uuid: ce3868a4-e2ca-4a6f-8731-e7e88d098886
+    uuid: 54ac298f-7cbf-400c-8dc2-520b03f030f1
     alterId: 0
     cipher: auto
     network: ws
-    servername: 139.99.61.53
+    servername: shoutingtoutiao3.10010.com
     ws-opts:
-      path: /
+      path: /images
       headers:
-        Host: 139.99.61.53
-  - name: "🇦🇺AU-103.224.212.216-2154"
+        Host: shoutingtoutiao3.10010.com
+  - name: "🏁RELAY-104.21.0.1-1841"
+    type: vmess
+    server: 104.21.0.1
+    port: 80
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: vmess.lbw666.dpdns.org
+    ws-opts:
+      path: /ws
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - name: "🇺🇸US-128.14.140.254-1842"
+    type: vmess
+    server: 128.14.140.254
+    port: 443
+    uuid: 0479eb9d-999d-4bff-ae3f-4f7cc440ce46
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: v2ray2.ssr-free2.xyz
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: v2ray2.ssr-free2.xyz
+  - name: "🏁RELAY-172.67.142.21-1843"
+    type: vmess
+    server: azsh01.1aba.cn
+    port: 18254
+    uuid: 4f946b8e-36fb-453a-a0a4-2fd64f3e6742
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: azsh01.1aba.cn
+    ws-opts:
+      path: /fly
+      headers:
+        Host: azsh01.1aba.cn
+  - name: "🇨🇿CZ-46.8.8.220-1844"
+    type: vmess
+    server: aicoo6du.com
+    port: 443
+    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+    alterId: 4
+    cipher: auto
+    network: ws
+    tls: true
+    servername: aicoo6du.com
+    ws-opts:
+      path: /ws
+      headers:
+        Host: aicoo6du.com
+  - name: "🇸🇬SG-139.162.43.159-1845"
+    type: vmess
+    server: 139.162.43.159
+    port: 80
+    uuid: 54ac298f-7cbf-400c-8dc2-520b03f030f1
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: shoutingtoutiao3.10010.com
+    ws-opts:
+      path: /images
+      headers:
+        Host: shoutingtoutiao3.10010.com
+  - name: "🏁RELAY-104.16.0.1-1846"
+    type: vmess
+    server: 104.16.0.1
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: vmess.lbw666.dpdns.org
+    ws-opts:
+      path: /ws?ed=2048
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - name: "🇦🇺AU-162.4.84.241-0025"
+    type: vmess
+    server: cf-lt.sharecentre.online
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: hk.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: hk.sharecentre.online
+  - name: "🇯🇵JP-139.162.117.173-1877"
+    type: vmess
+    server: 139.162.117.173
+    port: 443
+    uuid: 927094d3-d678-4763-8591-e240d0bcae87
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /chat
+      headers:
+        Host: 
+  - name: "🇯🇵JP-168.138.44.176-1878"
     type: trojan
-    server: us2.trojanvh.xyz
-    port: 80
-    password: 255c924c-1314-4084-9a9e-1d1a82a5cf49
+    server: 168.138.44.176
+    port: 443
+    password: 8d2d5953-d649-4034-94f2-72f2df2623da
     udp: true
-  - name: "🇺🇸US-23.224.101.102-2156"
-    type: vmess
-    server: 23.224.101.102
+  - name: "🇰🇷KR-138.2.113.248-1879"
+    type: trojan
+    server: 138.2.113.248
     port: 443
-    uuid: 946ba5df-5771-4873-a3cb-892378526147
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 23.224.101.102
-    ws-opts:
-      path: /footers
-      headers:
-        Host: 23.224.101.102
-  - name: "🏁RELAY-172.67.72.2-2161"
-    type: vmess
-    server: ping.pe
+    password: 9c822f05-cfdc-479a-9534-60f3d4127435
+    udp: true
+  - name: "🇲🇴MO-45.64.22.55-1880"
+    type: trojan
+    server: 45.64.22.55
     port: 443
-    uuid: 3a3e263d-223f-49cc-bbdb-f7e07a55e6fe
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: ping.pe
-    ws-opts:
-      path: /111111.online
-      headers:
-        Host: ping.pe
-  - name: "🏁RELAY-104.18.13.15-2166"
+    password: F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0
+    udp: true
+    sni: stutter.freetrade.link
+  - name: "🇭🇰HK-104.208.96.44-1881"
     type: vmess
-    server: workers.dev
-    port: 443
-    uuid: 7a70e0f7-170d-4ab0-82a0-c40554bfb320
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: workers.dev
-    ws-opts:
-      path: /111111.online
-      headers:
-        Host: workers.dev
-  - name: "🏁RELAY-172.67.222.46-2167"
-    type: vmess
-    server: 172.67.222.46
+    server: 104.208.96.44
     port: 80
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
+    uuid: 80e94af6-e42a-4dbc-8f4b-c5f99bf97d3d
     alterId: 0
     cipher: auto
     network: ws
-    servername: 172.67.222.46
     ws-opts:
-      path: /
+      path: /zh-cn/download
       headers:
-        Host: 172.67.222.46
-  - name: "🏁RELAY-141.193.213.20-2173"
+        Host: 
+  - name: "🏁RELAY-172.67.215.250-1882"
     type: vmess
-    server: news.microsoft.com
+    server: hk80.sanfen001.pics
+    port: 80
+    uuid: 80e94af6-e42a-4dbc-8f4b-c5f99bf97d3d
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: hk80.sanfen001.pics
+    ws-opts:
+      path: /zh-cn/download
+      headers:
+        Host: hk80.sanfen001.pics
+  - name: "🏁RELAY-141.101.114.100-1886"
+    type: vmess
+    server: 141.101.114.100
     port: 443
-    uuid: 0764a598-82c4-4b41-ba10-551a625beed5
+    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: news.microsoft.com
+    servername: lg1.cfcdn2.xyz
     ws-opts:
-      path: /
+      path: /VHONOFZ3
       headers:
-        Host: news.microsoft.com
-  - name: "🏁RELAY-141.101.114.32-2176"
+        Host: lg1.cfcdn2.xyz
+  - name: "🏁RELAY-141.101.114.120-1888"
     type: vmess
-    server: 141.101.114.32
+    server: 141.101.114.120
     port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: 141.101.114.32
+    servername: clash6.ssr-free.xyz
     ws-opts:
-      path: /A2DJOPFT
+      path: /dongtaiwang.com
       headers:
-        Host: 141.101.114.32
-  - name: "🏁RELAY-203.24.108.8-2182"
+        Host: clash6.ssr-free.xyz
+  - name: "🏁RELAY-172.64.153.155-1889"
     type: vmess
-    server: 203.24.108.8
+    server: 172.64.153.155
+    port: 443
+    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: 
+  - name: "🏁RELAY-198.41.203.5-1891"
+    type: vmess
+    server: 198.41.203.5
+    port: 443
+    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg30.cfcdn3.xyz
+    ws-opts:
+      path: /ray
+      headers:
+        Host: lg30.cfcdn3.xyz
+  - name: "🏁RELAY-198.41.203.6-1893"
+    type: vmess
+    server: 198.41.203.6
+    port: 443
+    uuid: f33957e8-372e-4fba-99ed-f4db32cce9e5
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fr2.cfcdn4.xyz
+    ws-opts:
+      path: /ray
+      headers:
+        Host: fr2.cfcdn4.xyz
+  - name: "🏁RELAY-198.41.203.3-1894"
+    type: vmess
+    server: 198.41.203.3
+    port: 443
+    uuid: 33aa57df-1c93-4318-9fce-e850437ee781
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: 
+  - name: "🇺🇸US-129.146.190.42-1899"
+    type: trojan
+    server: 129.146.190.42
+    port: 443
+    password: dbf9bf9c-2c3f-474a-8031-d4c00666a989
+    udp: true
+  - name: "🇺🇸US-129.146.135.157-1900"
+    type: trojan
+    server: 129.146.135.157
+    port: 443
+    password: e23f408a-012e-4030-8b31-02022031cb50
+    udp: true
+  - name: "🇮🇳IN-152.67.160.174-1905"
+    type: trojan
+    server: 152.67.160.174
+    port: 443
+    password: 54080134-2cba-4535-8599-95650bd9aa54
+    udp: true
+  - name: "🇺🇸US-129.146.242.130-1911"
+    type: trojan
+    server: 129.146.242.130
+    port: 443
+    password: 05742120-ce23-4cc8-88f5-6d221ce45bf4
+    udp: true
+  - name: "🇮🇳IN-155.248.241.52-1913"
+    type: vmess
+    server: 155.248.241.52
+    port: 443
+    uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇻🇳VN-103.161.112.225-1918"
+    type: vmess
+    server: 103.161.112.225
+    port: 80
+    uuid: fc49716a-3594-47b2-8667-0bfba2a88e60
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /vpndata.shop
+      headers:
+        Host: 
+  - name: "🇫🇷FR-176.31.83.90-1933"
+    type: trojan
+    server: 176.31.83.90
+    port: 443
+    password: origin
+    udp: true
+  - name: "🏁RELAY-141.101.115.120-1934"
+    type: vmess
+    server: 141.101.115.120
+    port: 443
+    uuid: 33aa57df-1c93-4318-9fce-e850437ee781
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: 
+  - name: "🏁RELAY-198.41.212.100-1940"
+    type: vmess
+    server: 198.41.212.100
+    port: 443
+    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg30.cfcdn3.xyz
+    ws-opts:
+      path: /ray
+      headers:
+        Host: lg30.cfcdn3.xyz
+  - name: "🇳🇱NL-94.102.53.19-1941"
+    type: trojan
+    server: 94.102.53.19
+    port: 443
+    password: TestingServer@@
+    udp: true
+  - name: "🏁RELAY-141.101.115.100-1945"
+    type: vmess
+    server: 141.101.115.100
+    port: 443
+    uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /VHONOFZ3
+      headers:
+        Host: 
+  - name: "🇨🇦CA-148.113.141.99-1947"
+    type: trojan
+    server: 148.113.141.99
+    port: 443
+    password: HdsUZmsHQW
+    udp: true
+  - name: "🏁RELAY-198.41.212.122-1948"
+    type: vmess
+    server: 198.41.212.122
+    port: 443
+    uuid: f33957e8-372e-4fba-99ed-f4db32cce9e5
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fr2.cfcdn4.xyz
+    ws-opts:
+      path: /ray
+      headers:
+        Host: fr2.cfcdn4.xyz
+  - name: "🇺🇸US-185.212.200.75-1955"
+    type: trojan
+    server: 185.212.200.75
+    port: 443
+    password: Sp3eDVp
+    udp: true
+  - name: "🏁RELAY-104.21.47.75-1956"
+    type: vmess
+    server: buyvm.imkcp.eu.org
+    port: 443
+    uuid: 6fb9a750-55b8-4e6e-857b-242b795399dc
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: buyvm.imkcp.eu.org
+    ws-opts:
+      path: /imkcpyyds
+      headers:
+        Host: buyvm.imkcp.eu.org
+  - name: "🇰🇷KR-130.162.141.104-1959"
+    type: vmess
+    server: 130.162.141.104
+    port: 443
+    uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /reffs7y26g0ua
+      headers:
+        Host: 
+  - name: "🏁RELAY-185.162.228.229-1963"
+    type: vmess
+    server: 185.162.228.229
+    port: 443
+    uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.cfcdn2.xyz
+    ws-opts:
+      path: /AUIKN8AU
+      headers:
+        Host: oplg1.cfcdn2.xyz
+  - name: "🏁RELAY-141.193.213.20-1967"
+    type: vmess
+    server: 141.193.213.20
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /5QNROSRV
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-141.101.114.31-1971"
+    type: vmess
+    server: 141.101.114.31
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /5QNROSRV
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-203.30.190.190-1973"
+    type: vmess
+    server: 203.30.190.190
     port: 443
     uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: 203.24.108.8
+    servername: lg1.trump2023.us
     ws-opts:
       path: /ECTCJ0DF
       headers:
-        Host: 203.24.108.8
-  - name: "🏁RELAY-173.245.49.10-2183"
+        Host: lg1.trump2023.us
+  - name: "🏁RELAY-203.30.188.188-1974"
+    type: vmess
+    server: 203.30.188.188
+    port: 443
+    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg1.trump2023.us
+    ws-opts:
+      path: /ECTCJ0DF
+      headers:
+        Host: lg1.trump2023.us
+  - name: "🏁RELAY-141.193.213.20-1975"
+    type: vmess
+    server: news.microsoft.com
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /5QNROSRV
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-103.21.244.70-1983"
+    type: vmess
+    server: 103.21.244.70
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-103.21.244.227-1989"
+    type: vmess
+    server: 103.21.244.227
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-173.245.49.238-1990"
+    type: vmess
+    server: 173.245.49.238
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-103.21.244.187-1993"
+    type: vmess
+    server: 103.21.244.187
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-203.30.191.191-1994"
+    type: vmess
+    server: 203.30.191.191
+    port: 443
+    uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.cfcdn2.xyz
+    ws-opts:
+      path: /AUIKN8AU
+      headers:
+        Host: oplg1.cfcdn2.xyz
+  - name: "🏁RELAY-172.67.115.249-1995"
+    type: vmess
+    server: 172.67.115.249
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-103.21.244.127-1996"
+    type: vmess
+    server: 103.21.244.127
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-173.245.49.111-1998"
+    type: vmess
+    server: 173.245.49.111
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-172.67.27.213-1999"
+    type: vmess
+    server: 172.67.27.213
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-172.67.199.34-2000"
+    type: vmess
+    server: 172.67.199.34
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lu.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: lu.sharecentre.online
+  - name: "🏁RELAY-173.245.49.10-2002"
     type: vmess
     server: 173.245.49.10
     port: 8443
@@ -192,150 +702,106 @@ proxies:
     cipher: auto
     network: ws
     tls: true
-    servername: 173.245.49.10
     ws-opts:
-      path: /
+      path: /8cda48b3
       headers:
-        Host: 173.245.49.10
-  - name: "🏁RELAY-104.25.52.187-2188"
+        Host: 
+  - name: "🏁RELAY-103.21.244.249-2003"
     type: vmess
-    server: 104.25.52.187
-    port: 443
-    uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
-    alterId: 1
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.25.52.187
-    ws-opts:
-      path: /y475
-      headers:
-        Host: 104.25.52.187
-  - name: "🏁RELAY-104.17.21.243-2189"
-    type: vmess
-    server: 104.17.21.243
-    port: 443
-    uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
-    alterId: 1
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.17.21.243
-    ws-opts:
-      path: /y475
-      headers:
-        Host: 104.17.21.243
-  - name: "🇨🇿CZ-46.8.8.223-2190"
-    type: vmess
-    server: superstar.jp1.srayx.xyz
-    port: 80
-    uuid: 27c4d8dc-9676-4ac4-95bf-46a0e338f82e
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: superstar.jp1.srayx.xyz
-    ws-opts:
-      path: /superstar
-      headers:
-        Host: superstar.jp1.srayx.xyz
-  - name: "🏁RELAY-104.19.7.84-2202"
-    type: vmess
-    server: 104.19.7.84
-    port: 443
-    uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
-    alterId: 1
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.19.7.84
-    ws-opts:
-      path: /y475
-      headers:
-        Host: 104.19.7.84
-  - name: "🇱🇹LT-2.57.91.92-2204"
-    type: vmess
-    server: v2ray.online
-    port: 443
-    uuid: 2F094845-E2BD-EBF7-DEB7-995992436FAF
+    server: 103.21.244.249
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: v2ray.online
     ws-opts:
-      path: /speedtest
+      path: /8cda48b3
       headers:
-        Host: v2ray.online
-  - name: "🏁RELAY-162.159.140.220-2207"
+        Host: 
+  - name: "🏁RELAY-172.64.154.102-2004"
     type: vmess
-    server: speed.cloudflare.com
+    server: 172.64.154.102
     port: 443
-    uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: speed.cloudflare.com
     ws-opts:
-      path: /vmess
+      path: /dongtaiwang.com
       headers:
-        Host: speed.cloudflare.com
-  - name: "🏁RELAY-104.19.36.160-2209"
+        Host: 
+  - name: "🏁RELAY-66.235.200.21-2007"
     type: vmess
-    server: 104.19.36.160
+    server: 66.235.200.21
     port: 443
-    uuid: ad806487-2d26-4636-98b6-ab85cc8521f7
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.19.36.160
-    ws-opts:
-      path: /
-      headers:
-        Host: 104.19.36.160
-  - name: "🏁RELAY-104.19.110.34-2210"
-    type: vmess
-    server: 104.19.110.34
-    port: 443
-    uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
-    alterId: 1
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.19.110.34
-    ws-opts:
-      path: /y475
-      headers:
-        Host: 104.19.110.34
-  - name: "🏁RELAY-141.193.213.21-2211"
-    type: vmess
-    server: 141.193.213.21
-    port: 443
-    uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: 141.193.213.21
+    servername: oplg1.zhujicn2.com
     ws-opts:
-      path: /9JZFDTKE
+      path: /5QNROSRV
       headers:
-        Host: 141.193.213.21
-  - name: "🇺🇸US-15.204.31.63-2232"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-203.30.190.191-2008"
     type: vmess
-    server: 15.204.31.63
-    port: 80
-    uuid: ab4a729f-e4d4-4a78-8c24-3107c5e4faee
+    server: 203.30.190.191
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
     alterId: 0
     cipher: auto
     network: ws
-    servername: 15.204.31.63
+    tls: true
+    servername: oplg1.zhujicn2.com
     ws-opts:
-      path: /
+      path: /5QNROSRV
       headers:
-        Host: 15.204.31.63
-  - name: "🏁RELAY-203.30.189.190-2235"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-173.245.49.55-2009"
+    type: vmess
+    server: 173.245.49.55
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-141.101.115.120-2015"
+    type: vmess
+    server: 141.101.115.120
+    port: 443
+    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: clash6.ssr-free.xyz
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: clash6.ssr-free.xyz
+  - name: "🏁RELAY-203.24.108.10-2022"
+    type: vmess
+    server: 203.24.108.10
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg10.cfcdn1.xyz
+    ws-opts:
+      path: /A2DJOPFT
+      headers:
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-203.30.189.190-2029"
     type: vmess
     server: 203.30.189.190
     port: 443
@@ -344,245 +810,28 @@ proxies:
     cipher: auto
     network: ws
     tls: true
-    servername: 203.30.189.190
+    servername: oplg1.zhujicn2.com
     ws-opts:
       path: /5QNROSRV
       headers:
-        Host: 203.30.189.190
-  - name: "🏁RELAY-141.193.213.20-2236"
+        Host: oplg1.zhujicn2.com
+  - name: "🏁RELAY-66.235.200.22-2031"
     type: vmess
-    server: 141.193.213.20
+    server: 66.235.200.22
     port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: 141.193.213.20
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /IYKLD53M
+      path: /A2DJOPFT
       headers:
-        Host: 141.193.213.20
-  - name: "🇦🇺AU-103.224.212.216-2238"
-    type: trojan
-    server: uk1.trojanvh.xyz
-    port: 80
-    password: b640d791-ff83-4300-b509-c2a02f97f167
-    udp: true
-  - name: "🏁RELAY-190.93.244.2-2244"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-172.67.135.57-2035"
     type: vmess
-    server: 190.93.244.2
-    port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 190.93.244.2
-    ws-opts:
-      path: /ECTCJ0DF
-      headers:
-        Host: 190.93.244.2
-  - name: "🏁RELAY-104.18.6.138-2251"
-    type: vmess
-    server: 104.18.6.138
-    port: 443
-    uuid: 3b5e258e-8c5e-45d3-b7d2-02c8f5fc0bb2
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.18.6.138
-    ws-opts:
-      path: /
-      headers:
-        Host: 104.18.6.138
-  - name: "🏁RELAY-104.21.48.161-2254"
-    type: vmess
-    server: 104.21.48.161
-    port: 443
-    uuid: 3b5e258e-8c5e-45d3-b7d2-02c8f5fc0bb2
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.21.48.161
-    ws-opts:
-      path: /
-      headers:
-        Host: 104.21.48.161
-  - name: "🏁RELAY-104.19.174.68-2269"
-    type: vmess
-    server: www.digitalocean.com
-    port: 443
-    uuid: 3a3e263d-223f-49cc-bbdb-f7e07a55e6fe
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: www.digitalocean.com
-    ws-opts:
-      path: /111111.online
-      headers:
-        Host: www.digitalocean.com
-  - name: "🇺🇸US-23.11.33.159-2278"
-    type: vmess
-    server: cacerts.digicert.com
-    port: 443
-    uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: cacerts.digicert.com
-    ws-opts:
-      path: /
-      headers:
-        Host: cacerts.digicert.com
-  - name: "🏁RELAY-104.18.7.138-2287"
-    type: vmess
-    server: 104.18.7.138
-    port: 443
-    uuid: 3b5e258e-8c5e-45d3-b7d2-02c8f5fc0bb2
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 104.18.7.138
-    ws-opts:
-      path: /
-      headers:
-        Host: 104.18.7.138
-  - name: "🇷🇺RU-45.136.244.181-2289"
-    type: vmess
-    server: 45.136.244.181
-    port: 80
-    uuid: a25881f3-967f-3265-bc7f-9e66857b016b
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 45.136.244.181
-    ws-opts:
-      path: /fr-unlimitxxx
-      headers:
-        Host: 45.136.244.181
-  - name: "🏁RELAY-141.193.213.20-2291"
-    type: vmess
-    server: news.microsoft.com
-    port: 443
-    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: news.microsoft.com
-    ws-opts:
-      path: /5QNROSRV
-      headers:
-        Host: news.microsoft.com
-  - name: "🇩🇪DE-143.42.21.187-2292"
-    type: vmess
-    server: 143.42.21.187
-    port: 443
-    uuid: 927094d3-d678-4763-8591-e240d0bcae87
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /chat
-      headers:
-        Host: 
-  - name: "🇦🇺AU-172.105.255.4-2294"
-    type: vmess
-    server: 172.105.255.4
-    port: 443
-    uuid: 927094d3-d678-4763-8591-e240d0bcae87
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /chat
-      headers:
-        Host: 
-  - name: "🇸🇬SG-202.79.172.53-2295"
-    type: vmess
-    server: 202.79.172.53
-    port: 443
-    uuid: 30216206-14b7-40e7-995d-61c1219ba584
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/220128071100
-      headers:
-        Host: 
-  - name: "🇰🇷KR-27.124.8.141-2296"
-    type: vmess
-    server: 27.124.8.141
-    port: 443
-    uuid: c7e645be-1704-4f0a-afe9-8b21f9c711d6
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/220128071100
-      headers:
-        Host: 
-  - name: "🇸🇬SG-143.198.219.182-2311"
-    type: vmess
-    server: 143.198.219.182
-    port: 80
-    uuid: e9c4ce52-9a78-4381-b6f8-23350bc4d606
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /v2ray
-      headers:
-        Host: 
-  - name: "🇯🇵JP-140.83.84.209-2315"
-    type: vmess
-    server: 140.83.84.209
-    port: 1234
-    uuid: e94247e0-d3e5-4f96-d8f3-b2144b383292
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /1234
-      headers:
-        Host: 
-  - name: "🇨🇳CN-120.226.39.25-2317"
-    type: trojan
-    server: 120.226.39.25
-    port: 19215
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2319"
-    type: trojan
-    server: 120.226.39.25
-    port: 19243
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🏁RELAY-172.67.207.209-2323"
-    type: vmess
-    server: 172.67.207.209
-    port: 2082
-    uuid: 082122a2-8479-4089-82f0-f32ba5fc5426
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /bb
-      headers:
-        Host: 
-  - name: "🏁RELAY-172.67.169.131-2330"
-    type: vmess
-    server: 172.67.169.131
+    server: 172.67.135.57
     port: 443
     uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
     alterId: 0
@@ -593,22 +842,9 @@ proxies:
       path: /AUIKN8AU
       headers:
         Host: 
-  - name: "🏁RELAY-173.245.49.23-2331"
+  - name: "🏁RELAY-172.67.70.22-2045"
     type: vmess
-    server: 173.245.49.23
-    port: 8443
-    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /8cda48b3
-      headers:
-        Host: 
-  - name: "🏁RELAY-185.162.228.110-2334"
-    type: vmess
-    server: 185.162.228.110
+    server: 172.67.70.22
     port: 443
     uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
     alterId: 0
@@ -619,147 +855,9 @@ proxies:
       path: /AUIKN8AU
       headers:
         Host: 
-  - name: "🏁RELAY-172.67.185.133-2335"
+  - name: "🏁RELAY-103.21.244.226-2048"
     type: vmess
-    server: 172.67.185.133
-    port: 443
-    uuid: 44ceb389-4cea-4ea1-eef9-11ce6f3effe6
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-172.67.178.127-2337"
-    type: vmess
-    server: 172.67.178.127
-    port: 443
-    uuid: 26b5fbcf-d199-407e-e8bf-96d7489d247d
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /123
-      headers:
-        Host: 
-  - name: "🇨🇦CA-51.161.118.38-2339"
-    type: ss
-    server: 51.161.118.38
-    port: 801
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇻🇳VN-42.96.3.193-2341"
-    type: vmess
-    server: 42.96.3.193
-    port: 80
-    uuid: ee76cecf-1219-42be-ae3f-6b8077e4cacc
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇸🇬SG-146.190.82.241-2348"
-    type: vmess
-    server: 146.190.82.241
-    port: 80
-    uuid: ee76cecf-1219-42be-ae3f-6b8077e4cacc
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇺🇸US-24.199.119.135-2352"
-    type: vmess
-    server: 24.199.119.135
-    port: 443
-    uuid: e6da31cb-6c97-4699-c412-124d5ab80856
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇱🇹LT-85.208.108.90-2355"
-    type: ss
-    server: 85.208.108.90
-    port: 2375
-    cipher: aes-256-gcm
-    password: faBAoD54k87UJG7
-  - name: "🇿🇦ZA-129.151.164.152-2356"
-    type: vmess
-    server: 129.151.164.152
-    port: 55600
-    uuid: e30f8588-2555-48b8-c354-c8e63f57232d
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇫🇮FI-65.109.184.152-2357"
-    type: vmess
-    server: 65.109.184.152
-    port: 443
-    uuid: 5cf836c8-bb7d-4eac-f0ee-bc721fb7453b
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-141.193.213.20-2360"
-    type: vmess
-    server: news.microsoft.com
-    port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: news.microsoft.com
-    ws-opts:
-      path: /ECTCJ0DF
-      headers:
-        Host: news.microsoft.com
-  - name: "🇮🇳IN-87.254.31.23-2361"
-    type: vmess
-    server: 87.254.31.23
-    port: 41647
-    uuid: aae02fcc-179b-4edc-aa69-6878ff29d01c
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /uk/getData
-      headers:
-        Host: 
-  - name: "🇨🇳CN-120.226.39.25-2362"
-    type: trojan
-    server: 120.226.39.25
-    port: 19201
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2364"
-    type: trojan
-    server: 120.226.39.25
-    port: 19240
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🏁RELAY-103.21.244.122-2365"
-    type: vmess
-    server: 103.21.244.122
+    server: 103.21.244.226
     port: 8443
     uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
     alterId: 0
@@ -770,251 +868,262 @@ proxies:
       path: /8cda48b3
       headers:
         Host: 
-  - name: "🏁RELAY-203.30.191.20-2370"
+  - name: "🏁RELAY-203.30.190.192-2050"
     type: vmess
-    server: 203.30.191.20
+    server: 203.30.190.192
     port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /dongtaiwang.com
+      path: /A2DJOPFT
       headers:
-        Host: 
-  - name: "🏁RELAY-203.30.191.18-2371"
+        Host: lg10.cfcdn1.xyz
+  - name: "🏁RELAY-103.21.244.219-2053"
     type: vmess
-    server: 203.30.191.18
-    port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /dongtaiwang.com
-      headers:
-        Host: 
-  - name: "🇸🇬SG-54.179.221.54-2373"
-    type: ss
-    server: 54.179.221.54
-    port: 443
-    cipher: aes-256-cfb
-    password: amazonskr05
-  - name: "🇱🇹LT-85.208.108.90-2374"
-    type: ss
-    server: 85.208.108.90
-    port: 6379
-    cipher: aes-256-gcm
-    password: zDNVedRFPQexG9v
-  - name: "🇺🇸US-173.82.240.199-2375"
-    type: trojan
-    server: 173.82.240.199
-    port: 44301
-    password: 6d64570c-81d4-30fa-b2e2-dce73e1a2702
-    udp: true
-    sni: lav002.jd0001.top
-  - name: "🇺🇸US-3.145.14.67-2379"
-    type: trojan
-    server: 3.145.14.67
-    port: 22222
-    password: telegram-id-directvpn
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇨🇳CN-153.101.64.221-2382"
-    type: vmess
-    server: 153.101.64.221
-    port: 40013
-    uuid: 5716c1b4-c2d3-4a9d-a9a8-5d9919d0ed8f
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /qwe123321ewq
-      headers:
-        Host: 
-  - name: "🇫🇷FR-51.38.99.96-2383"
-    type: trojan
-    server: 51.38.99.96
-    port: 443
-    password: b8808043-6566-4923-9195-e66bfb553d57
-    udp: true
-    sni: ba24.ir
-  - name: "🇰🇷KR-144.24.76.54-2387"
-    type: trojan
-    server: 144.24.76.54
+    server: 103.21.244.219
     port: 8443
-    password: cd27884b-c5af-34ec-b75f-8248077818fe
-    udp: true
-    sni: 2.hg.kr.cat77.cloud
-  - name: "🏁RELAY-23.227.38.100-2394"
-    type: vmess
-    server: 23.227.38.100
-    port: 443
-    uuid: 7b1b2fa3-e361-48cc-b73d-2c9636c76f4b
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
     alterId: 0
     cipher: auto
     network: ws
     tls: true
     ws-opts:
-      path: /UMW36262
+      path: /8cda48b3
       headers:
         Host: 
-  - name: "🇨🇳CN-120.226.39.25-2397"
-    type: trojan
-    server: 120.226.39.25
-    port: 19241
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2398"
-    type: trojan
-    server: 120.226.39.25
-    port: 19232
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2399"
-    type: trojan
-    server: 120.226.39.25
-    port: 19233
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2400"
-    type: trojan
-    server: 120.226.39.25
-    port: 19239
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2401"
-    type: trojan
-    server: 120.226.39.25
-    port: 19248
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2402"
-    type: trojan
-    server: 120.226.39.25
-    port: 19245
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2404"
-    type: trojan
-    server: 120.226.39.25
-    port: 19225
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇺🇸US-129.146.113.254-2405"
+  - name: "🏁RELAY-172.67.203.162-2057"
     type: vmess
-    server: 129.146.113.254
-    port: 44107
-    uuid: fd84746b-24ed-449f-c53e-def4b90e122e
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-172.64.154.155-2410"
-    type: vmess
-    server: 172.64.154.155
+    server: 172.67.203.162
     port: 443
-    uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+    uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
     alterId: 0
     cipher: auto
     network: ws
     tls: true
     ws-opts:
-      path: /dongtaiwang.com
+      path: /AUIKN8AU
       headers:
         Host: 
-  - name: "🇸🇬SG-13.215.191.190-2411"
-    type: ss
-    server: 13.215.191.190
+  - name: "🏁RELAY-172.64.156.232-2064"
+    type: vmess
+    server: 172.64.156.232
+    port: 8443
+    uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /8cda48b3
+      headers:
+        Host: 
+  - name: "🏁RELAY-203.24.108.8-2069"
+    type: vmess
+    server: 203.24.108.8
     port: 443
-    cipher: aes-256-cfb
-    password: amazonskr05
-  - name: "🇨🇦CA-51.161.118.38-2412"
+    uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.cfcdn2.xyz
+    ws-opts:
+      path: /AUIKN8AU
+      headers:
+        Host: oplg1.cfcdn2.xyz
+  - name: "🏁RELAY-23.227.38.38-2078"
+    type: vmess
+    server: 23.227.38.38
+    port: 443
+    uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.cfcdn2.xyz
+    ws-opts:
+      path: /AUIKN8AU
+      headers:
+        Host: oplg1.cfcdn2.xyz
+  - name: "🇸🇬SG-174.138.25.187-2086"
+    type: vmess
+    server: 174.138.25.187
+    port: 8880
+    uuid: a5c804aa-8a4d-4fd2-97a1-4f0cc1384953
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /hkaa0
+      headers:
+        Host: 
+  - name: "🏁RELAY-172.67.205.70-2090"
+    type: vmess
+    server: 172.67.205.70
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: 
+  - name: "🇬🇧GB-185.108.105.129-2099"
     type: ss
-    server: 51.161.118.38
-    port: 812
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2413"
-    type: ss
-    server: 51.161.118.38
-    port: 805
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2414"
-    type: ss
-    server: 51.161.118.38
-    port: 808
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2415"
-    type: ss
-    server: 51.161.118.38
-    port: 811
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2416"
-    type: ss
-    server: 51.161.118.38
-    port: 807
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2417"
-    type: ss
-    server: 51.161.118.38
-    port: 802
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2418"
-    type: ss
-    server: 51.161.118.38
-    port: 804
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2419"
-    type: ss
-    server: 51.161.118.38
-    port: 810
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2421"
-    type: ss
-    server: 51.161.118.38
-    port: 803
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-51.161.118.38-2422"
-    type: ss
-    server: 51.161.118.38
-    port: 800
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇱🇹LT-85.208.108.90-2423"
-    type: ss
-    server: 85.208.108.90
-    port: 2376
+    server: 185.108.105.129
+    port: 50168
     cipher: aes-256-gcm
-    password: faBAoD54k87UJG7
-  - name: "🇯🇵JP-43.207.166.104-2424"
+    password: WCuz7yrfZSCQQXSNrtGPz2HT
+  - name: "🇮🇪IE-146.70.48.53-2100"
     type: ss
-    server: 43.207.166.104
-    port: 443
-    cipher: aes-256-cfb
-    password: amazonskr05
-  - name: "🇰🇷KR-52.78.213.224-2428"
+    server: 146.70.48.53
+    port: 50168
+    cipher: aes-256-gcm
+    password: WCuz7yrfZSCQQXSNrtGPz2HT
+  - name: "🇬🇧GB-86.106.136.125-2101"
+    type: ss
+    server: 86.106.136.125
+    port: 50168
+    cipher: aes-256-gcm
+    password: WCuz7yrfZSCQQXSNrtGPz2HT
+  - name: "🇺🇸US-198.8.92.84-2102"
+    type: ss
+    server: 198.8.92.84
+    port: 40220
+    cipher: aes-256-gcm
+    password: ugyBkSEFxVEmUYSHyvxmWNj9
+  - name: "🇨🇳CN-120.236.197.205-2106"
+    type: trojan
+    server: 120.236.197.205
+    port: 3389
+    password: ba4fedf8c217c146
+    udp: true
+    sni: n2.gladns.com
+  - name: "🇺🇸US-154.17.2.112-2107"
+    type: ss
+    server: 154.17.2.112
+    port: 18335
+    cipher: chacha20-ietf-poly1305
+    password: N0KSFR6alSxjgp7T8Aa9Ce8DnCaAOYqz5lFZxe3O2I3uycYZXEDp3S34RyCDwB
+  - name: "🇺🇸US-154.17.5.184-2108"
+    type: ss
+    server: 154.17.5.184
+    port: 18331
+    cipher: chacha20-ietf-poly1305
+    password: Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS
+  - name: "🇺🇸US-154.17.2.31-2109"
+    type: ss
+    server: 154.17.2.31
+    port: 18333
+    cipher: chacha20-ietf-poly1305
+    password: Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS
+  - name: "🇮🇹IT-82.102.26.117-2120"
+    type: ss
+    server: 82.102.26.117
+    port: 33992
+    cipher: aes-256-gcm
+    password: 8n6pwAcrrv2pj6tFY2p3TbQ6
+  - name: "🇨🇦CA-138.197.174.245-2124"
+    type: ss
+    server: 138.197.174.245
+    port: 56443
+    cipher: chacha20-ietf-poly1305
+    password: yuMqkGIx6Ia0
+  - name: "🇮🇹IT-82.102.26.117-2126"
+    type: ss
+    server: 82.102.26.117
+    port: 44236
+    cipher: aes-256-gcm
+    password: FWrXcxPZjJxAN89xLgqY3Acp
+  - name: "🇩🇪DE-164.90.234.85-2128"
+    type: ss
+    server: 164.90.234.85
+    port: 18492
+    cipher: chacha20-ietf-poly1305
+    password: fdRAl4scWDTg
+  - name: "🇳🇱NL-46.182.107.45-2132"
     type: vmess
-    server: 52.78.213.224
-    port: 80
-    uuid: 6f442823-6b73-4b31-f1f5-aa1e907b051e
-    alterId: 0
+    server: 46.182.107.45
+    port: 443
+    uuid: fe5f69e7-e183-439b-950b-8221ef0651f2
+    alterId: 64
     cipher: auto
     network: ws
+    tls: true
+    servername: www.27430248.xyz
     ws-opts:
-      path: /
+      path: /footers
       headers:
-        Host: 
+        Host: www.27430248.xyz
+  - name: "🇳🇱NL-46.182.107.45-2133"
+    type: vmess
+    server: 46.182.107.45
+    port: 443
+    uuid: fe5f69e7-e183-439b-950b-8221ef0651f2
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    servername: 46.182.107.45
+    ws-opts:
+      path: /footers
+      headers:
+        Host: 46.182.107.45
+  - name: "🇬🇧GB-167.99.192.30-2138"
+    type: ss
+    server: 167.99.192.30
+    port: 3567
+    cipher: chacha20-ietf-poly1305
+    password: HGBdOKdcIer5
+  - name: "🇺🇸US-198.8.92.84-2141"
+    type: ss
+    server: 198.8.92.84
+    port: 35294
+    cipher: aes-256-gcm
+    password: J9Y2ncrdPEC38gwydNFFGBna
+  - name: "🇳🇱NL-46.182.107.39-2143"
+    type: vmess
+    server: 46.182.107.39
+    port: 443
+    uuid: d3133484-f2bf-4b0c-8d38-f8e645b67947
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    servername: www.49696760.xyz
+    ws-opts:
+      path: /footers
+      headers:
+        Host: www.49696760.xyz
+  - name: "🇳🇱NL-81.19.208.107-2144"
+    type: ss
+    server: 81.19.208.107
+    port: 50168
+    cipher: aes-256-gcm
+    password: WCuz7yrfZSCQQXSNrtGPz2HT
+  - name: "🇺🇸US-198.8.92.84-2145"
+    type: ss
+    server: 198.8.92.84
+    port: 44945
+    cipher: aes-256-gcm
+    password: F5bKkb9ggkLx4JbQrbLn7LjZ
+  - name: "🇳🇱NL-46.182.107.46-2150"
+    type: vmess
+    server: 46.182.107.46
+    port: 443
+    uuid: fe5f69e7-e183-439b-950b-8221ef0651f2
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    servername: www.27430248.xyz
+    ws-opts:
+      path: /footers
+      headers:
+        Host: www.27430248.xyz

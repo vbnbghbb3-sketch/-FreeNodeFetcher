@@ -1,4 +1,154 @@
 proxies:
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "希腊_V2CROSS.COM"
+    type: vmess
+    server: 185.155.103.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "新西兰_V2CROSS.COM"
+    type: vmess
+    server: 202.50.253.123
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.123
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "美国_Akamai科技公司CDN网络节点"
+    type: vmess
+    server: uk01a.anyco.vip
+    port: 443
+    uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: www.bing.com
+    ws-opts:
+      path: /ccLS/fsldse_192.m3u8
+      headers:
+        Host: www.bing.com
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: raw
+    tls: true
+  - name: "新西兰+V2CROSS.COM"
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "美国+联合航空通信网络(北部通用)"
+    type: ss
+    server: 76.9.109.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.114
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "日本+东京Amazon数据中心"
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    sni: hk.catxstar.com
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "美国+麻省理工学院"
+    type: vless
+    server: aisplay.ais.co.th
+    port: 80
+    uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+    udp: true
+  - name: "德国+V2CROSS.COM"
+    type: vless
+    server: 212.2.39.52
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    udp: true
+  - name: "乌克兰_V2CROSS.COM"
+    type: vmess
+    server: 178.93.212.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "英国+V2CROSS.COM"
+    type: ss
+    server: 217.79.119.67
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "新西兰+V2CROSS.COM"
+    type: ss
+    server: 202.50.253.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "芬兰+V2CROSS.COM"
+    type: vless
+    server: 164.5.225.144
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+  - name: "新西兰+V2CROSS.COM"
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   - name: "防范境外势力渗透"
     type: vmess
     server: 127.0.0.53
@@ -91,11 +241,23 @@ proxies:
     port: 443
     password: qQe1z5kU8kN6SlKnDt9Ru3Qp
     udp: true
-  - name: "📤41@oneclickvpnkeys"
+  - name: "🇩🇪15@exclavevpn"
     type: hysteria2
     server: hhhhh.apruxdomain.lol
     port: 443
     password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+    udp: true
+  - name: "@VPsave"
+    type: hysteria2
+    server: 171.22.183.158
+    port: 42848
+    password: 04920673-035c-410d-94e4-5b1469d3fb6f
+    udp: true
+  - name: "🇺🇸245706 | ⚡️Telegram = t.me/S..."
+    type: hysteria2
+    server: 179.254.94.184
+    port: 8443
+    password: 0b396097d052915ef304b40d2bda6a2d
     udp: true
   - name: "@B2Hub"
     type: hysteria2
@@ -108,12 +270,6 @@ proxies:
     server: 108.181.9.242
     port: 443
     password: 2c366360-0333-4738-9423-6d5b378e3594
-    udp: true
-  - name: "📤63@oneclickvpnkeys"
-    type: hysteria2
-    server: 45.133.210.40
-    port: 443
-    password: 3eb28e94-7137-4597-9cc1-e54481ca1f52
     udp: true
   - name: "Telegram:@v2rayng3"
     type: hysteria2
@@ -133,19 +289,13 @@ proxies:
     port: 443
     password: 74bec046f0004aa5bc280ecc4ab50465
     udp: true
-  - name: "@OutlineReleasedKey"
-    type: hysteria2
-    server: 128.254.186.163
-    port: 13337
-    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-    udp: true
   - name: "🚹100@v2ray_configs_pools"
     type: hysteria2
     server: 176.122.142.220
     port: 8444
     password: AJ02ZEa6nTedX4HpVsdk
     udp: true
-  - name: "@OutlineReleasedKey #1"
+  - name: "@OutlineReleasedKey"
     type: hysteria2
     server: 38.207.136.9
     port: 443
@@ -211,11 +361,17 @@ proxies:
     port: 5707
     password: VpNJEy
     udp: true
-  - name: "@OutlineReleasedKey #2"
+  - name: "@OutlineReleasedKey #1"
     type: hysteria2
     server: sync.lvregina.top
     port: 34433
     password: ZdckBHkteo9SFxcbcz7dVPw1
+    udp: true
+  - name: "@VPsave #2"
+    type: hysteria2
+    server: 48.102.166.185
+    port: 443
+    password: aa1277571258a76e3274aa6bb30e38aa
     udp: true
   - name: "@KAFING_2"
     type: hysteria2
@@ -229,17 +385,23 @@ proxies:
     port: 35000
     password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
     udp: true
-  - name: "@OutlineReleasedKey #3"
+  - name: "@OutlineReleasedKey #2"
     type: hysteria2
     server: 31.58.118.183
     port: 443
     password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
     udp: true
-  - name: "@OutlineReleasedKey #4"
+  - name: "@OutlineReleasedKey #3"
     type: hysteria2
     server: dc1.evilnet.lat
     port: 443
     password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+    udp: true
+  - name: "@OutlineReleasedKey #4"
+    type: hysteria2
+    server: promo.betust.net
+    port: 443
+    password: d4ca9415f0eac7897472e1e5b86d2e96
     udp: true
   - name: "@OutlineReleasedKey #5"
     type: hysteria2
@@ -248,18 +410,6 @@ proxies:
     password: d4ca9415f0eac7897472e1e5b86d2e96
     udp: true
   - name: "@OutlineReleasedKey #6"
-    type: hysteria2
-    server: promo.betust.net
-    port: 443
-    password: d4ca9415f0eac7897472e1e5b86d2e96
-    udp: true
-  - name: "@OutlineReleasedKey #7"
-    type: hysteria2
-    server: 66.90.116.144
-    port: 443
-    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-    udp: true
-  - name: "@OutlineReleasedKey #8"
     type: hysteria2
     server: 66.90.116.144
     port: 443
@@ -401,66 +551,12 @@ proxies:
     udp: true
     tls: true
     servername: senflarelink-node-0oycgn.pages.dev
-  - name: "🏳[www.v2nodes.com] vless- #1"
-    type: vless
-    server: cf.130519.xyz
-    port: 443
-    uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-    udp: true
-    tls: true
-    servername: senflarelink-node-hft9fo.pages.dev
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2..."
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #3"
     type: vless
     server: 104.26.13.31
     port: 8080
     uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
     udp: true
-  - name: "🇭🇰[www.v2nodes.com] vless-HK #1"
-    type: vless
-    server: 43.159.4.43
-    port: 443
-    uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-    udp: true
-    tls: true
-    servername: senflarelink-node-d0tqfk.pages.dev
-  - name: "🇸🇬[www.v2nodes.com] vless-SG #5"
-    type: vless
-    server: 104.18.109.147
-    port: 2052
-    uuid: c29d39bd-92a4-45db-bb61-56013998617c
-    udp: true
-  - name: "🏳[www.v2nodes.com] vless- #3"
-    type: vless
-    server: 104.16.240.35
-    port: 443
-    uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-    udp: true
-    tls: true
-    servername: senflarelink-node-p6rbgp.pages.dev
-  - name: "🇸🇬[www.v2nodes.com] vless-SG #7"
-    type: vless
-    server: 104.16.246.147
-    port: 443
-    uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-    udp: true
-    tls: true
-    servername: senflarelink-node-irfn69.pages.dev
-  - name: "🇸🇬[www.v2nodes.com] vless-SG #8"
-    type: vless
-    server: cdns.doon.eu.org
-    port: 443
-    uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-    udp: true
-    tls: true
-    servername: senflarelink-node-pytprb.pages.dev
-  - name: "🇸🇬[www.v2nodes.com] vless-SG #9"
-    type: vless
-    server: 104.16.240.59
-    port: 443
-    uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-    udp: true
-    tls: true
-    servername: senflarelink-node-6kmkbc.pages.dev
   - name: "🇨🇿[www.v2nodes.com] vless-CZ-1..."
     type: vless
     server: 144.31.174.7
@@ -477,20 +573,12 @@ proxies:
     udp: true
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #1"
     type: vless
-    server: cloud-de01.dynv6.net
-    port: 443
-    uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-    udp: true
-    tls: true
-    servername: tradingview.com
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
-    type: vless
     server: static.237.152.62.46.clients.your-server.de
     port: 8009
     uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
     udp: true
     tls: true
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
     type: vless
     server: lay-prairie-corporation-lines.trycloudflare.com
     port: 443
@@ -498,13 +586,7 @@ proxies:
     udp: true
     tls: true
     servername: lay-prairie-corporation-lines.trycloudflare.com
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
-    type: vless
-    server: 153.52.85.142
-    port: 8443
-    uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-    udp: true
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #5"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
     type: vless
     server: 179.254.166.3
     port: 443
@@ -512,7 +594,7 @@ proxies:
     udp: true
     tls: true
     servername: graphregion.cleanfoodshop.org
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
     type: vless
     server: 179.254.166.7
     port: 443
@@ -520,22 +602,20 @@ proxies:
     udp: true
     tls: true
     servername: slotsecondary.cleanfoodshop.org
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #7"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #5"
     type: vless
     server: 179.254.166.6
     port: 443
     uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
     udp: true
-    tls: true
-    servername: voucherportal.cleanfoodshop.org
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #8"
+  - name: "🏳[www.v2nodes.com] vless- #1"
     type: vless
     server: 94.159.98.82
     port: 2053
     uuid: fbe22815-0718-4eae-816f-e91c67d15b54
     udp: true
     tls: true
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #9"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
     type: vless
     server: 179.254.166.8
     port: 443
@@ -543,34 +623,6 @@ proxies:
     udp: true
     tls: true
     servername: rankbackoff.cleanfoodshop.org
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #10"
-    type: vless
-    server: 191.217.215.228
-    port: 2096
-    uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-    udp: true
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #11"
-    type: vless
-    server: 159.195.207.238
-    port: 49313
-    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-    udp: true
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #12"
-    type: vless
-    server: 216.106.187.170
-    port: 443
-    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-    udp: true
-    tls: true
-    servername: kuruish.org
-  - name: "🇪🇪[www.v2nodes.com] vless-EE-1..."
-    type: vless
-    server: 79.182.72.1
-    port: 443
-    uuid: 63752397-93b6-4508-960e-d02af372e220
-    udp: true
-    tls: true
-    servername: 4d4f0et.ee5.safetunn.shop
   - name: "🏳[www.v2nodes.com] vless- #2"
     type: vless
     server: 187.55.160.179
@@ -579,19 +631,17 @@ proxies:
     udp: true
     tls: true
     servername: alder-fen.cdn.cachefleet.com
-  - name: "🇮🇪[www.v2nodes.com] vless-IE-1..."
-    type: vless
-    server: 94.183.234.245
-    port: 443
-    uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-    udp: true
-    tls: true
-    servername: www.bing.com
-  - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
+  - name: "🇫🇷[www.v2nodes.com] vless-FR-1..."
     type: vless
     server: ov-france1.09vpn.com
     port: 80
     uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+    udp: true
+  - name: "🏳[www.v2nodes.com] vless- #3"
+    type: vless
+    server: 62.210.91.2
+    port: 23576
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
     udp: true
   - name: "🇬🇧[www.v2nodes.com] vless-GB-1..."
     type: vless
@@ -601,13 +651,13 @@ proxies:
     udp: true
     tls: true
     servername: speedtestmark.com
-  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #2"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
     type: vless
     server: 57.129.131.200
     port: 4443
     uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
     udp: true
-  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #3"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #2"
     type: vless
     server: node-uk.connectsuite.org
     port: 8443
@@ -615,7 +665,7 @@ proxies:
     udp: true
     tls: true
     servername: node-uk.connectsuite.org
-  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #4"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #3"
     type: vless
     server: b3.j-7.de5.net
     port: 443
@@ -631,49 +681,9 @@ proxies:
     udp: true
   - name: "🇮🇹[www.v2nodes.com] vless-IT-1..."
     type: vless
-    server: 82.118.16.189
-    port: 443
-    uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+    server: 202.50.253.106
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
     tls: true
-    servername: www.cloudflare.com
-  - name: "🇮🇹[www.v2nodes.com] vless-IT-1... #1"
-    type: vless
-    server: 82.118.16.187
-    port: 443
-    uuid: dc2259c4-388e-4285-ba18-df619b6672b6
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-  - name: "🇯🇵[www.v2nodes.com] vless-JP-1..."
-    type: vless
-    server: 23.175.24.62
-    port: 443
-    uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-    udp: true
-  - name: "🇰🇷[www.v2nodes.com] vless-KR-1..."
-    type: vless
-    server: 152.69.226.63
-    port: 25555
-    uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-    udp: true
-  - name: "🇱🇰[www.v2nodes.com] vless-LK-7..."
-    type: vless
-    server: 104.16.148.244
-    port: 8080
-    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-    udp: true
-  - name: "🇱🇹[www.v2nodes.com] vless-LT-1..."
-    type: vless
-    server: 45.15.179.54
-    port: 443
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    udp: true
-    tls: true
-    servername: bdc5a0t.lt4.h1clayd.click
-  - name: "🇳🇱[www.v2nodes.com] vless-NL-1..."
-    type: vless
-    server: 195.206.235.74
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
+    servername: cloudflare.com

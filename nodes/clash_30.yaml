@@ -1,71 +1,77 @@
 proxies:
-  - name: "🇺🇸US-167.88.63.99-5687"
+  - name: "🇰🇷KR-3.36.118.190-5257"
+    type: ss
+    server: 3.36.118.190
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇺🇸US-167.88.63.99-5258"
     type: ss
     server: 167.88.63.99
     port: 2376
     cipher: aes-256-gcm
     password: faBAoD54k87UJG7
-  - name: "🇦🇪AE-45.66.134.176-5688"
+  - name: "🇦🇪AE-45.66.134.176-5259"
     type: ss
     server: 45.66.134.176
     port: 807
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇯🇵JP-193.38.139.204-5690"
+  - name: "🇯🇵JP-193.38.139.204-5261"
     type: ss
     server: 193.38.139.204
     port: 806
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇺🇸US-167.88.63.99-5691"
+  - name: "🇺🇸US-167.88.63.99-5262"
     type: ss
     server: 167.88.63.99
     port: 7307
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
-  - name: "🇦🇪AE-45.66.134.176-5692"
+  - name: "🇦🇪AE-45.66.134.176-5263"
     type: ss
     server: 45.66.134.176
     port: 803
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇯🇵JP-193.38.139.204-5693"
+  - name: "🇯🇵JP-193.38.139.204-5264"
     type: ss
     server: 193.38.139.204
     port: 809
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇺🇸US-162.251.61.221-5694"
+  - name: "🇺🇸US-162.251.61.221-5265"
     type: ss
     server: 162.251.61.221
     port: 803
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇺🇸US-167.88.63.99-5695"
+  - name: "🇺🇸US-167.88.63.99-5266"
     type: ss
     server: 167.88.63.99
     port: 7306
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
-  - name: "🇦🇪AE-45.66.134.176-5697"
+  - name: "🇦🇪AE-45.66.134.176-5268"
     type: ss
     server: 45.66.134.176
     port: 811
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇦🇪AE-45.66.134.176-5698"
+  - name: "🇦🇪AE-45.66.134.176-5269"
     type: ss
     server: 45.66.134.176
     port: 805
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇨🇾CY-213.169.137.221-5699"
+  - name: "🇨🇾CY-213.169.137.221-5270"
     type: ss
     server: 213.169.137.221
     port: 989
     cipher: aes-256-cfb
     password: f8f7aCzcPKbsF8p3
-  - name: "🇺🇸US-68.183.129.197-5703"
+  - name: "🇺🇸US-68.183.129.197-5274"
     type: vmess
     server: 68.183.129.197
     port: 8080
@@ -77,7 +83,7 @@ proxies:
       path: /cctv13/hd.m3u8
       headers:
         Host: 
-  - name: "🇮🇳IN-139.59.85.231-5705"
+  - name: "🇮🇳IN-139.59.85.231-5276"
     type: vmess
     server: 139.59.85.231
     port: 8080
@@ -89,7 +95,7 @@ proxies:
       path: /cctv13/hd.m3u8
       headers:
         Host: 
-  - name: "🇩🇪DE-138.68.90.231-5708"
+  - name: "🇩🇪DE-138.68.90.231-5279"
     type: vmess
     server: 138.68.90.231
     port: 8080
@@ -101,7 +107,7 @@ proxies:
       path: /cctv13/hd.m3u8
       headers:
         Host: 
-  - name: "🇬🇧GB-165.227.231.254-5709"
+  - name: "🇬🇧GB-165.227.231.254-5280"
     type: vmess
     server: 165.227.231.254
     port: 8080
@@ -113,7 +119,21 @@ proxies:
       path: /cctv13/hd.m3u8
       headers:
         Host: 
-  - name: "🇸🇬SG-159.223.32.230-5711"
+  - name: "🇺🇸US-166.117.55.235-5281"
+    type: vmess
+    server: mycfwork.herokuapp.com
+    port: 443
+    uuid: 07a3a1e3-d52e-4acc-958e-c301681b5f09
+    alterId: 4
+    cipher: auto
+    network: ws
+    tls: true
+    servername: mycfwork.herokuapp.com
+    ws-opts:
+      path: /07a3a1e3-d52e-4acc-958e-c301681b5f09-vmess
+      headers:
+        Host: mycfwork.herokuapp.com
+  - name: "🇸🇬SG-159.223.32.230-5282"
     type: vmess
     server: 159.223.32.230
     port: 8080
@@ -125,7 +145,7 @@ proxies:
       path: /cctv13/hd.m3u8
       headers:
         Host: 
-  - name: "🇨🇦CA-138.197.165.31-5713"
+  - name: "🇨🇦CA-138.197.165.31-5284"
     type: vmess
     server: 138.197.165.31
     port: 8080
@@ -137,7 +157,7 @@ proxies:
       path: /cctv13/hd.m3u8
       headers:
         Host: 
-  - name: "🇺🇸US-157.254.193.68-5719"
+  - name: "🇺🇸US-157.254.193.68-5290"
     type: vmess
     server: 157.254.193.68
     port: 10020
@@ -149,7 +169,7 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇺🇸US-107.161.50.42-5726"
+  - name: "🇺🇸US-107.161.50.42-5297"
     type: vmess
     server: 107.161.50.42
     port: 22401
@@ -161,31 +181,31 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇸🇬SG-13.213.46.196-5738"
+  - name: "🇸🇬SG-13.213.46.196-5309"
     type: ss
     server: 13.213.46.196
     port: 443
     cipher: aes-256-cfb
     password: amazonskr05
-  - name: "🇯🇵JP-54.199.83.239-5739"
+  - name: "🇯🇵JP-54.199.83.239-5310"
     type: ss
     server: 54.199.83.239
     port: 2333
     cipher: aes-256-cfb
     password: doub.io
-  - name: "🇸🇬SG-54.251.168.143-5740"
+  - name: "🇸🇬SG-54.251.168.143-5311"
     type: ss
     server: 54.251.168.143
     port: 443
     cipher: aes-256-cfb
     password: amazonskr05
-  - name: "🇩🇪DE-64.190.63.222-5741"
+  - name: "🇩🇪DE-64.190.63.222-5312"
     type: ss
     server: wqfuinwqffq.dfcloud.xyz
     port: 30818
     cipher: chacha20-ietf-poly1305
     password: 8e949d75-3510-4678-8593-3c5032dd931a
-  - name: "🇸🇬SG-159.223.94.156-5744"
+  - name: "🇸🇬SG-159.223.94.156-5315"
     type: vmess
     server: 159.223.94.156
     port: 80
@@ -197,13 +217,7 @@ proxies:
       path: /anti13.zingfast.vn
       headers:
         Host: 
-  - name: "🇳🇱NL-91.232.105.253-0033"
-    type: ss
-    server: 91.232.105.253
-    port: 8119
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-  - name: "🏁RELAY-188.114.99.137-5757"
+  - name: "🏁RELAY-188.114.99.137-5328"
     type: vmess
     server: 188.114.99.137
     port: 443
@@ -216,12 +230,94 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: 
+  - name: "🇵🇱PL-51.77.53.200-0040"
+    type: ss
+    server: 51.77.53.200
+    port: 8091
+    cipher: aes-256-gcm
+    password: PCnnH6SQSnfoS27
+  - name: "🇵🇱PL-51.77.53.200-0039"
+    type: ss
+    server: 51.77.53.200
+    port: 7306
+    cipher: aes-256-gcm
+    password: FoOiGlkAA9yPEGP
+  - name: "🏁RELAY-172.67.198.165-0038"
+    type: vmess
+    server: 172.67.198.165
+    port: 443
+    uuid: 6a69acd2-ffe1-44eb-c51c-1afc049c7541
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: vfly6.xyz
+    ws-opts:
+      path: /myblog
+      headers:
+        Host: vfly6.xyz
+  - name: "🇩🇪DE-165.227.175.88-0037"
+    type: vmess
+    server: 165.227.175.88
+    port: 28164
+    uuid: eba8ccf5-5ab9-4b6b-de4b-83ab920c1005
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇪🇸ES-5.188.181.201-5333"
+    type: ss
+    server: 5.188.181.201
+    port: 9011
+    cipher: aes-256-cfb
+    password: M3t2ZEQcMGRWBjRa
+  - name: "🇪🇸ES-5.188.181.201-5334"
+    type: ss
+    server: 5.188.181.201
+    port: 9003
+    cipher: aes-256-cfb
+    password: JdmRK9gMEqFgs8nP
+  - name: "🏁RELAY-203.30.189.190-0036"
+    type: vmess
+    server: 203.30.189.190
+    port: 443
+    uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oplg1.zhujicn2.com
+    ws-opts:
+      path: /5QNROSRV
+      headers:
+        Host: oplg1.zhujicn2.com
+  - name: "🇫🇷FR-163.172.110.153-0035"
+    type: ss
+    server: 163.172.110.153
+    port: 809
+    cipher: chacha20-ietf-poly1305
+    password: G!yBwPWH3Vao
+  - name: "🇳🇱NL-91.232.105.253-0033"
+    type: ss
+    server: 91.232.105.253
+    port: 8119
+    cipher: aes-256-gcm
+    password: cdBIDV42DCwnfIN
   - name: "🇳🇱NL-91.232.105.253-0032"
     type: ss
     server: 91.232.105.253
     port: 6379
     cipher: aes-256-gcm
     password: zDNVedRFPQexG9v
+  - name: "🇪🇸ES-5.188.181.201-5339"
+    type: ss
+    server: 5.188.181.201
+    port: 9014
+    cipher: aes-256-cfb
+    password: KnJGad3FqTvjqbaX
   - name: "🇵🇱PL-51.77.53.200-0031"
     type: ss
     server: 51.77.53.200
@@ -260,12 +356,6 @@ proxies:
       path: /
       headers:
         Host: 198.244.232.39
-  - name: "🇪🇸ES-5.188.181.201-5763"
-    type: ss
-    server: 5.188.181.201
-    port: 9003
-    cipher: aes-256-cfb
-    password: JdmRK9gMEqFgs8nP
   - name: "🇲🇴MO-45.64.22.41-0026"
     type: trojan
     server: 45.64.22.41
@@ -287,12 +377,6 @@ proxies:
       path: /A2DJOPFT
       headers:
         Host: lg10.cfcdn1.xyz
-  - name: "🇪🇸ES-5.188.181.201-5766"
-    type: ss
-    server: 5.188.181.201
-    port: 9031
-    cipher: aes-256-cfb
-    password: BwcAUZk8hUFAkDGN
   - name: "🏁RELAY-198.41.212.155-0024"
     type: vmess
     server: 198.41.212.155
@@ -307,12 +391,6 @@ proxies:
       path: /VHONOFZ3
       headers:
         Host: lg1.cfcdn2.xyz
-  - name: "🇪🇸ES-5.188.181.201-5768"
-    type: ss
-    server: 5.188.181.201
-    port: 9014
-    cipher: aes-256-cfb
-    password: KnJGad3FqTvjqbaX
   - name: "🏁RELAY-198.41.212.100-0023"
     type: vmess
     server: 198.41.212.100
@@ -397,6 +475,12 @@ proxies:
       path: /5QNROSRV
       headers:
         Host: oplg1.zhujicn2.com
+  - name: "🇭🇰HK-103.149.183.80-5392"
+    type: ss
+    server: 103.149.183.80
+    port: 8388
+    cipher: chacha20-ietf
+    password: asd123456
   - name: "🏁RELAY-190.93.245.170-0017"
     type: vmess
     server: 190.93.245.170
@@ -425,12 +509,6 @@ proxies:
       path: /5QNROSRV
       headers:
         Host: oplg1.zhujicn2.com
-  - name: "🇭🇰HK-103.149.183.80-5821"
-    type: ss
-    server: 103.149.183.80
-    port: 8388
-    cipher: chacha20-ietf
-    password: asd123456
   - name: "🏁RELAY-190.93.244.2-0015"
     type: vmess
     server: 190.93.244.2
@@ -445,6 +523,13 @@ proxies:
       path: /ECTCJ0DF
       headers:
         Host: lg1.trump2023.us
+  - name: "🇯🇵JP-193.123.160.109-5405"
+    type: trojan
+    server: 193.123.160.109
+    port: 8443
+    password: F3NzMNuYnG7akU2mSlBY
+    udp: true
+    sni: www.microsoft.com
   - name: "🏁RELAY-188.114.99.11-0014"
     type: vmess
     server: 188.114.99.11
@@ -459,25 +544,6 @@ proxies:
       path: /A2DJOPFT
       headers:
         Host: lg10.cfcdn1.xyz
-  - name: "🇯🇵JP-172.111.146.64-5833"
-    type: vmess
-    server: 172.111.146.64
-    port: 80
-    uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /vmess/
-      headers:
-        Host: 
-  - name: "🇯🇵JP-193.123.160.109-5834"
-    type: trojan
-    server: 193.123.160.109
-    port: 8443
-    password: F3NzMNuYnG7akU2mSlBY
-    udp: true
-    sni: www.microsoft.com
   - name: "🏁RELAY-185.162.228.229-0013"
     type: vmess
     server: 185.162.228.229
@@ -492,31 +558,15 @@ proxies:
       path: /5QNROSRV
       headers:
         Host: oplg1.zhujicn2.com
-  - name: "🏁RELAY-141.101.114.32-0012"
-    type: vmess
-    server: 141.101.114.32
+  - name: "🇺🇸US-198.98.53.130-5422"
+    type: ss
+    server: 198.98.53.130
     port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg10.cfcdn1.xyz
-    ws-opts:
-      path: /A2DJOPFT
-      headers:
-        Host: lg10.cfcdn1.xyz
-  - name: "🏁RELAY-141.101.114.30-0011"
-    type: vmess
-    server: 141.101.114.30
-    port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lg1.trump2023.us
-    ws-opts:
-      path: /ECTCJ0DF
-      headers:
-        Host: lg1.trump2023.us
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+  - name: "🇺🇸US-15.204.247.206-5424"
+    type: ss
+    server: 15.204.247.206
+    port: 4444
+    cipher: aes-256-gcm
+    password: pKEW8JPByTVTLtM

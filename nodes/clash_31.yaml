@@ -1,25 +1,48 @@
 proxies:
-  - name: "🇪🇸ES-5.188.181.201-5835"
-    type: ss
-    server: 5.188.181.201
-    port: 9042
-    cipher: aes-256-cfb
-    password: S7KwUu7yBy58S3Ga
-  - name: "🇬🇧GB-172.239.124.23-5853"
-    type: vmess
-    server: uk01a.anyco.vip
+  - name: "🇺🇸US-66.163.114.166-6002"
+    type: trojan
+    server: 66.163.114.166
     port: 443
-    uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: uk01a.anyco.vip
-    ws-opts:
-      path: /ccLS/fsldse_192.m3u8
-      headers:
-        Host: uk01a.anyco.vip
-  - name: "🏁RELAY-162.159.128.7-0004"
+    password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+    udp: true
+  - name: "🇺🇦UA-173.242.51.189-6003"
+    type: trojan
+    server: 173.242.51.189
+    port: 443
+    password: humanity
+    udp: true
+    sni: www.cordweave.com
+  - name: "🇺🇸US-192.236.151.43-6005"
+    type: trojan
+    server: 192.236.151.43
+    port: 443
+    password: OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=
+    udp: true
+  - name: "🇺🇸US-167.88.61.52-6006"
+    type: trojan
+    server: 167.88.61.52
+    port: 443
+    password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+    udp: true
+  - name: "🇳🇱NL-194.124.216.187-6010"
+    type: trojan
+    server: nl-4.tr202512.com
+    port: 443
+    password: M08tvzYWtUEJNtbpHp
+    udp: true
+  - name: "🇨🇭CH-208.69.78.33-6011"
+    type: trojan
+    server: 208.69.78.33
+    port: 443
+    password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+    udp: true
+  - name: "🇳🇱NL-194.124.216.192-6012"
+    type: trojan
+    server: 194.124.216.192
+    port: 443
+    password: M08tvzYWtUEJNtbpHp
+    udp: true
+  - name: "🏁RELAY-162.159.128.7-0009"
     type: vmess
     server: 162.159.128.7
     port: 443
@@ -28,12 +51,90 @@ proxies:
     cipher: auto
     network: ws
     tls: true
-    servername: sg-gcore.sharecentre.online
+    servername: opc-jp.sharecentre.online
     ws-opts:
       path: /shirker
       headers:
-        Host: sg-gcore.sharecentre.online
-  - name: "🇸🇬SG-157.230.36.235-0003"
+        Host: opc-jp.sharecentre.online
+  - name: "🏁RELAY-188.114.99.137-6014"
+    type: vmess
+    server: 188.114.99.137
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: 
+  - name: "🇪🇸ES-5.188.181.201-6016"
+    type: ss
+    server: 5.188.181.201
+    port: 9005
+    cipher: aes-256-cfb
+    password: ZET59LF6DvCC8KVt
+  - name: "🇦🇺AU-162.4.84.241-0008"
+    type: vmess
+    server: cf-lt.sharecentre.online
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: jp-ntt.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: jp-ntt.sharecentre.online
+  - name: "🇺🇸US-162.0.232.36-0007"
+    type: vmess
+    server: hohm.microsoft.com
+    port: 443
+    uuid: 12e08256-da5d-4b1c-aeca-8c973ccceef8
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: gcssg.sylu.cyou
+    ws-opts:
+      path: /Falling42gcssgnode
+      headers:
+        Host: gcssg.sylu.cyou
+  - name: "🇪🇸ES-5.188.181.201-6019"
+    type: ss
+    server: 5.188.181.201
+    port: 9003
+    cipher: aes-256-cfb
+    password: JdmRK9gMEqFgs8nP
+  - name: "🇬🇧GB-146.70.61.37-6020"
+    type: ss
+    server: 146.70.61.37
+    port: 8080
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+  - name: "🇸🇬SG-103.36.91.32-6042"
+    type: ss
+    server: 103.36.91.32
+    port: 8388
+    cipher: chacha20-ietf
+    password: asd123456
+  - name: "🇸🇬SG-157.230.36.235-0006"
+    type: vmess
+    server: 157.230.36.235
+    port: 80
+    uuid: b484d576-b3e3-4ac5-b108-88a300dfe7e3
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: 157.230.36.235
+    ws-opts:
+      path: /graphql
+      headers:
+        Host: 157.230.36.235
+  - name: "🇸🇬SG-157.230.36.235-0005"
     type: vmess
     server: 157.230.36.235
     port: 80
@@ -45,21 +146,21 @@ proxies:
       path: /graphql
       headers:
         Host: 
-  - name: "🇦🇺AU-162.4.84.241-0002"
+  - name: "🏁RELAY-162.159.135.42-0004"
     type: vmess
-    server: cf-lt.sharecentre.online
+    server: 162.159.135.42
     port: 443
-    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    uuid: 12e08256-da5d-4b1c-aeca-8c973ccceef8
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: sg-gcore.sharecentre.online
+    servername: gcoresg.sylu.cyou
     ws-opts:
-      path: /shirker
+      path: /Falling42gcoresgnode
       headers:
-        Host: sg-gcore.sharecentre.online
-  - name: "🏁RELAY-172.67.190.164-5889"
+        Host: gcoresg.sylu.cyou
+  - name: "🏁RELAY-172.67.190.164-6076"
     type: vmess
     server: 172.67.190.164
     port: 443
@@ -72,82 +173,57 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: 
-  - name: "🏁RELAY-172.64.229.21-5890"
+  - name: "🏁RELAY-162.159.128.7-0003"
     type: vmess
-    server: 172.64.229.21
+    server: 162.159.128.7
     port: 443
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    uuid: 82d5ea73-8002-4319-cd3c-29d1560bd290
     alterId: 0
     cipher: auto
     network: ws
     tls: true
+    servername: xjp4h.mayaa.ml
     ws-opts:
-      path: /ws
+      path: /dsadsa1dsadsa33434
       headers:
-        Host: 
-  - name: "🏁RELAY-172.66.0.1-5891"
-    type: vmess
-    server: 172.66.0.1
-    port: 443
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /ws
-      headers:
-        Host: 
-  - name: "🏁RELAY-104.17.77.77-5892"
-    type: vmess
-    server: 104.17.77.77
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /lMnsZUN4/
-      headers:
-        Host: 
-  - name: "🇨🇦CA-134.195.196.149-5968"
+        Host: xjp4h.mayaa.ml
+  - name: "🇨🇦CA-134.195.196.149-6150"
     type: ss
     server: 134.195.196.149
     port: 8090
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
-  - name: "🇨🇦CA-134.195.196.149-5969"
+  - name: "🇨🇦CA-134.195.196.149-6151"
     type: ss
     server: 134.195.196.149
     port: 3306
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
-  - name: "🇨🇦CA-196.247.59.154-5975"
+  - name: "🇨🇦CA-196.247.59.154-6157"
     type: ss
     server: 196.247.59.154
     port: 801
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇺🇸US-38.64.138.145-5983"
+  - name: "🇺🇸US-38.64.138.145-6165"
     type: ss
     server: 38.64.138.145
     port: 6697
     cipher: aes-256-gcm
     password: TEzjfAYq2IjtuoS
-  - name: "🇺🇸US-38.86.135.27-5984"
+  - name: "🇺🇸US-38.86.135.27-6166"
     type: ss
     server: 38.86.135.27
     port: 8091
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
-  - name: "🇺🇸US-156.146.38.163-5985"
+  - name: "🇺🇸US-156.146.38.163-6167"
     type: ss
     server: 156.146.38.163
     port: 443
     cipher: aes-128-cfb
     password: shadowsocks
-  - name: "🇺🇸US-67.21.72.44-5986"
+  - name: "🇺🇸US-67.21.72.44-6168"
     type: vmess
     server: 67.21.72.44
     port: 443
@@ -160,7 +236,7 @@ proxies:
       path: /path/120208301422
       headers:
         Host: 
-  - name: "🇺🇸US-67.21.72.41-5987"
+  - name: "🇺🇸US-67.21.72.41-6169"
     type: vmess
     server: 67.21.72.41
     port: 443
@@ -173,207 +249,135 @@ proxies:
       path: /path/173418141123
       headers:
         Host: 
-  - name: "🇺🇸US-150.136.57.125-5992"
+  - name: "🇺🇸US-150.136.57.125-6174"
     type: trojan
     server: 150.136.57.125
     port: 41106
     password: kSZddpnUKy
     udp: true
-  - name: "🇨🇦CA-134.195.196.149-5995"
+  - name: "🇨🇦CA-134.195.196.149-6177"
     type: ss
     server: 134.195.196.149
     port: 6679
     cipher: aes-256-gcm
     password: TEzjfAYq2IjtuoS
-  - name: "🇨🇦CA-134.195.196.149-5996"
+  - name: "🇨🇦CA-134.195.196.149-6178"
     type: ss
     server: 134.195.196.149
     port: 8119
     cipher: aes-256-gcm
     password: cdBIDV42DCwnfIN
-  - name: "🇨🇦CA-134.195.196.85-5997"
+  - name: "🇨🇦CA-134.195.196.85-6179"
     type: ss
     server: 134.195.196.85
     port: 5001
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
-  - name: "🇨🇦CA-196.247.59.154-5998"
+  - name: "🇨🇦CA-196.247.59.154-6180"
     type: ss
     server: 196.247.59.154
     port: 806
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-196.247.59.154-6000"
+  - name: "🇨🇦CA-196.247.59.154-6182"
     type: ss
     server: 196.247.59.154
     port: 809
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇨🇦CA-196.247.59.154-6001"
+  - name: "🇨🇦CA-196.247.59.154-6183"
     type: ss
     server: 196.247.59.154
     port: 803
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇩🇪DE-193.108.117.75-6003"
+  - name: "🇩🇪DE-193.108.117.75-6185"
     type: ss
     server: 193.108.117.75
     port: 8090
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
-  - name: "🇩🇪DE-193.108.117.75-6004"
+  - name: "🇩🇪DE-193.108.117.75-6186"
     type: ss
     server: 193.108.117.75
     port: 8881
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
-  - name: "🇩🇪DE-193.108.117.75-6005"
+  - name: "🇩🇪DE-193.108.117.75-6187"
     type: ss
     server: 193.108.117.75
     port: 9102
     cipher: aes-256-gcm
     password: e4FCWrgpkji3QY
-  - name: "🇩🇪DE-193.108.117.75-6006"
+  - name: "🇩🇪DE-193.108.117.75-6188"
     type: ss
     server: 193.108.117.75
     port: 5001
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
-  - name: "🇩🇪DE-193.108.117.75-6007"
+  - name: "🇩🇪DE-193.108.117.75-6189"
     type: ss
     server: 193.108.117.75
     port: 2376
     cipher: aes-256-gcm
     password: faBAoD54k87UJG7
-  - name: "🇩🇪DE-193.108.117.75-6008"
+  - name: "🇩🇪DE-193.108.117.75-6190"
     type: ss
     server: 193.108.117.75
     port: 443
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
-  - name: "🇩🇪DE-193.108.117.75-6009"
+  - name: "🇩🇪DE-193.108.117.75-6191"
     type: ss
     server: 193.108.117.75
     port: 8080
     cipher: aes-256-gcm
     password: KixLvKzwjekG00rm
-  - name: "🇫🇷FR-54.36.174.181-6013"
+  - name: "🇫🇷FR-54.36.174.181-6195"
     type: ss
     server: 54.36.174.181
     port: 8119
     cipher: aes-256-gcm
     password: cdBIDV42DCwnfIN
-  - name: "🇱🇹LT-85.208.108.93-6017"
+  - name: "🇱🇹LT-85.208.108.93-6199"
     type: ss
     server: 85.208.108.93
     port: 7306
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
-  - name: "🇺🇸US-38.68.135.19-6020"
+  - name: "🇺🇸US-38.68.135.19-6202"
     type: ss
     server: 38.68.135.19
     port: 7306
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
-  - name: "🇺🇸US-167.88.62.62-6021"
+  - name: "🇺🇸US-167.88.62.62-6203"
     type: ss
     server: 167.88.62.62
     port: 5004
     cipher: aes-256-gcm
     password: g5MeD6Ft3CWlJId
-  - name: "🇺🇸US-38.68.135.19-6022"
+  - name: "🇺🇸US-38.68.135.19-6204"
     type: ss
     server: 38.68.135.19
     port: 8090
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
-  - name: "🇺🇸US-38.86.135.27-6023"
+  - name: "🇺🇸US-38.86.135.27-6205"
     type: ss
     server: 38.86.135.27
     port: 7002
     cipher: aes-256-gcm
     password: RexnBgU7EV5ADxG
-  - name: "🇺🇸US-38.68.135.19-6024"
+  - name: "🇺🇸US-38.68.135.19-6206"
     type: ss
     server: 38.68.135.19
     port: 2375
     cipher: aes-256-gcm
     password: faBAoD54k87UJG7
-  - name: "🇺🇸US-167.88.61.50-6025"
+  - name: "🇺🇸US-167.88.61.50-6207"
     type: ss
     server: 167.88.61.50
     port: 7307
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
-  - name: "🇺🇸US-38.86.135.27-6026"
-    type: ss
-    server: 38.86.135.27
-    port: 8000
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-38.68.135.19-6027"
-    type: ss
-    server: 38.68.135.19
-    port: 6379
-    cipher: aes-256-gcm
-    password: zDNVedRFPQexG9v
-  - name: "🇺🇸US-142.202.48.52-6028"
-    type: ss
-    server: 142.202.48.52
-    port: 7307
-    cipher: aes-256-gcm
-    password: FoOiGlkAA9yPEGP
-  - name: "🇳🇱NL-172.99.188.71-6029"
-    type: ss
-    server: 172.99.188.71
-    port: 3389
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇳🇱NL-172.99.188.71-6031"
-    type: ss
-    server: 172.99.188.71
-    port: 8118
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-  - name: "🇺🇸US-38.68.135.19-6032"
-    type: ss
-    server: 38.68.135.19
-    port: 5004
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🇺🇸US-38.143.66.20-6033"
-    type: ss
-    server: 38.143.66.20
-    port: 9101
-    cipher: aes-256-gcm
-    password: e4FCWrgpkji3QY
-  - name: "🇺🇸US-167.88.62.62-6034"
-    type: ss
-    server: 167.88.62.62
-    port: 8080
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
-  - name: "🇺🇸US-167.88.61.50-6035"
-    type: ss
-    server: 167.88.61.50
-    port: 5003
-    cipher: aes-256-gcm
-    password: g5MeD6Ft3CWlJId
-  - name: "🇺🇸US-38.114.114.69-6036"
-    type: ss
-    server: 38.114.114.69
-    port: 443
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
-  - name: "🇺🇸US-38.75.136.102-6037"
-    type: ss
-    server: 38.75.136.102
-    port: 6379
-    cipher: aes-256-gcm
-    password: zDNVedRFPQexG9v
-  - name: "🇺🇸US-38.64.138.145-6038"
-    type: ss
-    server: 38.64.138.145
-    port: 5500
-    cipher: aes-256-gcm
-    password: KixLvKzwjekG00rm
